@@ -115,6 +115,13 @@ class Property(TimeStampedModel):
                               related_name="agent_properties", limit_choices_to={"role": "agent"})
     created_by = models.ForeignKey(settings.AUTH_USER_MODEL, null=True, on_delete=models.SET_NULL,
                                    related_name="created_properties")
+    # Offered by an admin to several agents (or all of them): the first to accept becomes `agent`
+    offered_to = models.ManyToManyField(settings.AUTH_USER_MODEL, blank=True, related_name="property_offers",
+                                        limit_choices_to={"role": "agent"})
+    offered_at = models.DateTimeField(null=True, blank=True, editable=False)
+    # The phone / computer the owner submitted from (hashed device key, see inquiries/device.py):
+    # that device is told when the property is accepted by an agent, published or not accepted
+    owner_device_key = models.CharField(max_length=64, blank=True, db_index=True, editable=False)
 
     availability = models.CharField(max_length=10, choices=Availability.choices, default=Availability.AVAILABLE,
                                     db_index=True)

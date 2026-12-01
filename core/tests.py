@@ -1233,6 +1233,68 @@ class TheoPropertyTests(TestCase):
         self.client.force_login(self.agent2)
         self.assertNotContains(self.client.get(self.prop.get_absolute_url()), theirs.name)
 
+    def test_admin_offers_property_to_all_or_chosen_agents(self):
+        prop = self.unclaimed
+        url = reverse("dashboard:property_assign", args=[prop.pk])
+        self.login(self.admin)
+        page = self.client.get(url)
+        for text in ("One agent: assign now", "All agents", "Agents I choose"):
+            self.assertContains(page, text)
+        # chosen agents only
+        self.client.post(url, {"mode": "some", "agents": [self.agent.pk]})
+        prop.refresh_from_db()
+        self.assertEqual(list(prop.offered_to.all()), [self.agent])
+        self.assertTrue(Notification.objects.filter(user=self.agent, title="A new property is available: take it?").exists())
+        self.assertFalse(Notification.objects.filter(user=self.agent2, title="A new property is available: take it?").exists())
+        # all agents
+        self.client.post(url, {"mode": "all"})
+        prop.refresh_from_db()
+        self.assertEqual(set(prop.offered_to.all()), set(User.objects.filter(role="agent", is_active=True)))
+        self.assertIsNone(prop.agent)
+        # both agents see the offer; the first to take it gets it, the second is too late
+        first, second = self.client_class(), self.client_class()
+        first.force_login(self.agent2)
+        second.force_login(self.agent)
+        self.assertContains(first.get(reverse("dashboard:offers")), prop.reference)
+        self.assertContains(first.get(reverse("dashboard:home")), "offered to you")
+        first.post(reverse("dashboard:property_take", args=[prop.pk]))
+        r = second.post(reverse("dashboard:property_take", args=[prop.pk]), follow=True)
+        self.assertContains(r, "Too late")
+        prop.refresh_from_db()
+        self.assertEqual((prop.agent, prop.offered_to.count(), prop.offered_at), (self.agent2, 0, None))
+        self.assertTrue(Notification.objects.filter(user=self.agent, title=f"{prop.reference} has been taken").exists())
+        self.assertTrue(Notification.objects.filter(user=self.admin, title="An agent took a property").exists())
+        self.assertNotContains(second.get(reverse("dashboard:offers")), prop.reference)
+        # agents can't assign or take what isn't offered to them
+        self.assertEqual(second.post(url, {"mode": "all"}).status_code, 403)
+        # one agent directly (also clears any offer)
+        self.client.post(url, {"mode": "one", "agent": self.agent.pk})
+        prop.refresh_from_db()
+        self.assertEqual(prop.agent, self.agent)
+
+    def test_owner_told_on_their_device_when_accepted(self):
+        url = reverse("properties:submit") + "?type=house&purpose=sale"
+        owner = self.client_class()
+        owner.post(url, submission_data(title="Owner house for news"))
+        prop = Property.objects.get(title="Owner house for news")
+        self.assertTrue(prop.owner_device_key)
+        self.assertNotContains(owner.get(reverse("pages:home")), "owner-update")  # nothing yet
+        # an admin offers it; an agent takes it -> the owner's device is told
+        self.login(self.admin)
+        self.client.post(reverse("dashboard:property_assign", args=[prop.pk]), {"mode": "all"})
+        agent = self.client_class()
+        agent.force_login(self.agent)
+        agent.post(reverse("dashboard:property_take", args=[prop.pk]))
+        home = owner.get(reverse("pages:home"))
+        self.assertContains(home, f"your property {prop.reference} was accepted")
+        self.assertContains(home, self.agent.get_full_name())
+        self.assertNotContains(self.client_class().get(reverse("pages:home")), prop.reference)  # other devices: nothing
+        # "OK" hides it; the next news (published) shows again
+        owner.post(reverse("properties:owner_update_seen", args=[prop.pk]))
+        self.assertNotContains(owner.get(reverse("pages:home")), "owner-update")
+        Property.objects.filter(pk=prop.pk).update(approval_status="approved")
+        self.assertContains(owner.get(reverse("pages:home")), f"Your property {prop.reference} is now live")
+
     # ---------- admin insights ----------
     def test_active_users_and_analytics(self):
         browser = {"HTTP_USER_AGENT": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0) Mobile Safari/604.1"}

@@ -1,0 +1,66 @@
+{% extends "dashboard/base.html" %}
+{% load humanize %}
+{% block title %}Assign {{ property.reference }}{% endblock %}
+{% block back_url %}{% url 'dashboard:properties' %}{% endblock %}
+{% block page_title %}Assign {{ property.reference }}{% endblock %}
+{% block content %}
+<div class="row g-3">
+  <div class="col-lg-5">
+    <div class="dash-card"><div class="card-head"><h6>{{ property.title }}</h6></div>
+      {% with cover=property.cover_image %}{% if cover %}<img src="{{ cover.image.url }}" alt="" class="w-100" style="height:200px;object-fit:cover">{% endif %}{% endwith %}
+      <div class="card-body-tp small">
+        <div><i class="fa-solid fa-location-dot me-1"></i>{{ property.location_display }}</div>
+        <div class="fw-bold my-1">{{ property.price|floatformat:0|intcomma }} {{ property.currency }}</div>
+        <div>{{ property.get_property_type_display }} · {{ property.get_purpose_display }} · {{ property.get_source_display }}</div>
+        <div class="mt-2">Owner: {{ property.owner_display|default:"–" }}{% if property.owner_phone %} · {{ property.owner_phone }}{% endif %}</div>
+        <div class="mt-2">Agent now: <strong>{{ property.agent|default:"none" }}</strong></div>
+        {% if offered_ids and not property.agent %}
+        <div class="alert alert-warning py-2 mt-2 mb-0">Offered to {{ offered_ids|length }} agent{{ offered_ids|length|pluralize }} {{ property.offered_at|naturaltime }}, waiting for one to accept.
+          <form method="post" class="d-inline">{% csrf_token %}<input type="hidden" name="mode" value="cancel">
+            <button class="btn btn-sm btn-link p-0 align-baseline">Cancel the offer</button></form></div>
+        {% endif %}
+      </div></div>
+  </div>
+  <div class="col-lg-7">
+    <form method="post" class="dash-card">{% csrf_token %}
+      <div class="card-head"><h6>Who should handle it?</h6></div>
+      <div class="card-body-tp">
+        <div class="form-check border rounded-3 p-3 ps-5 mb-2">
+          <input class="form-check-input" type="radio" name="mode" id="modeOne" value="one" checked>
+          <label class="form-check-label fw-semibold" for="modeOne">One agent: assign now</label>
+          <select name="agent" class="form-select form-select-sm mt-2" aria-label="Agent">
+            <option value="">Choose the agent…</option>
+            {% for a in agents %}<option value="{{ a.pk }}" {% if property.agent_id == a.pk %}selected{% endif %}>{{ a.get_full_name|default:a.username }}</option>{% endfor %}
+          </select>
+        </div>
+        {% if not property.agent %}
+        <div class="form-check border rounded-3 p-3 ps-5 mb-2">
+          <input class="form-check-input" type="radio" name="mode" id="modeAll" value="all">
+          <label class="form-check-label fw-semibold" for="modeAll">All agents ({{ agents|length }}): the first to accept gets it</label>
+        </div>
+        <div class="form-check border rounded-3 p-3 ps-5 mb-2">
+          <input class="form-check-input" type="radio" name="mode" id="modeSome" value="some">
+          <label class="form-check-label fw-semibold" for="modeSome">Agents I choose: the first to accept gets it</label>
+          <div class="row g-1 mt-2">
+            {% for a in agents %}
+            <div class="col-sm-6"><label class="form-check small"><input type="checkbox" name="agents" value="{{ a.pk }}" class="form-check-input js-pick" {% if a.pk in offered_ids %}checked{% endif %}>
+              {{ a.get_full_name|default:a.username }}</label></div>
+            {% empty %}<div class="small text-muted">No active agents yet.</div>{% endfor %}
+          </div>
+        </div>
+        {% else %}
+        <p class="small text-muted">To offer it to several agents instead, release the current agent first.</p>
+        {% endif %}
+        <button class="btn btn-primary w-100 mt-2"><i class="fa-solid fa-user-check me-1"></i>Save</button>
+        <p class="small text-muted mt-2 mb-0">Agents are told by email and in their dashboard. With "all" or "chosen", each gets
+          <strong>Take this property</strong>; the first to press it becomes the agent and the others are told it's taken.</p>
+      </div>
+    </form>
+  </div>
+</div>
+<script>
+  // Ticking an agent selects "Agents I choose"
+  document.querySelectorAll(".js-pick").forEach(cb => cb.addEventListener("change", () => { document.getElementById("modeSome").checked = true; }));
+  document.querySelector("select[name=agent]").addEventListener("change", () => { document.getElementById("modeOne").checked = true; });
+</script>
+{% endblock %}

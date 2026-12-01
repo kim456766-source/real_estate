@@ -45,6 +45,21 @@
 <div class="page-shell">
 {% include "partials/navbar.html" %}
 {% include "partials/messages.html" %}
+{% if owner_updates and request.resolver_match.namespace != "dashboard" %}
+<div class="container mt-3">
+  {% for u in owner_updates %}
+  <div class="alert alert-{{ u.kind }} d-flex flex-wrap align-items-center gap-2 owner-update" role="status">
+    <i class="fa-solid {% if u.kind == 'danger' %}fa-circle-xmark{% else %}fa-circle-check{% endif %} fa-lg"></i>
+    <span class="flex-grow-1">{{ u.text }}</span>
+    {% if u.key == "live" %}<a href="{{ u.property.get_absolute_url }}" class="btn btn-sm btn-light">See it</a>{% endif %}
+    <a href="{% url 'properties:status' %}?reference={{ u.property.reference }}" class="btn btn-sm btn-light">Details</a>
+    <form method="post" action="{% url 'properties:owner_update_seen' u.property.pk %}">{% csrf_token %}
+      <input type="hidden" name="next" value="{{ request.get_full_path }}">
+      <button class="btn btn-sm btn-outline-dark" aria-label="Close this notice">OK</button></form>
+  </div>
+  {% endfor %}
+</div>
+{% endif %}
 {% if request.resolver_match.view_name != 'pages:home' %}
 <div class="container back-bar">
   <a href="{% block back_url %}{% url 'pages:home' %}{% endblock %}" class="btn-back-link" data-back>

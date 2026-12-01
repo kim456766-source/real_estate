@@ -17,6 +17,11 @@ def static_version():
         return "1"
 
 
+def _owner_updates(request):
+    from properties.views import owner_updates
+    return owner_updates(request)
+
+
 def site_context(request):
     ctx = {
         "site": SiteSetting.load(),
@@ -29,9 +34,13 @@ def site_context(request):
         "agent_unread": SimpleLazyObject(lambda: unread_count(request)) if hasattr(request, "session") else 0,
         # "Agent replies" chat box on pages other than a property: this device's conversations
         "chat_conversations": SimpleLazyObject(lambda: list(my_inquiries(request)[:6])) if hasattr(request, "session") else [],
+        # Owners: news about the property they submitted from this device (accepted, live, not accepted)
+        "owner_updates": SimpleLazyObject(lambda: _owner_updates(request)) if hasattr(request, "session") else [],
     }
     if request.user.is_authenticated:
         ctx["unread_notifications"] = request.user.notifications.filter(is_read=False).count()
+        if request.user.is_agent and request.path.startswith("/dashboard/"):
+            ctx["property_offers_count"] = request.user.property_offers.filter(agent__isnull=True).count()
         if request.user.is_admin_role and request.path.startswith("/dashboard/"):
             from dashboard.models import ProblemReport
             ctx["open_problem_reports"] = ProblemReport.objects.filter(status=ProblemReport.Status.OPEN).count()

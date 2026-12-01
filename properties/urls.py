@@ -5,6 +5,7 @@ from . import views
 app_name = "properties"
 
 urlpatterns = [
+    path("owner-update/<int:pk>/seen/", views.owner_update_seen, name="owner_update_seen"),
     path("", views.property_list, name="list"),
     path("buy/", views.property_list, {"preset": "buy"}, name="buy"),
     path("rent/", views.property_list, {"preset": "rent"}, name="rent"),

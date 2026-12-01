@@ -225,30 +225,125 @@ def property_edit(request, pk):
     return render(request, "dashboard/properties/form.html", _edit_context(request, form, prop))
 
 
-@admin_required
-@require_POST
-def property_assign(request, pk):
-    """Admin gives a property (e.g. an owner submission) to an agent. Only that agent will see it."""
-    prop = get_object_or_404(Property, pk=pk)
-    agent = User.objects.filter(pk=request.POST.get("agent") or 0, role=User.Role.AGENT, is_active=True).first()
-    if agent is None:
-        messages.error(request, "Choose an active agent.")
-        return redirect(safe_next_url(request, reverse("dashboard:properties")))
+def _owner_details(prop):
+    return [("Property", prop.title), ("Reference", prop.reference), ("Location", prop.location_display),
+            ("Price", f"{prop.price:,.0f} {prop.currency}"), ("Owner", prop.owner_name)]
+
+
+def _give_to_agent(request, prop, agent, how):
+    """Make `agent` the property's agent (open client requests follow, see properties/signals.py),
+    close any open offer and tell the agent what to do next."""
+    others = list(prop.offered_to.exclude(pk=agent.pk))
     prop.agent = agent
-    prop.save(update_fields=["agent", "updated_at"])  # open client requests move with it (properties/signals.py)
-    log_action(request, "property_assigned", prop, f"Assigned to {agent}")
-    notify(agent, "New property assigned to you",
+    prop.offered_at = None
+    prop.save(update_fields=["agent", "offered_at", "updated_at"])
+    prop.offered_to.clear()
+    notify(agent, "New property assigned to you" if how == "assigned" else "You took a new property",
            "Next steps: call the owner to check the details and arrange photos, complete the listing, "
            "then publish and advertise it.",
            f"/dashboard/properties/{prop.pk}/edit/", email=True, category="Property",
-           intro=f"{request.user} gave you a property to handle.",
-           details=[("Property", prop.title), ("Reference", prop.reference), ("Location", prop.location_display),
-                    ("Price", f"{prop.price:,.0f} {prop.currency}"), ("Owner", prop.owner_name),
-                    ("Owner phone", prop.owner_phone)],
+           intro=(f"{request.user} gave you a property to handle." if how == "assigned"
+                  else "You accepted this property first, so it is yours to handle."),
+           details=_owner_details(prop) + [("Owner phone", prop.owner_phone)],
            button=("Open the property", f"/dashboard/properties/{prop.pk}/edit/"),
-           reason="You received this because an administrator assigned this property to you.")
-    messages.success(request, f"{prop.reference} is now handled by {agent.get_full_name() or agent.username}.")
-    return redirect(safe_next_url(request, reverse("dashboard:properties")))
+           reason="You received this because this property is now assigned to you.")
+    name = agent.get_full_name() or agent.username
+    if prop.owner_email:
+        email_contact(prop.owner_email, f"Your property was accepted ({prop.reference})",
+                      f"{name}, our agent, will call you{' on ' + prop.owner_phone if prop.owner_phone else ''} "
+                      "to check the details and arrange photos.",
+                      name=prop.owner_name, category="Your property",
+                      intro=f"Good news: an agent accepted your property \"{prop.title}\".",
+                      details=[("Property", prop.title), ("Reference", prop.reference), ("Agent", name),
+                               ("Agent phone", agent.phone)],
+                      button=("Check your listing status", reverse("properties:status")),
+                      reason=f"You received this because you listed this property with {settings.SITE_NAME}.")
+    for other in others:  # the offer is closed for the rest
+        notify(other, f"{prop.reference} has been taken", f"\"{prop.title}\" is now handled by {name}.",
+               "/dashboard/offers/")
+
+
+@admin_required
+def property_assign(request, pk):
+    """Admin gives an owner's property to agents, the way they prefer:
+    - one agent: assigned straight away;
+    - all agents, or the agents they tick: each gets "Take this property"; the first to accept gets it."""
+    prop = get_object_or_404(Property, pk=pk)
+    agents = User.objects.filter(role=User.Role.AGENT, is_active=True).order_by("first_name", "username")
+    back = safe_next_url(request, reverse("dashboard:properties"))
+    if request.method == "POST":
+        mode = request.POST.get("mode", "one")
+        if mode == "cancel":
+            prop.offered_to.clear()
+            prop.offered_at = None
+            prop.save(update_fields=["offered_at", "updated_at"])
+            log_action(request, "property_offer_cancelled", prop)
+            messages.info(request, f"The offer for {prop.reference} was cancelled.")
+            return redirect(back)
+        if mode == "one":
+            agent = agents.filter(pk=request.POST.get("agent") or 0).first()
+            if agent is None:
+                messages.error(request, "Choose an active agent.")
+                return redirect(request.path)
+            _give_to_agent(request, prop, agent, "assigned")
+            log_action(request, "property_assigned", prop, f"Assigned to {agent}")
+            messages.success(request, f"{prop.reference} is now handled by {agent.get_full_name() or agent.username}.")
+            return redirect(back)
+        if prop.agent_id:
+            messages.error(request, f"{prop.reference} already has an agent. Release it first, or choose one agent.")
+            return redirect(request.path)
+        chosen = list(agents) if mode == "all" else list(agents.filter(pk__in=request.POST.getlist("agents")))
+        if not chosen:
+            messages.error(request, "Tick at least one agent.")
+            return redirect(request.path)
+        prop.offered_to.set(chosen)
+        prop.offered_at = timezone.now()
+        prop.save(update_fields=["offered_at", "updated_at"])
+        for agent in chosen:
+            notify(agent, "A new property is available: take it?",
+                   "The first agent to accept gets it. Open your offers and press \"Take this property\".",
+                   "/dashboard/offers/", email=True, category="Property offer",
+                   intro=f"{request.user} offered an owner's property to {'all agents' if mode == 'all' else 'a few agents'}.",
+                   details=_owner_details(prop), button=("See the offer", "/dashboard/offers/"),
+                   reason="You received this because an administrator offered this property to you.")
+        log_action(request, "property_offered", prop, ", ".join(str(a) for a in chosen))
+        messages.success(request, f"{prop.reference} was offered to {len(chosen)} agent{'s' if len(chosen) != 1 else ''}. "
+                                  "The first to accept gets it.")
+        return redirect(back)
+    return render(request, "dashboard/properties/assign.html", {
+        "property": prop, "agents": agents, "offered_ids": set(prop.offered_to.values_list("pk", flat=True))})
+
+
+@dashboard_required
+def property_offers(request):
+    """Agents: properties an admin offered them. The first to press "Take this property" gets it."""
+    if not request.user.is_agent:
+        raise PermissionDenied
+    offers = (Property.objects.filter(offered_to=request.user, agent__isnull=True)
+              .prefetch_related("images").order_by("-offered_at"))
+    return render(request, "dashboard/properties/offers.html", {"offers": offers})
+
+
+@dashboard_required
+@require_POST
+def property_take(request, pk):
+    if not request.user.is_agent:
+        raise PermissionDenied
+    with transaction.atomic():
+        prop = get_object_or_404(Property.objects.select_for_update(), pk=pk)
+        if prop.agent_id:
+            who = prop.agent.get_full_name() or prop.agent.username
+            messages.info(request, f"Too late: {prop.reference} was already taken by {who}.")
+            return redirect("dashboard:offers")
+        if not prop.offered_to.filter(pk=request.user.pk).exists():
+            messages.error(request, "This property is not offered to you.")
+            return redirect("dashboard:offers")
+        _give_to_agent(request, prop, request.user, "taken")
+    log_action(request, "property_taken", prop)
+    notify_admins("An agent took a property",
+                  f"{request.user} took {prop.reference} – {prop.title}.", f"/dashboard/properties/{prop.pk}/edit/")
+    messages.success(request, f"{prop.reference} is yours. Call the owner to check the details and arrange photos.")
+    return redirect("dashboard:property_edit", pk=prop.pk)
 
 
 @dashboard_required

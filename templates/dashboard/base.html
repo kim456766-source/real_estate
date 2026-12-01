@@ -29,6 +29,7 @@
   {% else %}
   <a class="nav-link {% if url_name == 'properties' or url_name == 'property_edit' or url_name == 'property_share' %}active{% endif %}" href="{% url 'dashboard:properties' %}"><i class="fa-solid fa-bullhorn"></i>My listings</a>
   {% endif %}
+  {% if user.is_agent %}<a class="nav-link {% if url_name == 'offers' %}active{% endif %}" href="{% url 'dashboard:offers' %}"><i class="fa-solid fa-hand"></i>Offered to you{% if property_offers_count %}<span class="badge rounded-pill bg-warning text-dark ms-auto">{{ property_offers_count }}</span>{% endif %}</a>{% endif %}
   <a class="nav-link {% if url_name == 'property_create' %}active{% endif %}" href="{% url 'dashboard:property_create' %}"><i class="fa-solid fa-plus"></i>Add property</a>
   <div class="nav-section">Clients</div>
   <a class="nav-link {% if 'inquir' in url_name %}active{% endif %}" href="{% url 'dashboard:inquiries' %}"><i class="fa-regular fa-envelope"></i>Inquiries</a>

@@ -8,9 +8,12 @@ from django.db.models import F, Q
 from django.http import Http404, JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
+from django.views.decorators.http import require_POST
 
+from core.security import safe_next_url
 from core.utils import client_ip
 from favorites.session import favorite_ids
+from inquiries.device import current_key, ensure_key, remember_device
 from inquiries.views import _chat_json, agent_whatsapp_url, can_answer, device_conversation
 from notifications.services import email_contact, email_support, notify_admins
 
@@ -184,6 +187,7 @@ def submit_property(request):
             prop = form.save(commit=False)
             prop.source = Property.Source.WEBSITE
             prop.approval_status = Property.Approval.PENDING
+            prop.owner_device_key = ensure_key(request)  # this device is told when an agent accepts it
             try:
                 with transaction.atomic():  # listing + photos are saved together, or not at all
                     prop.save()
@@ -219,7 +223,7 @@ def submit_property(request):
                          "money before your property is advertised.",
                     reason=f"You received this because you submitted a property on {settings.SITE_NAME}.")
             request.session["last_submission"] = prop.reference
-            return redirect("properties:submit_done")
+            return remember_device(request, redirect("properties:submit_done"))
     return render(request, "properties/submit.html", ctx)
 
 
@@ -241,3 +245,49 @@ def submission_status(request):
         else:
             messages.error(request, "No property found with that reference and phone number.")
     return render(request, "properties/status.html", {"form": form, "property": prop})
+
+
+# ---------- owners: news about their property, on the device they submitted it from ----------
+OWNER_SEEN_KEY = "owner_seen_updates"  # {property pk: the update already shown and closed}
+
+
+def owner_update(prop):
+    """(key, kind, text) of the latest news for the owner, or None while nothing has happened yet."""
+    agent = prop.agent.get_full_name() or prop.agent.username if prop.agent else ""
+    if prop.approval_status == Property.Approval.REJECTED:
+        reason = f" Reason: {prop.rejection_reason}" if prop.rejection_reason else ""
+        return ("rejected", "danger", f"Your property {prop.reference} was not accepted.{reason}")
+    if prop.approval_status == Property.Approval.APPROVED and not prop.is_taken:
+        return ("live", "success", f"Your property {prop.reference} is now live on our website"
+                + (f", handled by {agent}." if agent else "."))
+    if prop.agent_id and prop.approval_status == Property.Approval.PENDING:
+        phone = f" on {prop.owner_phone}" if prop.owner_phone else ""
+        return (f"accepted:{prop.agent_id}", "success",
+                f"Good news: your property {prop.reference} was accepted. {agent}, our agent, will call you{phone} "
+                "to check the details and arrange photos.")
+    return None
+
+
+def owner_updates(request):
+    """Unseen news about the properties submitted from this device (shown as a notice on the website)."""
+    key = current_key(request)
+    if not key:
+        return []
+    seen = request.session.get(OWNER_SEEN_KEY, {})
+    news = []
+    for prop in Property.objects.filter(owner_device_key=key).select_related("agent").order_by("-updated_at")[:5]:
+        update = owner_update(prop)
+        if update and seen.get(str(prop.pk)) != update[0]:
+            news.append({"property": prop, "key": update[0], "kind": update[1], "text": update[2]})
+    return news
+
+
+@require_POST
+def owner_update_seen(request, pk):
+    """The owner closed the notice: don't show this update again on this device."""
+    prop = get_object_or_404(Property, pk=pk)
+    key = current_key(request)
+    update = owner_update(prop)
+    if key and prop.owner_device_key == key and update:
+        request.session[OWNER_SEEN_KEY] = {**request.session.get(OWNER_SEEN_KEY, {}), str(pk): update[0]}
+    return redirect(safe_next_url(request, reverse("pages:home")))

@@ -39,20 +39,13 @@
               {% if p.is_new %}<span class="badge badge-new ms-1">New</span>{% endif %}</div></td>
           <td class="small text-nowrap">{{ p.price|floatformat:0|intcomma }} {{ p.currency }}<div class="text-muted">{{ p.get_purpose_display }}</div></td>
           <td class="small">{{ p.owner_display|default:"–" }}{% if p.owner_phone %}<div><a href="tel:{{ p.owner_phone }}">{{ p.owner_phone }}</a></div>{% endif %}</td>
-          <td class="small">{% if p.agent %}{% if p.agent == user %}<span class="badge bg-green">You</span>{% else %}{{ p.agent }}{% endif %}{% else %}<span class="status-pill st-pending">Unassigned</span>{% endif %}</td>
+          <td class="small">{% if p.agent %}{% if p.agent == user %}<span class="badge bg-green">You</span>{% else %}{{ p.agent }}{% endif %}{% elif p.offered_at %}<span class="status-pill st-pending">Offered, waiting</span>{% else %}<span class="status-pill st-pending">Unassigned</span>{% endif %}</td>
           <td><span class="status-pill st-{{ p.approval_status }}">{{ p.get_approval_status_display }}</span>
             {% if p.availability != 'available' %}<div class="mt-1"><span class="status-pill st-{{ p.availability }}">{{ p.get_availability_display }}</span></div>{% endif %}</td>
           <td class="small">{{ p.views }}</td>
           <td class="text-end text-nowrap">
-            {% if user.is_admin_role and not p.agent and agents %}
-              <form method="post" action="{% url 'dashboard:property_assign' p.pk %}" class="d-inline-flex gap-1 align-middle">{% csrf_token %}
-                <input type="hidden" name="next" value="{{ request.get_full_path }}">
-                <label class="visually-hidden" for="assign-{{ p.pk }}">Assign {{ p.reference }} to agent</label>
-                <select name="agent" id="assign-{{ p.pk }}" class="form-select form-select-sm" style="width:auto" required>
-                  <option value="">Assign to…</option>
-                  {% for a in agents %}<option value="{{ a.pk }}">{{ a.get_full_name|default:a.username }}</option>{% endfor %}
-                </select>
-                <button class="btn btn-sm btn-accent" title="Assign"><i class="fa-solid fa-user-check"></i><span class="visually-hidden">Assign</span></button></form>
+            {% if user.is_admin_role and not p.agent %}
+              <a href="{% url 'dashboard:property_assign' p.pk %}?next={{ request.get_full_path|urlencode }}" class="btn btn-sm btn-accent" title="Assign to one, several or all agents"><i class="fa-solid fa-user-check me-1"></i>Assign</a>
             {% endif %}
             <a href="{% url 'dashboard:property_share' p.pk %}" class="btn btn-sm btn-light" title="Share kit"><i class="fa-solid fa-share-nodes"></i></a>
             <a href="{{ p.get_absolute_url }}" class="btn btn-sm btn-light" title="View" target="_blank"><i class="fa-regular fa-eye"></i></a>

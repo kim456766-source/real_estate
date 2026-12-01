@@ -1,0 +1,24 @@
+{% extends "dashboard/base.html" %}
+{% load humanize %}
+{% block title %}Offered to you{% endblock %}
+{% block page_title %}Offered to you{% endblock %}
+{% block content %}
+<p class="small text-muted">Properties an administrator offered to you and other agents. The first agent to press <strong>Take this property</strong> gets it.</p>
+<div class="row g-3">
+  {% for p in offers %}
+  <div class="col-md-6 col-xl-4"><div class="dash-card h-100 d-flex flex-column">
+    {% with cover=p.cover_image %}{% if cover %}<img src="{{ cover.image.url }}" alt="" class="w-100" style="height:170px;object-fit:cover">{% endif %}{% endwith %}
+    <div class="card-body-tp d-flex flex-column flex-grow-1">
+      <div class="fw-semibold">{{ p.title }}</div>
+      <div class="small text-muted mb-1"><i class="fa-solid fa-location-dot me-1"></i>{{ p.location_display }}</div>
+      <div class="fw-bold mb-1">{{ p.price|floatformat:0|intcomma }} {{ p.currency }}{% if p.rent_period %} <span class="small fw-normal text-muted">/ {{ p.rent_period }}</span>{% endif %}</div>
+      <div class="small text-muted mb-2">{{ p.get_property_type_display }} · {{ p.get_purpose_display }} · {{ p.reference }} · offered {{ p.offered_at|naturaltime }}</div>
+      <div class="small mb-3">{{ p.description|truncatechars:140 }}</div>
+      <form method="post" action="{% url 'dashboard:property_take' p.pk %}" class="mt-auto">{% csrf_token %}
+        <button class="btn btn-success w-100"><i class="fa-solid fa-hand me-1"></i>Take this property</button></form>
+    </div></div></div>
+  {% empty %}
+  <div class="col-12"><div class="dash-card"><div class="card-body-tp text-center text-muted py-5">No property is offered to you right now.</div></div></div>
+  {% endfor %}
+</div>
+{% endblock %}

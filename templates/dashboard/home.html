@@ -8,6 +8,12 @@
   <a href="{% url 'dashboard:agent_applications' %}" class="btn btn-sm btn-dark">Review applications</a>
 </div>
 {% endif %}
+{% if property_offers_count %}
+<div class="alert alert-warning d-flex justify-content-between align-items-center flex-wrap gap-2">
+  <span><i class="fa-solid fa-hand me-2"></i><strong>{{ property_offers_count }}</strong> propert{{ property_offers_count|pluralize:"y is,ies are" }} offered to you. The first agent to accept gets it.</span>
+  <a href="{% url 'dashboard:offers' %}" class="btn btn-sm btn-dark">See the offers</a>
+</div>
+{% endif %}
 {% if stats.unclaimed %}
 <div class="alert alert-warning d-flex justify-content-between align-items-center flex-wrap gap-2">
   <span><i class="fa-solid fa-inbox me-2"></i><strong>{{ stats.unclaimed }}</strong> propert{{ stats.unclaimed|pluralize:"y,ies" }} waiting to be assigned to an agent.</span>

@@ -373,6 +373,14 @@ class TheoPropertyTests(TestCase):
         self.assertContains(page, 'name="site-tiktok"')
         self.assertContains(page, 'name="site-youtube"')
 
+    def test_dashboard_lists_refresh_themselves(self):
+        self.login(self.admin)
+        for name in ("dashboard:home", "dashboard:inquiries", "dashboard:properties"):
+            self.assertContains(self.client.get(reverse(name)), 'data-auto-refresh="60"')
+        # pages where people fill in forms don't refresh
+        self.assertContains(self.client.get(reverse("dashboard:settings")), 'data-auto-refresh=""')
+        self.assertContains(self.client.get(reverse("dashboard:property_create")), 'data-auto-refresh=""')
+
     def test_whatsapp_number_formats(self):
         from inquiries.device import whatsapp_number
         for raw in ("0788 123 456", "+250 788 123 456", "250788123456", "788123456", "00250788123456"):

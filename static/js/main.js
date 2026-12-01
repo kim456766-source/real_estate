@@ -638,3 +638,36 @@ document.querySelectorAll("form.js-wa-inquiry").forEach(function (form) {
     } catch (e) { /* try again next time */ }
   }, 10000);
 })();
+
+// Dashboard list pages refresh themselves (every data-auto-refresh seconds) to show new messages,
+// listings and offers. Never while someone is typing, has changed a form, or has a menu / pop-up open;
+// paused while the tab is in the background; the scroll position is kept.
+(function () {
+  const seconds = Number(document.body.dataset.autoRefresh || 0);
+  if (!seconds) return;
+  const SCROLL_KEY = "tp_refresh_scroll:" + location.pathname + location.search;
+  try {  // back where the person was before the refresh
+    const y = sessionStorage.getItem(SCROLL_KEY);
+    if (y !== null) { sessionStorage.removeItem(SCROLL_KEY); window.scrollTo(0, Number(y)); }
+  } catch (e) {}
+  let dirty = false, lastActivity = Date.now();
+  document.addEventListener("input", () => { dirty = true; });
+  document.addEventListener("change", e => { if (e.target.closest("form")) dirty = true; });
+  ["keydown", "pointerdown", "scroll"].forEach(ev => document.addEventListener(ev, () => { lastActivity = Date.now(); }, { passive: true }));
+  function busy() {
+    const el = document.activeElement;
+    const typing = el && (el.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName));
+    const open = document.querySelector(".modal.show, .dropdown-menu.show, .offcanvas.show");
+    return dirty || typing || open || Date.now() - lastActivity < 8000;
+  }
+  function refresh() {
+    if (document.hidden || busy()) return;
+    try { sessionStorage.setItem(SCROLL_KEY, String(window.scrollY)); } catch (e) {}
+    location.reload();
+  }
+  let due = Date.now() + seconds * 1000;
+  setInterval(function () { if (Date.now() >= due) { refresh(); due = Date.now() + 10000; } }, 5000);
+  document.addEventListener("visibilitychange", function () {  // back to the tab: catch up if it was due
+    if (!document.hidden && Date.now() >= due) refresh();
+  });
+})();

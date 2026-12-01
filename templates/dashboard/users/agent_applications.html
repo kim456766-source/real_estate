@@ -1,4 +1,5 @@
 {% extends "dashboard/base.html" %}
+{% block auto_refresh %}60{% endblock %}
 {% block page_title %}Agent applications{% endblock %}
 {% block content %}
 <p class="text-muted small mb-3">Agents who registered themselves. Their accounts stay locked until you approve them. Only the super admin can approve or reject.</p>

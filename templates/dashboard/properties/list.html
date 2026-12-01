@@ -1,4 +1,5 @@
 {% extends "dashboard/base.html" %}
+{% block auto_refresh %}60{% endblock %}
 {% load humanize %}
 {% block page_title %}{% if not user.is_admin_role %}My listings{% elif assigned == 'unclaimed' %}Unassigned submissions{% elif assigned == 'check' %}Listings to check{% elif assigned == 'hot' %}Hot deals{% else %}All properties{% endif %}{% endblock %}
 {% block content %}

@@ -1,4 +1,5 @@
 {% extends "dashboard/base.html" %}
+{% block auto_refresh %}60{% endblock %}
 {% block page_title %}Clients{% endblock %}
 {% block content %}
 <p class="text-muted small">Visitors who sent an inquiry or booked a visit. Clients don't need an account, so they're grouped by phone number or email.</p>

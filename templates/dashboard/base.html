@@ -13,7 +13,7 @@
   <link rel="icon" type="image/png" href="{% static 'img/favicon.png' %}">
   {% block extra_head %}{% endblock %}
 </head>
-<body class="dash-body">
+<body class="dash-body" data-auto-refresh="{% block auto_refresh %}{% endblock %}">
 {% with url_name=request.resolver_match.url_name %}
 <aside class="dash-sidebar">
   <a class="brand" href="{% url 'pages:home' %}">

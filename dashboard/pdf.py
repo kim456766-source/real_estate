@@ -14,6 +14,10 @@ from reportlab.platypus import KeepTogether, Paragraph, SimpleDocTemplate, Space
 
 GREEN = colors.HexColor("#146c43")
 LIGHT = colors.HexColor("#eef6f1")
+# Table rows are slightly see-through, so the logo watermark shows behind them without hiding any text
+ROW_CLEAR = colors.Color(1, 1, 1, alpha=0)
+ROW_TINT = colors.Color(0.93, 0.965, 0.945, alpha=0.55)
+WATERMARK_OPACITY = 0.13
 GREY = colors.HexColor("#5f6b76")
 
 _styles = getSampleStyleSheet()
@@ -36,10 +40,10 @@ def _brand(site_name, site_url):
     def on_page(canvas, doc):
         w, h = doc.pagesize
         canvas.saveState()
-        if logo:  # faint watermark in the middle of the page
+        if logo:  # watermark in the middle of the page, drawn BEHIND the data
             iw, ih = logo.getSize()
-            ww = w * 0.45
-            canvas.setFillAlpha(0.06)
+            ww = w * 0.55
+            canvas.setFillAlpha(WATERMARK_OPACITY)
             canvas.drawImage(logo, (w - ww) / 2, (h - ww * ih / iw) / 2, ww, ww * ih / iw, mask="auto")
             canvas.setFillAlpha(1)
             canvas.drawImage(logo, doc.leftMargin, h - 16 * mm, 26 * mm, 26 * mm * ih / iw, mask="auto")
@@ -71,12 +75,26 @@ def _table(header, rows, widths=None):
     t = Table(data, colWidths=widths, repeatRows=1)
     t.setStyle(TableStyle([
         ("BACKGROUND", (0, 0), (-1, 0), GREEN),
-        ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, LIGHT]),
+        ("ROWBACKGROUNDS", (0, 1), (-1, -1), [ROW_CLEAR, ROW_TINT]),
         ("GRID", (0, 0), (-1, -1), 0.25, colors.HexColor("#cfd8d3")),
         ("VALIGN", (0, 0), (-1, -1), "TOP"),
         ("TOPPADDING", (0, 0), (-1, -1), 3), ("BOTTOMPADDING", (0, 0), (-1, -1), 3),
     ]))
     return t
+
+
+def _column_widths(header, rows, usable):
+    """Wider columns for longer text (titles, messages), narrower for short ones (numbers, dates)."""
+    weights = []
+    for i, h in enumerate(header):
+        lengths = sorted(len(str(r[i] if i < len(r) and r[i] is not None else "")) for r in rows[:300])
+        typical = lengths[int(len(lengths) * 0.8)] if lengths else 0  # 80th percentile: ignores a few very long values
+        # never narrower than the longest single word (header or values), so words don't break letter by letter
+        words = [len(wd) for v in [h] + [r[i] if i < len(r) else "" for r in rows[:300]] for wd in str(v or "").split()]
+        longest_word = min(max(words or [4]), 14)
+        weights.append(min(max(typical, longest_word, 5), 45) + 2.5)  # + room for the cell padding
+    total = sum(weights)
+    return [usable * w / total for w in weights]
 
 
 def render_pdf(title, blocks, site_name, site_url, wide=False, generated_by=""):
@@ -99,7 +117,7 @@ def render_pdf(title, blocks, site_name, site_url, wide=False, generated_by=""):
             if not rows:
                 story.append(Paragraph("No data.", CELL))
                 continue
-            widths = [usable / len(header)] * len(header)
+            widths = _column_widths(header, rows, usable)
             table = _table(header, rows, widths)
             story.append(KeepTogether([table]) if len(rows) < 12 else table)
         story.append(Spacer(1, 4))

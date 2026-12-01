@@ -1189,6 +1189,25 @@ EXPORT_TITLES = {"properties": "Properties", "inquiries": "Client inquiries", "a
                  "agents": "Agents", "problems": "Problem reports", "visits": "Website visits", "payments": "Payments"}
 
 
+# PDF pages are only so wide: wide exports keep their most useful columns (the CSV keeps everything)
+PDF_COLUMNS = {
+    "properties": ["Reference", "Title", "Type", "Purpose", "Price", "Sector", "Bedrooms", "Size m2",
+                   "Availability", "Approval", "Owner", "Agent", "Views", "Created"],
+}
+
+
+def _pdf_columns(kind, header, rows):
+    keep = PDF_COLUMNS.get(kind)
+    if not keep:
+        return header, rows
+    index = {h: i for i, h in enumerate(header)}
+    if kind == "properties" and "Currency" in index:  # "2,600,000 RWF" in one column
+        rows = [r[:index["Price"]] + [f"{float(r[index['Price']] or 0):,.0f} {r[index['Currency']]}"] + r[index["Price"] + 1:]
+                for r in rows]
+    cols = [index[c] for c in keep if c in index]
+    return [header[i] for i in cols], [[r[i] for i in cols] for r in rows]
+
+
 @dashboard_required
 def export_csv(request, kind, fmt="csv"):
     user = request.user
@@ -1247,7 +1266,7 @@ def export_csv(request, kind, fmt="csv"):
     stamp = f"{timezone.now():%Y%m%d}"
     if fmt == "pdf":
         from .pdf import render_pdf
-        header, rows = w.rows[0], w.rows[1:]
+        header, rows = _pdf_columns(kind, w.rows[0], w.rows[1:])
         site = SiteSetting.load()
         pdf = render_pdf(f"{EXPORT_TITLES.get(kind, kind.title())} ({len(rows)})", [("table", header, rows)],
                          site.site_name, request.build_absolute_uri("/").rstrip("/"), wide=len(header) > 6,

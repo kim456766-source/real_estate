@@ -664,3 +664,17 @@ img { max-width: 100%; }
 /* Answer to a reported problem (bottom of the page, on the device that reported it) */
 .report-answer { background: #f0f8f4; border: 1px solid #b9dcc9; border-left: 5px solid var(--tp-green, #146c43); border-radius: 12px;
   padding: 14px 16px; margin: 12px 0; }
+/* Dashboard sidebar: logo and name side by side on one line (never overlapping) */
+.dash-sidebar .brand { display: flex; align-items: center; gap: 10px; white-space: nowrap; overflow: hidden; }
+.dash-sidebar .brand > span:last-child { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.dash-sidebar .brand-logo-chip { flex-shrink: 0; }
+.dash-sidebar .nav-link .badge { flex-shrink: 0; }
+/* Dashboard sidebar logo: bigger and never clipped */
+.dash-sidebar .brand-logo-chip { padding: 5px 8px; border-radius: 12px; overflow: visible; }
+.dash-sidebar .brand-logo-chip img { height: 38px; width: auto; object-fit: contain; display: block; }
+.dash-sidebar .brand { padding-top: 18px; padding-bottom: 18px; }
+.dash-sidebar .brand > span:last-child { font-size: 1.12rem; }
+.dash-sidebar .brand { padding-left: 16px; padding-right: 12px; gap: 8px; }
+.dash-sidebar .brand-logo-chip { padding: 4px 6px; }
+.dash-sidebar .brand-logo-chip img { height: 34px; }
+.dash-sidebar .brand > span:last-child { font-size: 1rem; }

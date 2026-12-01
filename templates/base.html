@@ -1,6 +1,7 @@
 {% load static i18n %}{% get_current_language as LANGUAGE_CODE %}<!doctype html>
-<html lang="{{ LANGUAGE_CODE }}">
+<html lang="{{ LANGUAGE_CODE }}" translate="no" class="notranslate">
 <head>
+  <meta name="google" content="notranslate">  {# stop browsers auto-translating (it garbles names and menus) #}
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% block title %}{{ site.site_name }} | {% translate "Real Estate in Rwanda" %}{% endblock %}</title>

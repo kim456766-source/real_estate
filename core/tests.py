@@ -414,6 +414,13 @@ class TheoPropertyTests(TestCase):
         from django.conf import settings
         self.assertEqual(settings.WHITENOISE_MIMETYPES[".apk"], "application/vnd.android.package-archive")
 
+    def test_help_page_has_the_guidelines(self):
+        r = self.client.get(reverse("pages:help"))
+        for text in ("Never pay money before visiting the property", "Asking an agent", "Get the app", "TheoProperty.apk",
+                     "Add to Home Screen", "reference number", "Report a problem"):
+            self.assertContains(r, text)
+        self.assertContains(self.client.get(reverse("pages:home")), reverse("pages:help"))  # linked from every page
+
     def test_whatsapp_number_formats(self):
         from inquiries.device import whatsapp_number
         for raw in ("0788 123 456", "+250 788 123 456", "250788123456", "788123456", "00250788123456"):

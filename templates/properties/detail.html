@@ -174,8 +174,6 @@
       {# Questions for the agent: the chosen one is sent in "Agent replies" #}
       <section class="ask-section mt-5" id="ask" aria-labelledby="askTitle">
         <h4 id="askTitle" class="mb-1"><i class="fa-regular fa-comments me-2" style="color:#d97757"></i>Ask the agent</h4>
-        <p class="text-muted small mb-3">Choose a question: it goes straight to the agent, and the reply appears in <strong>Agent replies</strong>.
-          Private: only you and the agent see it. Just write your name: no phone number needed.</p>
         {% csrf_token %}
         <div class="ask-choices" role="group" aria-label="Questions for the agent">
           {% for q in ask_choices %}
@@ -193,8 +191,7 @@
         <div class="side-card text-center taken-card" id="contact">
           <div class="taken-icon mx-auto mb-3"><i class="fa-solid fa-handshake"></i></div>
           <h5 class="fw-bold mb-1">This property has been {{ property.get_availability_display|lower }}</h5>
-          <p class="small text-muted mb-3">It is no longer available, so the agent is not taking questions about it.
-            Similar properties may still be available.</p>
+          <p class="small text-muted mb-3">Similar properties may still be available.</p>
           <a href="{% if similar %}#similar{% else %}{% url 'properties:list' %}?property_type={{ property.property_type }}&purpose={{ property.purpose }}{% endif %}" class="btn btn-primary w-100">
             <i class="fa-solid fa-magnifying-glass me-1"></i>See similar properties</a>
         </div>
@@ -237,8 +234,7 @@
   </div>
 
   {% if similar %}
-  <h3 class="mt-5 mb-1" id="similar">Similar properties</h3>
-  <p class="text-muted small mb-4">Same type of property, also {{ property.get_purpose_display|lower }}, in the same area or at a similar price (within 30%).</p>
+  <h3 class="mt-5 mb-4" id="similar">Similar properties</h3>
   <div class="row g-4">
     {% for p in similar %}<div class="col-sm-6 col-lg-4 col-xl-3">
       <div class="similar-reason"><i class="fa-solid fa-{% if 'area' in p.similar_reason %}location-dot{% else %}scale-balanced{% endif %} me-1"></i>{{ p.similar_reason }}</div>

@@ -17,7 +17,7 @@
             <div class="text-muted mt-1"><i class="fa-solid fa-lock me-1"></i>Private: the client sees this conversation only on the device they used{% if inquiry.client %} and on their account{% endif %}.</div></dd>
           <dt class="col-sm-3">Received</dt><dd class="col-sm-9">{{ inquiry.created_at|date:"d M Y H:i" }}</dd>
         </dl>
-        <h6 class="mt-3 mb-2">Conversation <small class="text-muted fw-normal">· deleted automatically {{ retention_days }} days after the last message</small></h6>
+        <h6 class="mt-3 mb-2">Conversation</h6>
         <div class="chat-thread">
           <div class="chat-msg theirs">
             <div class="chat-meta">{{ inquiry.name }} · {{ inquiry.created_at|date:"d M Y H:i" }}</div>
@@ -54,7 +54,6 @@
         {% include "partials/form_fields.html" with col="col-12" %}
         <button class="btn btn-primary w-100 mt-3"><i class="fa-regular fa-paper-plane me-1"></i>Send / save</button>
       </form>
-      <p class="small text-muted mt-3 mb-0">Each reply shows under "Agent replies" on the website, where the client can answer you{% if inquiry.email %}, and is also emailed to them{% endif %}.</p>
     </div></div>
     {% else %}
     <div class="alert alert-info">The assigned agent handles responses for your property.</div>

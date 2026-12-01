@@ -48,3 +48,8 @@ WHATSAPP_TOPICS = [
 
 def contact(request):
     return render(request, "pages/contact.html", {"whatsapp_topics": WHATSAPP_TOPICS})
+
+
+def help_page(request):
+    """Guidelines for visitors and owners: finding, asking, safety, listing, the app, privacy."""
+    return render(request, "pages/help.html")

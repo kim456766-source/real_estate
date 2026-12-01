@@ -655,3 +655,9 @@ img { max-width: 100%; }
   .btn-get-app { padding: 7px 10px; font-size: .85rem; gap: 6px; border-radius: 10px; }
   .tp-navbar .navbar-toggler { padding: .3rem .5rem; }
 }
+/* Help page: topic shortcuts */
+.help-topics { display: flex; flex-wrap: wrap; gap: 8px; }
+.help-topics a { border: 1px solid var(--tp-border, #e3e8e5); border-radius: 999px; padding: 6px 14px; font-size: .88rem;
+  color: var(--tp-dark, #1f2933); text-decoration: none; background: #fff; }
+.help-topics a:hover { border-color: var(--tp-green, #146c43); color: var(--tp-green, #146c43); }
+#help .accordion-item { scroll-margin-top: 100px; }  /* not hidden under the sticky menu bar */

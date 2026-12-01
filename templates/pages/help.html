@@ -1,0 +1,114 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Help | {{ site.site_name }}{% endblock %}
+{% block meta_description %}How to find a property, ask an agent, stay safe, list your property and install the {{ site.site_name }} app.{% endblock %}
+{% block content %}
+<div class="container py-4" style="max-width:860px">
+  <div class="eyebrow"><i class="fa-regular fa-circle-question me-1"></i>Help</div>
+  <h1 class="section-title mb-3">How can we help?</h1>
+  <nav class="help-topics mb-4" aria-label="Help topics">
+    <a href="#find">Finding a property</a><a href="#ask">Asking an agent</a><a href="#safety">Staying safe</a>
+    <a href="#owners">Property owners</a><a href="#app">Get the app</a><a href="#privacy">Privacy</a><a href="#contact-us">Contact &amp; reports</a>
+  </nav>
+
+  <div class="accordion" id="help">
+    <div class="accordion-item" id="find">
+      <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#h-find" aria-expanded="true">
+        <i class="fa-solid fa-magnifying-glass me-2 text-green"></i>Finding a property</button></h2>
+      <div id="h-find" class="accordion-collapse collapse show" data-bs-parent="#help"><div class="accordion-body small">
+        <ul class="mb-0">
+          <li>Type a place or a kind of property in the search bar (for example <em>house Kimironko</em>), or use the filters: location, type, buy or rent, price and bedrooms.</li>
+          <li><strong>Hot deals</strong> are properties our team recommends seeing now. Prices are set by the owner and the agent.</li>
+          <li>Tap the <i class="fa-regular fa-heart"></i> heart to save a property. Saved properties stay on your phone or computer; no account needed.</li>
+          <li>Each property page shows <strong>similar properties</strong>: the same type, in the same area or at a similar price.</li>
+        </ul></div></div>
+    </div>
+
+    <div class="accordion-item" id="ask">
+      <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#h-ask">
+        <i class="fa-regular fa-comments me-2 text-green"></i>Asking an agent</button></h2>
+      <div id="h-ask" class="accordion-collapse collapse" data-bs-parent="#help"><div class="accordion-body small">
+        <ul class="mb-0">
+          <li>On a property, under <strong>Ask the agent</strong>, choose a question (or write your own) and write your name. No phone number or email is needed.</li>
+          <li>The agent's reply appears in <strong>Agent replies</strong> (the round button at the bottom right). A red number shows when you have a new reply.</li>
+          <li>Your conversations open on the <strong>same phone or computer</strong> you used to send them. Use that device to read replies and continue.</li>
+          <li>You can also <strong>call</strong> the agent or chat on <strong>WhatsApp</strong> with the buttons on the property page.</li>
+        </ul></div></div>
+    </div>
+
+    <div class="accordion-item" id="safety">
+      <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#h-safety">
+        <i class="fa-solid fa-shield-halved me-2 text-danger"></i>Staying safe</button></h2>
+      <div id="h-safety" class="accordion-collapse collapse" data-bs-parent="#help"><div class="accordion-body small">
+        <ul class="mb-0">
+          <li><strong>Never pay money before visiting the property</strong> and meeting the agent in person.</li>
+          <li>Ask to see the documents (title deed / UPI) before any agreement.</li>
+          <li>Our agents never ask for your password or sign-in code.</li>
+          <li>Something looks wrong (a fake listing, a request for money, wrong information)? Use <strong>Report this listing</strong> on the property page, or <a href="{% url 'report_problem' %}">Report a problem</a>.</li>
+        </ul></div></div>
+    </div>
+
+    <div class="accordion-item" id="owners">
+      <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#h-owners">
+        <i class="fa-solid fa-key me-2 text-warning"></i>Property owners: list your property</button></h2>
+      <div id="h-owners" class="accordion-collapse collapse" data-bs-parent="#help"><div class="accordion-body small">
+        <ol class="mb-2">
+          <li>Tap <strong>Submit your property</strong>, choose the type and whether it is for sale or rent, then add the details and photos. No account needed.</li>
+          <li>You get a <strong>reference number</strong>: keep it to <a href="{% url 'properties:status' %}">check your listing's status</a>.</li>
+          <li>An agent calls you to check the details and arrange photos. Your phone (or computer) shows a notice when an agent accepts your property.</li>
+          <li>Once verified, it goes live on the website and is shared on our social media.</li>
+          <li>Interested clients contact the agent, who arranges visits with you.</li>
+        </ol>
+        <ul class="mb-0">
+          <li>Your name and phone number are only seen by our team. Clients contact the agent.</li>
+          <li>For land: 1 hectare = 10,000 m². Mention the UPI / title deed in the description if you have it.</li>
+          <li>We list houses, apartments, plots, land and commercial properties.</li>
+        </ul></div></div>
+    </div>
+
+    <div class="accordion-item" id="app">
+      <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#h-app">
+        <i class="fa-solid fa-mobile-screen-button me-2 text-green"></i>Get the app</button></h2>
+      <div id="h-app" class="accordion-collapse collapse" data-bs-parent="#help"><div class="accordion-body small">
+        <p class="fw-semibold mb-1"><i class="fa-brands fa-android me-1 text-success"></i>Android (Android 7 or newer)</p>
+        <ol class="mb-3">
+          <li>Tap <strong>Get the app</strong> at the top of the website, then <strong>Download the app</strong>.</li>
+          <li>Open the downloaded file <strong>TheoProperty.apk</strong>.</li>
+          <li>If your phone asks, allow <strong>Install unknown apps</strong> for your browser (normal for apps outside the Play Store), then go back.</li>
+          <li>Tap <strong>Install</strong>, then <strong>Open</strong>.</li>
+        </ol>
+        <p class="fw-semibold mb-1"><i class="fa-brands fa-apple me-1"></i>iPhone</p>
+        <ol class="mb-3">
+          <li>Open the website in <strong>Safari</strong>.</li>
+          <li>Tap <strong>Share</strong> <i class="fa-solid fa-arrow-up-from-bracket"></i>, then <strong>Add to Home Screen</strong>, then <strong>Add</strong>.</li>
+        </ol>
+        <p class="fw-semibold mb-1"><i class="fa-solid fa-display me-1"></i>Computer</p>
+        <p class="mb-2">In Chrome or Edge, click the install icon at the right of the address bar (or the menu → <strong>Install {{ site.site_name }}</strong>).</p>
+        <p class="mb-0"><i class="fa-solid fa-shield-halved me-1"></i>Only download the app from <a href="{% url 'get_app' %}">{{ request.get_host }}/app/</a>.</p>
+      </div></div>
+    </div>
+
+    <div class="accordion-item" id="privacy">
+      <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#h-privacy">
+        <i class="fa-solid fa-lock me-2 text-green"></i>Privacy</button></h2>
+      <div id="h-privacy" class="accordion-collapse collapse" data-bs-parent="#help"><div class="accordion-body small">
+        <ul class="mb-0">
+          <li>Your messages are private: only you and the agent (and our administrators) can read them.</li>
+          <li>Conversations are kept for a year after the last message, then deleted.</li>
+          <li>Saved properties and conversations are linked to your phone or computer, not to an account.</li>
+        </ul></div></div>
+    </div>
+
+    <div class="accordion-item" id="contact-us">
+      <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#h-contact">
+        <i class="fa-regular fa-envelope me-2 text-green"></i>Contact us &amp; report a problem</button></h2>
+      <div id="h-contact" class="accordion-collapse collapse" data-bs-parent="#help"><div class="accordion-body small">
+        <div class="d-flex flex-wrap gap-2">
+          <a href="https://wa.me/{{ site.whatsapp }}" target="_blank" rel="noopener" class="btn btn-success btn-sm"><i class="fa-brands fa-whatsapp me-1"></i>WhatsApp {{ site.whatsapp_display }}</a>
+          <a href="tel:{{ site.phone|cut:' ' }}" class="btn btn-outline-primary btn-sm"><i class="fa-solid fa-phone me-1"></i>{{ site.phone }}</a>
+          <a href="{% url 'report_problem' %}" class="btn btn-outline-danger btn-sm"><i class="fa-regular fa-flag me-1"></i>Report a problem</a>
+        </div></div></div>
+    </div>
+  </div>
+</div>
+{% endblock %}

@@ -57,7 +57,6 @@
 <div class="dash-card mb-3"><div class="card-head"><h6><i class="fa-solid fa-fire me-1" style="color:#d9480f"></i>Hot deal</h6>
   {% if property.is_hot_deal %}<span class="badge badge-hot">Until {{ property.hot_deal_until|date:"d M Y H:i" }}</span>{% endif %}</div>
   <div class="card-body-tp">
-    <p class="small text-muted mb-2">Show this listing at the top of the website as a hot deal, whenever it was posted, until the date you choose. The price stays exactly as it is.</p>
     <form method="post" action="{% url 'dashboard:property_hot_deal' property.pk %}" class="d-flex flex-wrap gap-2 align-items-end">{% csrf_token %}
       <input type="hidden" name="next" value="{{ request.path }}">
       <div><label class="form-label small mb-1" for="hotDays">For</label>

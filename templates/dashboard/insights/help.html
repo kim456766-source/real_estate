@@ -67,6 +67,21 @@
           {% if user.is_admin_role %}Choose "Admins and agents" to share a document with agents: they see it only if it is general or about one of their listings.{% else %}You can upload documents for your own listings; administrators can see them too.{% endif %}</div></div>
       </div>
       <div class="accordion-item">
+        <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#h8">
+          <i class="fa-solid fa-circle-info me-2"></i>Good to know</button></h2>
+        <div id="h8" class="accordion-collapse collapse" data-bs-parent="#{{ a }}"><div class="accordion-body small">
+          <ul class="mb-0">
+            <li><strong>Clients</strong> don't need an account: they are grouped by phone number or email. <strong>Owners</strong>' details are never shown on the website.</li>
+            <li>Your replies in <strong>Inquiries</strong> appear in the client's "Agent replies" on the device they used (and by email when they gave one). Conversations are kept a year after the last message.</li>
+            <li><strong>Offered to you</strong>: properties an administrator offered to several agents. The first to press <em>Take this property</em> gets it; the others are told.</li>
+            <li>When a listing is approved, rejected or deactivated, the owner and the agent are told by email and in the dashboard.</li>
+            {% if user.is_admin_role %}<li><strong>Assign</strong>: one agent (straight away), all agents, or the agents you tick (the first to accept gets it). Release the current agent before offering it to several.</li>
+            <li><strong>Hot deal</strong>: shows a published listing first on the website until the date you choose, whatever its age; the price never changes.</li>
+            <li><strong>Active users</strong>: "online" = active in the last 5 minutes; the page refreshes itself.</li>
+            <li><strong>Agent applications</strong>: self-registered agents stay locked until the super admin approves them.</li>{% endif %}
+          </ul></div></div>
+      </div>
+      <div class="accordion-item">
         <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#h7">
           <i class="fa-solid fa-shield-halved me-2"></i>Signing in and security</button></h2>
         <div id="h7" class="accordion-collapse collapse" data-bs-parent="#{{ a }}"><div class="accordion-body small">

@@ -704,3 +704,19 @@ document.querySelectorAll("form.js-wa-inquiry").forEach(function (form) {
   });
   window.addEventListener("appinstalled", () => btn.remove());
 })();
+
+// Help page: opening /help/#topic (or tapping a topic) opens that section
+(function () {
+  const help = document.getElementById("help");
+  if (!help || !window.bootstrap) return;
+  function openTopic() {
+    const item = location.hash && help.querySelector(location.hash + " .accordion-collapse");
+    if (!item) return;
+    const goThere = () => item.closest(".accordion-item").scrollIntoView({ block: "start" });
+    if (item.classList.contains("show")) { goThere(); return; }
+    item.addEventListener("shown.bs.collapse", goThere, { once: true });  // after the sections finish opening / closing
+    bootstrap.Collapse.getOrCreateInstance(item, { toggle: false }).show();
+  }
+  window.addEventListener("hashchange", openTopic);
+  openTopic();
+})();

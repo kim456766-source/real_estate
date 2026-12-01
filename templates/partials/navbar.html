@@ -23,6 +23,7 @@
         <li class="nav-item"><a class="nav-link {% if ns == 'blog' %}active{% endif %}" href="{% url 'blog:list' %}">Blog</a></li>
         <li class="nav-item"><a class="nav-link {% if url_name == 'about' %}active{% endif %}" href="{% url 'pages:about' %}">About</a></li>
         <li class="nav-item"><a class="nav-link {% if url_name == 'contact' %}active{% endif %}" href="{% url 'pages:contact' %}">Contact</a></li>
+        <li class="nav-item d-xl-none"><a class="nav-link {% if url_name == 'help' %}active{% endif %}" href="{% url 'pages:help' %}">Help</a></li>
       </ul>
       <div class="d-flex align-items-center gap-2">
         <a href="{% url 'favorites:list' %}" class="btn btn-link text-dark position-relative" title="Saved properties">

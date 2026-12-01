@@ -46,8 +46,7 @@ property and read the agent's replies right here; elsewhere it lists this device
     <div id="chatStart" {% if chat_data %}hidden{% endif %}>
       <label for="chatName" class="form-label small fw-semibold mb-1">Your name <span class="text-danger">*</span></label>
       <input type="text" class="form-control mb-2" id="chatName" maxlength="120" placeholder="Write your name" autocomplete="name"
-             value="{% if user.is_authenticated %}{{ user.get_full_name }}{% endif %}" aria-describedby="chatNameHelp">
-      <div id="chatNameHelp" class="small text-muted mb-2">So the agent knows who is asking. No phone or email needed.</div>
+             value="{% if user.is_authenticated %}{{ user.get_full_name }}{% endif %}">
       <div class="chat-chips" role="group" aria-label="Quick questions">
         {% for q in ask_choices %}<button type="button" class="chat-chip">{{ q }}</button>
         {% endfor %}      </div>
@@ -60,7 +59,7 @@ property and read the agent's replies right here; elsewhere it lists this device
       <button class="btn btn-primary chat-send" aria-label="Send"><i class="fa-solid fa-paper-plane"></i></button>
     </div>
     <div class="d-flex justify-content-between align-items-center mt-2 small">
-      <span class="text-muted"><i class="fa-solid fa-lock me-1"></i>Only you and the agent see this.</span>
+      <a href="{% url 'pages:help' %}#ask" class="text-muted"><i class="fa-regular fa-circle-question me-1"></i>Help</a>
       {% if whatsapp_url %}<a href="{{ whatsapp_url }}" target="_blank" rel="noopener" class="text-success fw-semibold"><i class="fa-brands fa-whatsapp me-1"></i>WhatsApp</a>{% endif %}
     </div>
   </form>

@@ -16,14 +16,7 @@
     {% if apk_url %}
     <a href="{{ apk_url }}" download="TheoProperty.apk" class="btn btn-get-app btn-lg w-100 justify-content-center my-2" id="apkDownload">
       <i class="fa-solid fa-download"></i><span>Download the app (APK)</span></a>
-    <ol class="small mb-2">
-      <li>Tap <strong>Download the app</strong>, then open the downloaded file <strong>TheoProperty.apk</strong>.</li>
-      <li>If your phone asks, tap <strong>Settings</strong> and allow <strong>Install unknown apps</strong> for your browser (Chrome),
-        then go back. This is normal for apps that don't come from the Play Store.</li>
-      <li>Tap <strong>Install</strong>, then <strong>Open</strong>. The app appears on your home screen.</li>
-    </ol>
-    <p class="small text-muted mb-0"><i class="fa-solid fa-shield-halved me-1"></i>Only download the app from this page
-      (<strong>{{ request.get_host }}/app/</strong>). Needs Android 7 or newer.</p>
+    <p class="small text-muted mb-0">Android 7 or newer. <a href="{% url 'pages:help' %}#app">Installation steps</a></p>
     {% else %}
     <p class="small mb-2">The Android download will be available here very soon. Meanwhile you can install the app straight from Chrome:</p>
     <ol class="small mb-0">
@@ -33,21 +26,6 @@
     {% endif %}
   </div>
 
-  {# iPhone #}
-  <div class="side-card mb-3" id="iphone">
-    <h2 class="h5 fw-bold"><i class="fa-brands fa-apple me-2"></i>iPhone</h2>
-    <ol class="small mb-0">
-      <li>Open this page in <strong>Safari</strong>.</li>
-      <li>Tap the <strong>Share</strong> button <i class="fa-solid fa-arrow-up-from-bracket"></i>, then <strong>Add to Home Screen</strong>.</li>
-      <li>Tap <strong>Add</strong>. The app appears on your home screen.</li>
-    </ol>
-  </div>
-
-  {# Computer #}
-  <div class="side-card" id="computer">
-    <h2 class="h5 fw-bold"><i class="fa-solid fa-display me-2"></i>Computer</h2>
-    <p class="small mb-0">In Chrome or Edge, click the <strong>install</strong> icon at the right of the address bar (or the
-      <strong>⋮ / …</strong> menu → <strong>Install {{ site.site_name }}</strong>). It opens in its own window.</p>
-  </div>
+  <p class="text-center small mb-0"><i class="fa-brands fa-apple me-1"></i>iPhone or computer? <a href="{% url 'pages:help' %}#app">See how to install</a></p>
 </div>
 {% endblock %}

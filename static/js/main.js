@@ -678,33 +678,25 @@ document.querySelectorAll("form.js-wa-inquiry").forEach(function (form) {
   if ("serviceWorker" in navigator) {
     window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));
   }
-  const box = document.getElementById("appInstall");
-  if (!box) return;
+  const btn = document.getElementById("appInstallBtn");
+  if (!btn) return;
   const installed = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone;
-  let dismissed = false;
-  try { dismissed = Number(localStorage.getItem("tp_app_dismissed") || 0) > Date.now(); } catch (e) {}
-  if (installed || dismissed) return;
+  if (installed) { btn.remove(); return; }  // already using the app
   let promptEvent = null;
-  const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent) && !window.MSStream;
-  window.addEventListener("beforeinstallprompt", function (e) {  // Android Chrome, Edge, desktop Chrome
-    e.preventDefault();
-    promptEvent = e;
-    box.hidden = false;
-  });
-  if (isIOS) box.hidden = false;
-  document.getElementById("appInstallBtn").addEventListener("click", async function () {
-    if (promptEvent) {
+  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); promptEvent = e; });
+  btn.addEventListener("click", async function () {
+    if (promptEvent) {  // Android Chrome, Edge, desktop Chrome: one tap
       promptEvent.prompt();
       const choice = await promptEvent.userChoice;
-      if (choice.outcome === "accepted") box.hidden = true;
+      if (choice.outcome === "accepted") btn.remove();
       promptEvent = null;
-    } else if (isIOS && window.bootstrap) {
-      bootstrap.Modal.getOrCreateInstance(document.getElementById("iosInstall")).show();
+      return;
     }
+    const ua = navigator.userAgent;
+    const kind = /iPhone|iPad|iPod/i.test(ua) ? "ios" : /Android/i.test(ua) ? "android" : "computer";
+    const modal = document.getElementById("appHelp");
+    modal.querySelectorAll("[data-app-steps]").forEach(ol => { ol.hidden = ol.dataset.appSteps !== kind; });
+    if (window.bootstrap) bootstrap.Modal.getOrCreateInstance(modal).show();
   });
-  document.getElementById("appInstallClose").addEventListener("click", function () {
-    box.hidden = true;
-    try { localStorage.setItem("tp_app_dismissed", String(Date.now() + 14 * 86400000)); } catch (e) {}  // ask again in 2 weeks
-  });
-  window.addEventListener("appinstalled", () => { box.hidden = true; });
+  window.addEventListener("appinstalled", () => btn.remove());
 })();

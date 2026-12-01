@@ -5,6 +5,10 @@
       <img src="{% static 'img/logo.png' %}" alt="" class="brand-logo" width="78" height="40">
       <span class="brand-text">Theo<span class="text-green">Property</span></span>
     </a>
+    {# "Get the app": top right on every public page, until the app is installed (see main.js) #}
+    <button type="button" class="btn btn-get-app ms-auto me-2 order-xl-last ms-xl-3 me-xl-0" id="appInstallBtn"
+            title="Install {{ site.site_name }} on your phone or computer: free, opens like a normal app">
+      <i class="fa-solid fa-mobile-screen-button"></i><span>Get the app</span></button>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Menu">
       <span class="navbar-toggler-icon"></span>
     </button>

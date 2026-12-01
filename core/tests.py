@@ -393,9 +393,13 @@ class TheoPropertyTests(TestCase):
         self.assertContains(self.client.get("/offline/"), "You are offline")
         home = self.client.get(reverse("pages:home"))
         self.assertContains(home, 'rel="manifest"')
-        self.assertContains(home, 'id="appInstall"')
-        self.assertContains(home, "Get the app")
-        self.assertNotContains(self.client.get(reverse("pages:about")), 'id="appInstall"')  # only on the home page
+        # big "Get the app" button in the top bar, on every public page (with install steps for any phone)
+        for page in (home, self.client.get(reverse("pages:about"))):
+            header = page.content.decode().split("</nav>")[0]
+            self.assertIn('id="appInstallBtn"', header)
+            self.assertIn("Get the app", header)
+        self.assertContains(home, 'data-app-steps="ios"')
+        self.assertContains(home, 'data-app-steps="android"')
 
     def test_whatsapp_number_formats(self):
         from inquiries.device import whatsapp_number

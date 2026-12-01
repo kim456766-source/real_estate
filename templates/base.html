@@ -82,14 +82,25 @@
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 {% include "partials/my_messages.html" %}
-<div class="modal fade" id="iosInstall" tabindex="-1" aria-labelledby="iosInstallTitle" aria-hidden="true">
+<div class="modal fade" id="appHelp" tabindex="-1" aria-labelledby="appHelpTitle" aria-hidden="true">
   <div class="modal-dialog modal-dialog-centered"><div class="modal-content p-3 text-center">
     <img src="{% static 'img/app-icon-192.png' %}" alt="" width="72" height="72" class="mx-auto mb-2 rounded-4 border">
-    <h2 class="h5 fw-bold" id="iosInstallTitle">Install {{ site.site_name }} on your iPhone</h2>
-    <ol class="text-start small mb-3">
+    <h2 class="h5 fw-bold" id="appHelpTitle">Install the {{ site.site_name }} app</h2>
+    <p class="small text-muted mb-2">Free. It opens like a normal app, from your home screen.</p>
+    <ol class="text-start small mb-3" data-app-steps="ios" hidden>
       <li>Tap the <strong>Share</strong> button <i class="fa-solid fa-arrow-up-from-bracket"></i> at the bottom of Safari.</li>
       <li>Scroll down and tap <strong>Add to Home Screen</strong> <i class="fa-regular fa-square-plus"></i>.</li>
       <li>Tap <strong>Add</strong>. The app appears on your home screen.</li>
+    </ol>
+    <ol class="text-start small mb-3" data-app-steps="android" hidden>
+      <li>Tap the <strong>⋮</strong> menu at the top right of Chrome.</li>
+      <li>Tap <strong>Install app</strong> (or <strong>Add to Home screen</strong>).</li>
+      <li>Tap <strong>Install</strong>. The app appears on your home screen.</li>
+    </ol>
+    <ol class="text-start small mb-3" data-app-steps="computer" hidden>
+      <li>In Chrome or Edge, click the <strong>install</strong> icon <i class="fa-solid fa-display"></i> at the right of the address bar
+        (or the <strong>⋮ / …</strong> menu → <strong>Install {{ site.site_name }}</strong>).</li>
+      <li>Click <strong>Install</strong>. The app opens in its own window.</li>
     </ol>
     <button type="button" class="btn btn-primary" data-bs-dismiss="modal">OK</button>
   </div></div>

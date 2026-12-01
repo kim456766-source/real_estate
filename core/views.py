@@ -103,3 +103,24 @@ self.addEventListener("fetch", e => {
 
 def offline(request):
     return render(request, "offline.html")
+
+
+def assetlinks(request):
+    """Proves to Android that the Theo Property app belongs to this website (full-screen, no browser bar)."""
+    from django.conf import settings
+    from django.http import JsonResponse
+    fingerprints = [f.strip() for f in settings.ANDROID_APP_SHA256.split(",") if f.strip()]
+    data = [{"relation": ["delegate_permission/common.handle_all_urls"],
+             "target": {"namespace": "android_app", "package_name": settings.ANDROID_APP_PACKAGE,
+                        "sha256_cert_fingerprints": fingerprints}}] if fingerprints else []
+    return JsonResponse(data, safe=False)
+
+
+def get_app(request):
+    """'Get the app': download the Android app (APK), with simple steps; iPhone / computer alternatives."""
+    from django.conf import settings
+    from django.contrib.staticfiles import finders
+    from django.templatetags.static import static
+    apk = settings.ANDROID_APK_FILE
+    available = bool(finders.find(apk))
+    return render(request, "pages/get_app.html", {"apk_url": static(apk) if available else ""})

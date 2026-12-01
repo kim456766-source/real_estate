@@ -4,16 +4,18 @@ from django.contrib import admin
 from django.urls import include, path
 
 from accounts import google
-from core.views import healthz, offline, service_worker, web_manifest
+from core.views import assetlinks, get_app, healthz, offline, service_worker, web_manifest
 from dashboard.insights import report_problem
 
 urlpatterns = [
     path("healthz/", healthz, name="healthz"),  # for uptime monitors: keeps the free server awake
-    path("report/", report_problem, name="report_problem"),
+    path("report/", report_problem, name="report_problem"),  # "Report a problem" (anyone)
     # Installable app (Progressive Web App)
     path("manifest.webmanifest", web_manifest, name="web_manifest"),
     path("sw.js", service_worker, name="service_worker"),
-    path("offline/", offline, name="offline"),  # "Report a problem" (anyone)
+    path("offline/", offline, name="offline"),
+    path("app/", get_app, name="get_app"),  # download the Android app (APK)
+    path(".well-known/assetlinks.json", assetlinks, name="assetlinks"),  # proves the Android app is ours
     path("admin/", admin.site.urls),
     # Sign in with Google (staff only). The callback address must match the one set in Google Cloud.
     path("auth/google/", google.google_start, name="google_login"),

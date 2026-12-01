@@ -34,3 +34,6 @@ Thumbs.db
 build/
 dist/
 backups/
+
+# Android app signing key and build files: NEVER put these on GitHub (needed for every app update)
+private/

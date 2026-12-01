@@ -297,3 +297,13 @@ LOGGING = {
     },
 }
 ADMINS = [("Theo Property", os.getenv("ADMIN_ERROR_EMAIL"))] if os.getenv("ADMIN_ERROR_EMAIL") else []
+
+# Android app (APK built from the website with PWABuilder, see private/android/build_apk.py).
+# The APK is downloaded from /app/. ANDROID_APP_SHA256 is the PUBLIC fingerprint of the signing key: Android
+# checks /.well-known/assetlinks.json for it, so the app opens full-screen (no browser bar).
+ANDROID_APP_PACKAGE = "rw.theoproperty.app"
+ANDROID_APP_SHA256 = os.getenv("ANDROID_APP_SHA256",
+    "2C:C8:FA:59:F2:7A:F6:49:24:A8:F8:A1:A9:9E:C9:D4:9E:B4:12:8F:EF:7F:42:3F:93:8E:5A:11:6C:07:FF:33")
+ANDROID_APK_FILE = "app/theo-property.apk"  # inside static/
+import mimetypes  # noqa: E402  (so the APK is served as an Android app, not as a zip)
+mimetypes.add_type("application/vnd.android.package-archive", ".apk")

@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Get the app | {{ site.site_name }}{% endblock %}
+{% block meta_description %}Download the {{ site.site_name }} app for Android: houses, apartments, plots and land across Rwanda.{% endblock %}
+{% block content %}
+<div class="container py-4" style="max-width:720px">
+  <div class="text-center mb-4">
+    <img src="{% static 'img/app-icon-192.png' %}" alt="" width="96" height="96" class="rounded-4 border shadow-sm mb-3">
+    <h1 class="section-title mb-1">Get the {{ site.site_name }} app</h1>
+    <p class="text-muted mb-0">Free. Every listing, hot deals and your conversations with agents, in one tap from your home screen.</p>
+  </div>
+
+  {# Android: the APK #}
+  <div class="side-card mb-3" id="android">
+    <h2 class="h5 fw-bold"><i class="fa-brands fa-android me-2 text-success"></i>Android phones</h2>
+    {% if apk_url %}
+    <a href="{{ apk_url }}" download="TheoProperty.apk" class="btn btn-get-app btn-lg w-100 justify-content-center my-2" id="apkDownload">
+      <i class="fa-solid fa-download"></i><span>Download the app (APK)</span></a>
+    <ol class="small mb-2">
+      <li>Tap <strong>Download the app</strong>, then open the downloaded file <strong>TheoProperty.apk</strong>.</li>
+      <li>If your phone asks, tap <strong>Settings</strong> and allow <strong>Install unknown apps</strong> for your browser (Chrome),
+        then go back. This is normal for apps that don't come from the Play Store.</li>
+      <li>Tap <strong>Install</strong>, then <strong>Open</strong>. The app appears on your home screen.</li>
+    </ol>
+    <p class="small text-muted mb-0"><i class="fa-solid fa-shield-halved me-1"></i>Only download the app from this page
+      (<strong>{{ request.get_host }}/app/</strong>). Needs Android 7 or newer.</p>
+    {% else %}
+    <p class="small mb-2">The Android download will be available here very soon. Meanwhile you can install the app straight from Chrome:</p>
+    <ol class="small mb-0">
+      <li>Tap the <strong>⋮</strong> menu at the top right of Chrome.</li>
+      <li>Tap <strong>Install app</strong> (or <strong>Add to Home screen</strong>), then <strong>Install</strong>.</li>
+    </ol>
+    {% endif %}
+  </div>
+
+  {# iPhone #}
+  <div class="side-card mb-3" id="iphone">
+    <h2 class="h5 fw-bold"><i class="fa-brands fa-apple me-2"></i>iPhone</h2>
+    <ol class="small mb-0">
+      <li>Open this page in <strong>Safari</strong>.</li>
+      <li>Tap the <strong>Share</strong> button <i class="fa-solid fa-arrow-up-from-bracket"></i>, then <strong>Add to Home Screen</strong>.</li>
+      <li>Tap <strong>Add</strong>. The app appears on your home screen.</li>
+    </ol>
+  </div>
+
+  {# Computer #}
+  <div class="side-card" id="computer">
+    <h2 class="h5 fw-bold"><i class="fa-solid fa-display me-2"></i>Computer</h2>
+    <p class="small mb-0">In Chrome or Edge, click the <strong>install</strong> icon at the right of the address bar (or the
+      <strong>⋮ / …</strong> menu → <strong>Install {{ site.site_name }}</strong>). It opens in its own window.</p>
+  </div>
+</div>
+{% endblock %}

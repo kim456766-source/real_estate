@@ -401,6 +401,17 @@ class TheoPropertyTests(TestCase):
         self.assertContains(home, 'data-app-steps="ios"')
         self.assertContains(home, 'data-app-steps="android"')
 
+    def test_android_app_download_and_ownership(self):
+        page = self.client.get(reverse("get_app"))
+        self.assertContains(page, "Android phones")
+        self.assertContains(page, "Add to Home Screen")
+        with self.settings(ANDROID_APP_SHA256=""):
+            self.assertEqual(self.client.get("/.well-known/assetlinks.json").json(), [])
+        with self.settings(ANDROID_APP_SHA256="AA:BB:CC"):
+            data = self.client.get("/.well-known/assetlinks.json").json()
+            self.assertEqual(data[0]["target"]["package_name"], "rw.theoproperty.app")
+            self.assertEqual(data[0]["target"]["sha256_cert_fingerprints"], ["AA:BB:CC"])
+
     def test_whatsapp_number_formats(self):
         from inquiries.device import whatsapp_number
         for raw in ("0788 123 456", "+250 788 123 456", "250788123456", "788123456", "00250788123456"):

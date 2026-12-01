@@ -685,7 +685,11 @@ document.querySelectorAll("form.js-wa-inquiry").forEach(function (form) {
   let promptEvent = null;
   window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); promptEvent = e; });
   btn.addEventListener("click", async function () {
-    if (promptEvent) {  // Android Chrome, Edge, desktop Chrome: one tap
+    if (/Android/i.test(navigator.userAgent)) {  // Android: the real app (APK) from the download page
+      location.href = "/app/#android";
+      return;
+    }
+    if (promptEvent) {  // computers (Chrome / Edge): one tap
       promptEvent.prompt();
       const choice = await promptEvent.userChoice;
       if (choice.outcome === "accepted") btn.remove();

@@ -7,9 +7,11 @@
         </a>
         <p class="small">{{ site.about|truncatewords:30 }}</p>
         <div class="d-flex gap-3 fs-5">
-          {% if site.facebook %}<a href="{{ site.facebook }}" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>{% endif %}
-          {% if site.instagram %}<a href="{{ site.instagram }}" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>{% endif %}
-          {% if site.x_twitter %}<a href="{{ site.x_twitter }}" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>{% endif %}
+          {% if site.facebook %}<a href="{{ site.facebook }}" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><i class="fa-brands fa-facebook"></i></a>{% endif %}
+          {% if site.instagram %}<a href="{{ site.instagram }}" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram"></i></a>{% endif %}
+          {% if site.tiktok %}<a href="{{ site.tiktok }}" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>{% endif %}
+          {% if site.youtube %}<a href="{{ site.youtube }}" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><i class="fa-brands fa-youtube"></i></a>{% endif %}
+          {% if site.x_twitter %}<a href="{{ site.x_twitter }}" target="_blank" rel="noopener" aria-label="X" title="X"><i class="fa-brands fa-x-twitter"></i></a>{% endif %}
           <a href="https://wa.me/{{ site.whatsapp }}" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
         </div>
       </div>

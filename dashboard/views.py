@@ -1231,7 +1231,13 @@ class SiteSettingForm(BootstrapFormMixin, forms.ModelForm):
     class Meta:
         model = SiteSetting
         fields = "__all__"
-        widgets = {"about": forms.Textarea(attrs={"rows": 3})}
+        widgets = {"about": forms.Textarea(attrs={"rows": 3}),
+                   # Social media: paste the full link of your page (empty = not shown on the website)
+                   "facebook": forms.URLInput(attrs={"placeholder": "https://www.facebook.com/yourpage"}),
+                   "instagram": forms.URLInput(attrs={"placeholder": "https://www.instagram.com/yourname"}),
+                   "tiktok": forms.URLInput(attrs={"placeholder": "https://www.tiktok.com/@yourname"}),
+                   "youtube": forms.URLInput(attrs={"placeholder": "https://www.youtube.com/@yourchannel"}),
+                   "x_twitter": forms.URLInput(attrs={"placeholder": "https://x.com/yourname"})}
 
 
 @admin_required

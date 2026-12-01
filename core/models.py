@@ -58,7 +58,9 @@ class SiteSetting(models.Model):
     about = models.TextField(default="Theo Property connects property owners, agents and clients across Rwanda.")
     facebook = models.URLField(blank=True)
     instagram = models.URLField(blank=True)
-    x_twitter = models.URLField(blank=True)
+    x_twitter = models.URLField("X (Twitter)", blank=True)
+    tiktok = models.URLField("TikTok", blank=True)
+    youtube = models.URLField("YouTube", blank=True)
 
     def __str__(self):
         return "Site settings"

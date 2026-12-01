@@ -357,6 +357,22 @@ class TheoPropertyTests(TestCase):
         self.login(self.agent2)
         self.assertNotContains(self.client.get(url), "Alice Buyer")
 
+    def test_social_media_links(self):
+        from core.models import SiteSetting
+        site = SiteSetting.load()
+        site.instagram = "https://www.instagram.com/theoproperty"
+        site.tiktok = "https://www.tiktok.com/@theoproperty"
+        site.save()
+        for name in ("pages:home", "pages:contact"):
+            r = self.client.get(reverse(name))
+            self.assertContains(r, 'href="https://www.tiktok.com/@theoproperty"')
+            self.assertContains(r, 'href="https://www.instagram.com/theoproperty"')
+        self.assertNotContains(self.client.get(reverse("pages:home")), "fa-youtube")  # empty ones are hidden
+        self.login(self.admin)
+        page = self.client.get(reverse("dashboard:settings"))
+        self.assertContains(page, 'name="site-tiktok"')
+        self.assertContains(page, 'name="site-youtube"')
+
     def test_whatsapp_number_formats(self):
         from inquiries.device import whatsapp_number
         for raw in ("0788 123 456", "+250 788 123 456", "250788123456", "788123456", "00250788123456"):

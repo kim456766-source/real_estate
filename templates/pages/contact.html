@@ -43,6 +43,17 @@
           <div class="col-md-6 d-flex gap-3"><i class="fa-solid fa-location-dot fa-lg text-green mt-1"></i><div><strong>Office</strong><br>{{ site.address }}</div></div>
           <div class="col-md-6 d-flex gap-3"><i class="fa-regular fa-clock fa-lg text-green mt-1"></i><div><strong>Opening hours</strong><br>Monday – Saturday, 8:00 – 18:00</div></div>
         </div>
+        {% if site.facebook or site.instagram or site.tiktok or site.youtube or site.x_twitter %}
+        <hr>
+        <div class="small fw-semibold mb-2">Follow us for new properties</div>
+        <div class="d-flex flex-wrap gap-2">
+          {% if site.facebook %}<a href="{{ site.facebook }}" target="_blank" rel="noopener" class="btn btn-outline-primary btn-sm"><i class="fa-brands fa-facebook me-1"></i>Facebook</a>{% endif %}
+          {% if site.instagram %}<a href="{{ site.instagram }}" target="_blank" rel="noopener" class="btn btn-outline-primary btn-sm"><i class="fa-brands fa-instagram me-1"></i>Instagram</a>{% endif %}
+          {% if site.tiktok %}<a href="{{ site.tiktok }}" target="_blank" rel="noopener" class="btn btn-outline-primary btn-sm"><i class="fa-brands fa-tiktok me-1"></i>TikTok</a>{% endif %}
+          {% if site.youtube %}<a href="{{ site.youtube }}" target="_blank" rel="noopener" class="btn btn-outline-primary btn-sm"><i class="fa-brands fa-youtube me-1"></i>YouTube</a>{% endif %}
+          {% if site.x_twitter %}<a href="{{ site.x_twitter }}" target="_blank" rel="noopener" class="btn btn-outline-primary btn-sm"><i class="fa-brands fa-x-twitter me-1"></i>X</a>{% endif %}
+        </div>
+        {% endif %}
       </div>
     </div>
   </div>

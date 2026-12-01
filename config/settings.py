@@ -307,3 +307,5 @@ ANDROID_APP_SHA256 = os.getenv("ANDROID_APP_SHA256",
 ANDROID_APK_FILE = "app/theo-property.apk"  # inside static/
 import mimetypes  # noqa: E402  (so the APK is served as an Android app, not as a zip)
 mimetypes.add_type("application/vnd.android.package-archive", ".apk")
+# WhiteNoise serves static files with its own type list: make sure the APK is sent as an Android app
+WHITENOISE_MIMETYPES = {".apk": "application/vnd.android.package-archive"}

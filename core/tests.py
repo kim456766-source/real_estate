@@ -411,6 +411,8 @@ class TheoPropertyTests(TestCase):
             data = self.client.get("/.well-known/assetlinks.json").json()
             self.assertEqual(data[0]["target"]["package_name"], "rw.theoproperty.app")
             self.assertEqual(data[0]["target"]["sha256_cert_fingerprints"], ["AA:BB:CC"])
+        from django.conf import settings
+        self.assertEqual(settings.WHITENOISE_MIMETYPES[".apk"], "application/vnd.android.package-archive")
 
     def test_whatsapp_number_formats(self):
         from inquiries.device import whatsapp_number

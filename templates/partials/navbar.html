@@ -8,7 +8,7 @@
     {# "Get the app": top right on every public page, until the app is installed (see main.js) #}
     <button type="button" class="btn btn-get-app ms-auto me-2 order-xl-last ms-xl-3 me-xl-0" id="appInstallBtn"
             title="{% blocktranslate with name=site.site_name %}Install {{ name }} on your phone or computer: free, opens like a normal app{% endblocktranslate %}">
-      <i class="fa-solid fa-mobile-screen-button"></i><span class="d-none d-sm-inline">{% translate "Get the app" %}</span><span class="d-sm-none">{% translate "Get app" %}</span></button>
+      <i class="fa-solid fa-mobile-screen-button"></i><span>{% translate "Get the app" %}</span></button>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="{% translate 'Menu' %}">
       <span class="navbar-toggler-icon"></span>
     </button>
@@ -26,7 +26,6 @@
         <li class="nav-item d-xl-none"><a class="nav-link {% if url_name == 'help' %}active{% endif %}" href="{% url 'pages:help' %}">{% translate "Help" %}</a></li>
       </ul>
       <div class="d-flex align-items-center gap-2">
-        {% include "partials/language_menu.html" with button_class="btn-light btn-sm" %}
         <a href="{% url 'favorites:list' %}" class="btn btn-link text-dark position-relative" title="{% translate 'Saved properties' %}" aria-label="{% translate 'Saved properties' %}">
           <i class="fa-regular fa-heart"></i>
           {% if fav_ids %}<span class="badge rounded-pill bg-danger notif-badge">{{ fav_ids|length }}</span>{% endif %}

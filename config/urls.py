@@ -15,7 +15,6 @@ urlpatterns = [
     path("manifest.webmanifest", web_manifest, name="web_manifest"),
     path("sw.js", service_worker, name="service_worker"),
     path("offline/", offline, name="offline"),
-    path("i18n/", include("django.conf.urls.i18n")),  # language menu (set_language)
     path("app/", get_app, name="get_app"),  # download the Android app (APK)
     path(".well-known/assetlinks.json", assetlinks, name="assetlinks"),  # proves the Android app is ours
     path("admin/", admin.site.urls),

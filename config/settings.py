@@ -58,7 +58,6 @@ MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
     "whitenoise.middleware.WhiteNoiseMiddleware",  # serves static files in production
     "django.contrib.sessions.middleware.SessionMiddleware",
-    "django.middleware.locale.LocaleMiddleware",  # language: the visitor's choice, else the phone's language
     "django.middleware.common.CommonMiddleware",
     "django.middleware.csrf.CsrfViewMiddleware",
     "django.contrib.auth.middleware.AuthenticationMiddleware",
@@ -121,7 +120,9 @@ LANGUAGE_CODE = "en"  # default language
 # Website languages. The visitor's phone language is used when it is one of these (else English);
 # the language menu in the top bar changes it (remembered in a cookie). Translations: locale/<code>/.
 from django.utils.translation import gettext_lazy as _  # noqa: E402
-LANGUAGES = [("en", _("English")), ("fr", _("French")), ("rw", _("Kinyarwanda")), ("sw", _("Swahili"))]
+# English only for now. French / Kinyarwanda / Swahili translations are kept in locale/ (switched off):
+# to turn them back on, add the languages here and "django.middleware.locale.LocaleMiddleware" to MIDDLEWARE.
+LANGUAGES = [("en", _("English"))]
 LOCALE_PATHS = [BASE_DIR / "locale"]
 LANGUAGE_COOKIE_NAME = "tp_language"
 LANGUAGE_COOKIE_AGE = 365 * 24 * 60 * 60

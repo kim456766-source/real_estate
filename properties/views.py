@@ -9,6 +9,7 @@ from django.http import Http404, JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
 from django.views.decorators.http import require_POST
+from django.utils.translation import gettext as _, gettext_lazy
 
 from core.security import safe_next_url
 from core.utils import client_ip
@@ -27,23 +28,23 @@ from .utils import PHOTO_UPLOAD_FAILED, PhotoUploadError, save_property_images, 
 
 # Public "category" pages are the listing page with a preset filter.
 PRESETS = {
-    "buy": {"title": "Properties for Sale", "filters": {"purpose": Property.Purpose.SALE}},
-    "rent": {"title": "Properties for Rent", "filters": {"purpose": Property.Purpose.RENT}},
-    "land": {"title": "Plots & Land", "filters": {"property_type__in": Property.LAND_TYPES}},
-    "commercial": {"title": "Commercial Properties",
+    "buy": {"title": gettext_lazy("Properties for Sale"), "filters": {"purpose": Property.Purpose.SALE}},
+    "rent": {"title": gettext_lazy("Properties for Rent"), "filters": {"purpose": Property.Purpose.RENT}},
+    "land": {"title": gettext_lazy("Plots & Land"), "filters": {"property_type__in": Property.LAND_TYPES}},
+    "commercial": {"title": gettext_lazy("Commercial Properties"),
                    "filters": {"property_type__in": [Property.PropertyType.COMMERCIAL, Property.PropertyType.OFFICE]}},
-    "deals": {"title": "Hot Deals", "hot": True,
-              "subtitle": "Properties our team has picked for you right now."},
+    "deals": {"title": gettext_lazy("Hot Deals"), "hot": True,
+              "subtitle": gettext_lazy("Properties our team has picked for you right now.")},
 }
 
 SUBMISSIONS_PER_HOUR = 5
 # Questions a client can choose on a property page: the chosen one is sent to the agent in "Agent replies"
 ASK_CHOICES = [
-    "Is this property still available?",
-    "Can we schedule a time to view it?",
-    "Is the price negotiable?",
-    "Are the documents ready?",
-    "Where exactly is it located?",
+    gettext_lazy("Is this property still available?"),
+    gettext_lazy("Can we schedule a time to view it?"),
+    gettext_lazy("Is the price negotiable?"),
+    gettext_lazy("Are the documents ready?"),
+    gettext_lazy("Where exactly is it located?"),
 ]
 
 
@@ -57,7 +58,7 @@ def public_properties():
 def property_list(request, preset=None):
     refresh_if_stale()
     qs = recommended(public_properties())  # hot deals, new, featured, trending first (unless the visitor sorts)
-    title, subtitle = "All Properties", ""
+    title, subtitle = _("All Properties"), ""
     if preset:
         conf = PRESETS[preset]
         qs = qs.filter(Property.hot_deal_q()) if conf.get("hot") else qs.filter(**conf["filters"])
@@ -127,7 +128,7 @@ def property_detail(request, slug):
         "can_edit": staff and can_edit_property(user, prop),
         "can_manage": staff and can_manage_listing(user, prop),
         "can_publish": staff and can_publish(user, prop),
-        "whatsapp_url": agent_whatsapp_url(request, prop, f"Hello, I am interested in {prop.title} ({prop.reference})."),
+        "whatsapp_url": agent_whatsapp_url(request, prop, _("Hello, I am interested in %(title)s (%(ref)s).") % {"title": prop.title, "ref": prop.reference}),
         # "Agent replies" chat box: about this property (continues this device's conversation, if any)
         "chat_property": prop if prop.is_public and not prop.is_taken else None,
         # Agents / admins: the chat box lists every client conversation about this listing (to answer in the dashboard)
@@ -166,7 +167,7 @@ def submit_property(request):
     valid = ptype in PUBLIC_TYPE_VALUES and purpose in ("sale", "rent")
     if not valid or "change" in request.GET:
         if not valid and (request.GET or request.method == "POST"):
-            messages.error(request, "Please choose one of the property types below and whether it is for sale or rent.")
+            messages.error(request, _("Please choose one of the property types below and whether it is for sale or rent."))
         return render(request, "properties/submit_choose.html", {
             "types": PUBLIC_TYPES, "purposes": PUBLIC_PURPOSES,
             "selected_type": ptype if ptype in PUBLIC_TYPE_VALUES else "",
@@ -180,8 +181,8 @@ def submit_property(request):
     if request.method == "POST":
         key = f"property-submit:{client_ip(request)}"
         if cache.get(key, 0) >= SUBMISSIONS_PER_HOUR:
-            messages.error(request, "Too many submissions from your connection. Please try again later "
-                                    "or contact us directly.")
+            messages.error(request, _("Too many submissions from your connection. Please try again later "
+                                      "or contact us directly."))
             return render(request, "properties/submit.html", ctx)
         if form.is_valid():
             prop = form.save(commit=False)
@@ -243,7 +244,7 @@ def submission_status(request):
         if candidate and same_phone(candidate.owner_phone, form.cleaned_data["phone"]):
             prop = candidate
         else:
-            messages.error(request, "No property found with that reference and phone number.")
+            messages.error(request, _("No property found with that reference and phone number."))
     return render(request, "properties/status.html", {"form": form, "property": prop})
 
 
@@ -255,16 +256,18 @@ def owner_update(prop):
     """(key, kind, text) of the latest news for the owner, or None while nothing has happened yet."""
     agent = prop.agent.get_full_name() or prop.agent.username if prop.agent else ""
     if prop.approval_status == Property.Approval.REJECTED:
-        reason = f" Reason: {prop.rejection_reason}" if prop.rejection_reason else ""
-        return ("rejected", "danger", f"Your property {prop.reference} was not accepted.{reason}")
+        text = _("Your property %(ref)s was not accepted.") % {"ref": prop.reference}
+        if prop.rejection_reason:
+            text += " " + _("Reason: %(reason)s") % {"reason": prop.rejection_reason}
+        return ("rejected", "danger", text)
     if prop.approval_status == Property.Approval.APPROVED and not prop.is_taken:
-        return ("live", "success", f"Your property {prop.reference} is now live on our website"
-                + (f", handled by {agent}." if agent else "."))
+        text = (_("Your property %(ref)s is now live on our website, handled by %(agent)s.") if agent
+                else _("Your property %(ref)s is now live on our website."))
+        return ("live", "success", text % {"ref": prop.reference, "agent": agent})
     if prop.agent_id and prop.approval_status == Property.Approval.PENDING:
-        phone = f" on {prop.owner_phone}" if prop.owner_phone else ""
         return (f"accepted:{prop.agent_id}", "success",
-                f"Good news: your property {prop.reference} was accepted. {agent}, our agent, will call you{phone} "
-                "to check the details and arrange photos.")
+                _("Good news: your property %(ref)s was accepted. %(agent)s, our agent, will call you to check the "
+                  "details and arrange photos.") % {"ref": prop.reference, "agent": agent})
     return None
 
 

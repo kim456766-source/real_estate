@@ -9,6 +9,7 @@ Nothing qualifies -> nothing is shown (better than unrelated listings).
 from decimal import Decimal
 
 from django.db.models import Q
+from django.utils.translation import gettext as _
 
 PRICE_RANGE = Decimal("0.30")
 MAX_SHOWN = 4
@@ -42,12 +43,13 @@ def similar_properties(prop, queryset, limit=MAX_SHOWN):
         if not (same_area or close_price):
             continue
         place = p.sector if same_sector else p.district
+        p.similar_area = same_area
         if same_area and close_price:
-            p.similar_reason = f"Same area ({place}) · similar price"
+            p.similar_reason = _("Same area (%(place)s) · similar price") % {"place": place}
         elif same_area:
-            p.similar_reason = f"Same area ({place})"
+            p.similar_reason = _("Same area (%(place)s)") % {"place": place}
         else:
-            p.similar_reason = "Similar price"
+            p.similar_reason = _("Similar price")
         tier = 0 if (same_area and close_price) else 1 if same_area else 2
         gap = abs(p.price - prop.price) / prop.price if prop.price else Decimal(0)
         if p.currency != prop.currency:

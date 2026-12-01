@@ -1,38 +1,39 @@
-{% load static %}{% with url_name=request.resolver_match.url_name ns=request.resolver_match.namespace %}
+{% load static i18n %}{% with url_name=request.resolver_match.url_name ns=request.resolver_match.namespace %}
 <nav class="navbar navbar-expand-xl tp-navbar sticky-top py-3">
   <div class="container">
-    <a class="navbar-brand d-flex align-items-center gap-2" href="{% url 'pages:home' %}" aria-label="Theo Property home">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="{% url 'pages:home' %}" aria-label="{% blocktranslate with name=site.site_name %}{{ name }} home{% endblocktranslate %}">
       <img src="{% static 'img/logo.png' %}" alt="" class="brand-logo" width="78" height="40">
       <span class="brand-text">Theo<span class="text-green">Property</span></span>
     </a>
     {# "Get the app": top right on every public page, until the app is installed (see main.js) #}
     <button type="button" class="btn btn-get-app ms-auto me-2 order-xl-last ms-xl-3 me-xl-0" id="appInstallBtn"
-            title="Install {{ site.site_name }} on your phone or computer: free, opens like a normal app">
-      <i class="fa-solid fa-mobile-screen-button"></i><span>Get the app</span></button>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Menu">
+            title="{% blocktranslate with name=site.site_name %}Install {{ name }} on your phone or computer: free, opens like a normal app{% endblocktranslate %}">
+      <i class="fa-solid fa-mobile-screen-button"></i><span class="d-none d-sm-inline">{% translate "Get the app" %}</span><span class="d-sm-none">{% translate "Get app" %}</span></button>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="{% translate 'Menu' %}">
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="mainNav">
       <ul class="navbar-nav mx-auto gap-xl-1">
-        <li class="nav-item"><a class="nav-link {% if url_name == 'home' %}active{% endif %}" href="{% url 'pages:home' %}">Home</a></li>
-        <li class="nav-item"><a class="nav-link nav-hot {% if url_name == 'deals' %}active{% endif %}" href="{% url 'properties:deals' %}"><i class="fa-solid fa-fire me-1"></i>Hot deals</a></li>
-        <li class="nav-item"><a class="nav-link {% if url_name == 'buy' %}active{% endif %}" href="{% url 'properties:buy' %}">Buy</a></li>
-        <li class="nav-item"><a class="nav-link {% if url_name == 'rent' %}active{% endif %}" href="{% url 'properties:rent' %}">Rent</a></li>
-        <li class="nav-item"><a class="nav-link {% if url_name == 'land' %}active{% endif %}" href="{% url 'properties:land' %}">Plots &amp; Land</a></li>
-        <li class="nav-item"><a class="nav-link {% if url_name == 'commercial' %}active{% endif %}" href="{% url 'properties:commercial' %}">Commercial</a></li>
-        <li class="nav-item"><a class="nav-link {% if ns == 'blog' %}active{% endif %}" href="{% url 'blog:list' %}">Blog</a></li>
-        <li class="nav-item"><a class="nav-link {% if url_name == 'about' %}active{% endif %}" href="{% url 'pages:about' %}">About</a></li>
-        <li class="nav-item"><a class="nav-link {% if url_name == 'contact' %}active{% endif %}" href="{% url 'pages:contact' %}">Contact</a></li>
-        <li class="nav-item d-xl-none"><a class="nav-link {% if url_name == 'help' %}active{% endif %}" href="{% url 'pages:help' %}">Help</a></li>
+        <li class="nav-item"><a class="nav-link {% if url_name == 'home' %}active{% endif %}" href="{% url 'pages:home' %}">{% translate "Home" %}</a></li>
+        <li class="nav-item"><a class="nav-link nav-hot {% if url_name == 'deals' %}active{% endif %}" href="{% url 'properties:deals' %}"><i class="fa-solid fa-fire me-1"></i>{% translate "Hot deals" %}</a></li>
+        <li class="nav-item"><a class="nav-link {% if url_name == 'buy' %}active{% endif %}" href="{% url 'properties:buy' %}">{% translate "Buy" %}</a></li>
+        <li class="nav-item"><a class="nav-link {% if url_name == 'rent' %}active{% endif %}" href="{% url 'properties:rent' %}">{% translate "Rent" %}</a></li>
+        <li class="nav-item"><a class="nav-link {% if url_name == 'land' %}active{% endif %}" href="{% url 'properties:land' %}">{% translate "Plots & Land" %}</a></li>
+        <li class="nav-item"><a class="nav-link {% if url_name == 'commercial' %}active{% endif %}" href="{% url 'properties:commercial' %}">{% translate "Commercial" %}</a></li>
+        <li class="nav-item"><a class="nav-link {% if ns == 'blog' %}active{% endif %}" href="{% url 'blog:list' %}">{% translate "Blog" %}</a></li>
+        <li class="nav-item"><a class="nav-link {% if url_name == 'about' %}active{% endif %}" href="{% url 'pages:about' %}">{% translate "About" %}</a></li>
+        <li class="nav-item"><a class="nav-link {% if url_name == 'contact' %}active{% endif %}" href="{% url 'pages:contact' %}">{% translate "Contact" %}</a></li>
+        <li class="nav-item d-xl-none"><a class="nav-link {% if url_name == 'help' %}active{% endif %}" href="{% url 'pages:help' %}">{% translate "Help" %}</a></li>
       </ul>
       <div class="d-flex align-items-center gap-2">
-        <a href="{% url 'favorites:list' %}" class="btn btn-link text-dark position-relative" title="Saved properties">
+        {% include "partials/language_menu.html" with button_class="btn-light btn-sm" %}
+        <a href="{% url 'favorites:list' %}" class="btn btn-link text-dark position-relative" title="{% translate 'Saved properties' %}" aria-label="{% translate 'Saved properties' %}">
           <i class="fa-regular fa-heart"></i>
           {% if fav_ids %}<span class="badge rounded-pill bg-danger notif-badge">{{ fav_ids|length }}</span>{% endif %}
         </a>
         {# Sign In is not in the header (only agents and admins use it): it is at the bottom of the page, in the footer #}
         {% if user.is_authenticated and user.uses_dashboard %}
-          <a href="{% url 'accounts:after_login' %}" class="btn btn-outline-primary btn-staff"><i class="fa-regular fa-user me-1"></i>My account</a>
+          <a href="{% url 'accounts:after_login' %}" class="btn btn-outline-primary btn-staff"><i class="fa-regular fa-user me-1"></i>{% translate "My account" %}</a>
         {% endif %}
       </div>
     </div>
@@ -41,8 +42,8 @@
 {% if ns != 'properties' or url_name != 'submit' and url_name != 'submit_done' and url_name != 'status' %}
 <div class="owner-bar">
   <div class="container d-flex flex-wrap align-items-center justify-content-center justify-content-md-between gap-2">
-    <span class="owner-bar-text"><i class="fa-solid fa-key me-2"></i><strong>Property owner?</strong><span class="d-none d-md-inline"> Sell or rent your house, apartment, plot, land or commercial property with us. No account needed.</span><span class="d-md-none"> Sell or rent with us.</span></span>
-    <a href="{% url 'properties:submit' %}" class="btn btn-owner-cta"><i class="fa-solid fa-paper-plane me-1"></i>Submit your property</a>
+    <span class="owner-bar-text"><i class="fa-solid fa-key me-2"></i><strong>{% translate "Property owner?" %}</strong><span class="d-none d-md-inline"> {% translate "Sell or rent your house, apartment, plot, land or commercial property with us. No account needed." %}</span><span class="d-md-none"> {% translate "Sell or rent with us." %}</span></span>
+    <a href="{% url 'properties:submit' %}" class="btn btn-owner-cta"><i class="fa-solid fa-paper-plane me-1"></i>{% translate "Submit your property" %}</a>
   </div>
 </div>
 {% endif %}
@@ -54,11 +55,11 @@
       <div class="live-search-box">
         <i class="fa-solid fa-magnifying-glass live-search-icon" aria-hidden="true"></i>
         <input type="search" name="q" value="{% if ns == 'properties' %}{{ request.GET.q }}{% endif %}" maxlength="80"
-               placeholder="Search a house, apartment, plot or place, e.g. house Kimironko"
-               aria-label="Search properties" role="combobox" aria-autocomplete="list" aria-expanded="false"
+               placeholder="{% translate 'Search a house, apartment, plot or place, e.g. house Kimironko' %}"
+               aria-label="{% translate 'Search properties' %}" role="combobox" aria-autocomplete="list" aria-expanded="false"
                aria-controls="liveSearchList" enterkeyhint="search" spellcheck="false">
-        <button type="button" class="live-search-clear" aria-label="Clear search" hidden><i class="fa-solid fa-xmark"></i></button>
-        <button type="submit" class="live-search-go" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+        <button type="button" class="live-search-clear" aria-label="{% translate 'Clear search' %}" hidden><i class="fa-solid fa-xmark"></i></button>
+        <button type="submit" class="live-search-go" aria-label="{% translate 'Search' %}"><i class="fa-solid fa-magnifying-glass"></i></button>
       </div>
       <div class="live-search-list" id="liveSearchList" role="listbox" hidden></div>
     </form>

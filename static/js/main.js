@@ -1,4 +1,5 @@
 // Theo Property front-end helpers
+if (!window.T) window.T = function (k) { return k; };  // (dashboard pages: no translations loaded)
 (function () {
   "use strict";
 
@@ -10,7 +11,7 @@
     '<g fill="none" stroke="#1a8754" stroke-width="14" stroke-linejoin="round" opacity=".45">' +
     '<rect x="290" y="220" width="220" height="160" rx="16"/><circle cx="345" cy="270" r="18"/>' +
     '<path d="M300 365l70-70 50 45 35-30 45 55"/></g>' +
-    '<text x="400" y="430" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" fill="#1a8754" opacity=".7">Photo not available</text></svg>');
+    '<text x="400" y="430" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" fill="#1a8754" opacity=".7">' + T("photo_missing") + '</text></svg>');
   function useFallback(img) {
     if (!img || img.dataset.fallback || img.src.startsWith("data:")) return;
     img.dataset.fallback = "1";
@@ -49,7 +50,7 @@
         const icon = btn.querySelector("i");
         if (icon) icon.className = data.favorited ? "fa-solid fa-heart" : "fa-regular fa-heart";
         const label = btn.querySelector(".fav-label");
-        if (label) label.textContent = data.favorited ? "Saved" : "Save";
+        if (label) label.textContent = data.favorited ? T("saved") : T("save");
       });
     } catch (err) { form.submit(); }
   });
@@ -70,8 +71,8 @@
       try { await navigator.share({ title: title, text: title, url: url }); } catch (err) { /* cancelled */ }
       return;
     }
-    try { await navigator.clipboard.writeText(url); toast("Link copied"); }
-    catch (err) { window.prompt("Copy this link:", url); }
+    try { await navigator.clipboard.writeText(url); toast(T("link_copied")); }
+    catch (err) { window.prompt(T("copy_link"), url); }
   });
 
   // Sign In: show / hide password, and the pop-up signs in without leaving the page
@@ -81,7 +82,7 @@
     const input = document.getElementById(btn.dataset.togglePassword);
     const show = input.type === "password";
     input.type = show ? "text" : "password";
-    btn.setAttribute("aria-label", show ? "Hide password" : "Show password");
+    btn.setAttribute("aria-label", show ? T("hide_password") : T("show_password"));
     btn.innerHTML = show ? '<i class="fa-regular fa-eye-slash"></i>' : '<i class="fa-regular fa-eye"></i>';
   });
   const signInModal = document.getElementById("signInModal");
@@ -103,21 +104,21 @@
     });
     form.addEventListener("submit", async function (e) {
       e.preventDefault();
-      if (!form.username.value.trim() || !form.password.value) return showError("Please enter your username or email, and your password.");
+      if (!form.username.value.trim() || !form.password.value) return showError(T("enter_login"));
       submit.disabled = true;
       const label = submit.innerHTML;
-      submit.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>Signing in…';
+      submit.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>' + T("signing_in");
       try {
         const res = await fetch(form.action, { method: "POST", body: new FormData(form), credentials: "same-origin" });
         const loginPath = new URL(form.action, location.href).pathname;
         if (res.redirected && new URL(res.url).pathname !== loginPath) { location.href = res.url; return; }  // signed in
         const page = new DOMParser().parseFromString(await res.text(), "text/html");
         const msg = page.querySelector("[data-login-error]:not([hidden]) span");
-        showError(msg && msg.textContent.trim() ? msg.textContent.trim() : "Sign in failed. Please try again.");
+        showError(msg && msg.textContent.trim() ? msg.textContent.trim() : T("sign_in_failed"));
         form.password.value = "";
         form.password.focus({ preventScroll: true });
       } catch (err) {
-        showError("Connection problem. Please check your internet and try again.");
+        showError(T("connection"));
       } finally {
         submit.disabled = false;
         submit.innerHTML = label;
@@ -172,14 +173,14 @@
         if (input.value.trim() !== q) return;  // the visitor kept typing
         let html = "";
         if (data.places.length) {
-          html += '<div class="ls-head">Places</div>' + data.places.map(p =>
+          html += '<div class="ls-head">' + T("places") + '</div>' + data.places.map(p =>
             `<a class="ls-item" role="option" href="${esc(listUrl({ location: p.name }))}" data-q="${esc(p.name)}">
                <i class="fa-solid fa-location-dot ls-ico"></i>
                <span class="ls-text ls-place">${highlight(p.name, q)}</span>
-               <span class="ls-sub">${p.count} listing${p.count === 1 ? "" : "s"}</span></a>`).join("");
+               <span class="ls-sub">${T(p.count === 1 ? "listing_one" : "listing_many", { n: p.count })}</span></a>`).join("");
         }
         if (data.properties.length) {
-          html += '<div class="ls-head">Properties</div>' + data.properties.map(p =>
+          html += '<div class="ls-head">' + T("properties") + '</div>' + data.properties.map(p =>
             `<a class="ls-item" role="option" href="${esc(p.url)}" data-q="${esc(q)}">
                ${p.image ? `<img src="${esc(p.image)}" alt="" loading="lazy">` : '<span class="ls-noimg"><i class="fa-regular fa-image"></i></span>'}
                <span class="ls-text"><span class="ls-title d-block">${highlight(p.title, q)}</span>
@@ -188,9 +189,9 @@
         }
         if (data.total) {
           html += `<a class="ls-item ls-all" role="option" href="${esc(listUrl({ q }))}" data-q="${esc(q)}">
-                     <i class="fa-solid fa-magnifying-glass ls-ico"></i>See all ${data.total} result${data.total === 1 ? "" : "s"} for “${esc(q)}”</a>`;
+                     <i class="fa-solid fa-magnifying-glass ls-ico"></i>${T(data.total === 1 ? "see_all_one" : "see_all_many", { n: data.total, q: esc(q) })}</a>`;
         } else if (!data.places.length) {
-          html = `<div class="ls-empty">No properties match “${esc(q)}”. Try a place (e.g. Kicukiro) or a type (house, plot).</div>`;
+          html = `<div class="ls-empty">${T("no_match", { q: esc(q) })}</div>`;
         }
         open(html);
       } catch (e) { if (e.name !== "AbortError") close(); }
@@ -430,7 +431,7 @@ window.initPlaces = function () {
     if (!data.messages.some(m => !m.mine)) {
       const wait = document.createElement("div");
       wait.className = "small text-muted";
-      wait.textContent = "Sent. The agent will reply here" + (data.agent ? " (" + data.agent + ")" : "") + ". You can also use WhatsApp below.";
+      wait.textContent = T("sent_wait");
       thread.append(wait);
     }
     start.hidden = true; intro.hidden = true;
@@ -445,7 +446,7 @@ window.initPlaces = function () {
       const name = document.getElementById("chatName");
       if (q) message.value = q;
       if (!conversation && name && !name.value.trim()) {  // first message: the name is needed
-        error.textContent = "Write your name, then press Send."; error.hidden = false; name.focus();
+        error.textContent = T("name_first"); error.hidden = false; name.focus();
       } else if (q) { form.requestSubmit(); } else { message.focus(); }
     });
   });
@@ -487,9 +488,9 @@ window.initPlaces = function () {
     const text = message.value.trim();
     const nameBox = document.getElementById("chatName");
     if (!conversation && nameBox && !nameBox.value.trim()) {
-      error.textContent = "Please write your name, so the agent knows who is asking."; error.hidden = false; nameBox.focus(); return;
+      error.textContent = T("name_needed"); error.hidden = false; nameBox.focus(); return;
     }
-    if (!text) { error.textContent = "Please write a message."; error.hidden = false; message.focus(); return; }
+    if (!text) { error.textContent = T("write_message"); error.hidden = false; message.focus(); return; }
     const data = new FormData();
     data.append("message", text);
     if (!conversation && nameBox) {
@@ -501,13 +502,13 @@ window.initPlaces = function () {
     try {
       const res = await fetch(panel.dataset.sendUrl, { method: "POST", body: data,
         headers: { "X-CSRFToken": csrf(), "X-Requested-With": "XMLHttpRequest" } });
-      const json = await res.json().catch(() => ({ ok: false, error: "Something went wrong. Please try again." }));
-      if (!json.ok) { error.textContent = json.error || "Could not send. Please try again."; error.hidden = false; return; }
+      const json = await res.json().catch(() => ({ ok: false, error: T("went_wrong") }));
+      if (!json.ok) { error.textContent = json.error || T("not_sent"); error.hidden = false; return; }
       message.value = "";
       lastCount = -1; render(json);
       startPolling();
     } catch (err) {
-      error.textContent = "Connection problem. Please check your internet and try again."; error.hidden = false;
+      error.textContent = T("connection"); error.hidden = false;
     } finally {
       button.disabled = false;
     }
@@ -579,7 +580,7 @@ document.querySelectorAll("form.js-wa-inquiry").forEach(function (form) {
       if (!data.ok) {
         const err = document.createElement("div");
         err.className = "alert alert-danger small py-2 mt-2 js-wa-error";
-        err.textContent = data.error || "Your message was not sent. Please check the form.";
+        err.textContent = data.error || T("form_check");
         button.after(err);
         return;
       }
@@ -615,7 +616,7 @@ document.querySelectorAll("form.js-wa-inquiry").forEach(function (form) {
       if (n > last) {
         const note = document.createElement("div");
         note.className = "chat-toast"; note.setAttribute("role", "status");
-        note.textContent = "New reply from the agent. Tap Agent replies to read it.";
+        note.textContent = T("new_reply");
         document.body.append(note);
         setTimeout(() => note.remove(), 6000);
       }

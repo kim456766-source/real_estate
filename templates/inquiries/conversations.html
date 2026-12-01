@@ -1,18 +1,18 @@
 {% extends "base.html" %}
-{% load humanize %}
-{% block title %}My conversations | {{ site.site_name }}{% endblock %}
+{% load humanize i18n %}
+{% block title %}{% translate "My conversations" %} | {{ site.site_name }}{% endblock %}
 {% block content %}
 <div class="container py-4">
   <div class="mb-4">
-    <div class="eyebrow"><i class="fa-regular fa-comments me-1"></i>Agent replies</div>
-    <h1 class="section-title mb-0">My conversations</h1>
+    <div class="eyebrow"><i class="fa-regular fa-comments me-1"></i>{% translate "Agent replies" %}</div>
+    <h1 class="section-title mb-0">{% translate "My conversations" %}</h1>
   </div>
 
   {% if tabs %}
   <div class="row g-4">
     {# ---- Tabs: one per conversation ---- #}
     <div class="col-lg-4">
-      <nav class="convo-tabs" aria-label="Your conversations">
+      <nav class="convo-tabs" aria-label="{% translate 'Your conversations' %}">
         {% for t in tabs %}{% with p=t.property cover=t.property.cover_image %}
         <a href="?c={{ t.pk }}" class="convo-tab{% if active.pk == t.pk %} active{% endif %}" {% if active.pk == t.pk %}aria-current="page"{% endif %}>
           {% if cover %}<img src="{{ cover.image.url }}" alt="" width="52" height="40">{% else %}<span class="convo-noimg"><i class="fa-regular fa-image"></i></span>{% endif %}
@@ -35,38 +35,38 @@
           {% if cover %}<img src="{{ cover.image.url }}" alt="" width="88" height="66" class="rounded" style="object-fit:cover">{% endif %}
           <div class="flex-grow-1" style="min-width:0">
             <div class="fw-semibold text-truncate">{{ p.title }}</div>
-            <div class="small text-muted">{{ p.price|floatformat:0|intcomma }} {{ p.currency }} · {{ p.reference }} · Agent: {{ active.assigned_agent|default:"our team" }}</div>
+            <div class="small text-muted">{{ p.price|floatformat:0|intcomma }} {{ p.currency }} · {{ p.reference }} · {% translate "Agent:" %} {% if active.assigned_agent %}{{ active.assigned_agent }}{% else %}{% translate "our team" %}{% endif %}</div>
           </div>
           <div class="d-flex flex-column gap-1 flex-shrink-0">
-            <a href="{{ p.get_absolute_url }}" class="btn btn-sm btn-outline-primary">View listing</a>
+            <a href="{{ p.get_absolute_url }}" class="btn btn-sm btn-outline-primary">{% translate "View listing" %}</a>
             {% if active.whatsapp_url %}<a href="{{ active.whatsapp_url }}" target="_blank" rel="noopener" class="btn btn-sm btn-success"><i class="fa-brands fa-whatsapp me-1"></i>WhatsApp</a>{% endif %}
           </div>
         </div>
-        {% if user.is_authenticated and user.uses_dashboard and not user.is_owner %}<div class="alert alert-info small py-2 d-flex flex-wrap justify-content-between align-items-center gap-2"><span><i class="fa-solid fa-user-tie me-1"></i>You are signed in as staff. Answer this client from the dashboard.</span>
-          {% if as_agent %}<a href="{% url 'dashboard:inquiry_detail' active.pk %}#reply" class="btn btn-sm btn-primary">Answer in the dashboard</a>{% endif %}</div>{% endif %}
+        {% if user.is_authenticated and user.uses_dashboard and not user.is_owner %}<div class="alert alert-info small py-2 d-flex flex-wrap justify-content-between align-items-center gap-2"><span><i class="fa-solid fa-user-tie me-1"></i>{% translate "You are signed in as staff. Answer this client from the dashboard." %}</span>
+          {% if as_agent %}<a href="{% url 'dashboard:inquiry_detail' active.pk %}#reply" class="btn btn-sm btn-primary">{% translate "Answer in the dashboard" %}</a>{% endif %}</div>{% endif %}
         <div class="chat-thread mb-3" id="convoThread" data-poll-url="{% url 'inquiries:chat_poll' active.pk %}" data-count="{{ active.thread.all|length|add:1 }}">
           <div class="chat-msg {% if as_agent %}theirs{% else %}mine{% endif %}">
-            <div class="chat-meta">{% if as_agent %}{{ active.name }}{% else %}You{% endif %} · {{ active.created_at|date:"d M Y H:i" }}</div>
+            <div class="chat-meta">{% if as_agent %}{{ active.name }}{% else %}{% translate "You" %}{% endif %} · {{ active.created_at|date:"d M Y H:i" }}</div>
             <div class="chat-bubble">{{ active.message }}</div>
           </div>
           {% for m in active.thread.all %}
           <div class="chat-msg {% if m.from_client and not as_agent or not m.from_client and as_agent %}mine{% else %}theirs{% endif %}">
-            <div class="chat-meta">{% if m.from_client %}{% if as_agent %}{{ active.name }}{% else %}You{% endif %}{% else %}{{ m.author|default:"Our agent" }}{% endif %} · {{ m.created_at|date:"d M Y H:i" }}</div>
+            <div class="chat-meta">{% if m.from_client %}{% if as_agent %}{{ active.name }}{% else %}{% translate "You" %}{% endif %}{% else %}{% if m.author %}{{ m.author }}{% else %}{% translate "Our agent" %}{% endif %}{% endif %} · {{ m.created_at|date:"d M Y H:i" }}</div>
             <div class="chat-bubble">{{ m.body }}</div>
           </div>
           {% empty %}
-          <div class="small text-muted"><i class="fa-regular fa-clock me-1"></i>Waiting for the agent's reply. They may also answer you on WhatsApp.</div>
+          <div class="small text-muted"><i class="fa-regular fa-clock me-1"></i>{% translate "Waiting for the agent's reply. They may also answer you on WhatsApp." %}</div>
           {% endfor %}
         </div>
         {% if active.status != "closed" and not user.uses_dashboard or active.status != "closed" and user.is_owner %}
         <form method="post" action="{% url 'inquiries:reply' active.pk %}" id="reply">{% csrf_token %}
           <div class="d-flex gap-2 align-items-end">
-            <textarea name="body" rows="2" maxlength="2000" required class="form-control" placeholder="Write a reply…" aria-label="Your reply"></textarea>
-            <button class="btn btn-primary"><i class="fa-regular fa-paper-plane me-1"></i>Send</button>
+            <textarea name="body" rows="2" maxlength="2000" required class="form-control" placeholder="{% translate 'Write a reply…' %}" aria-label="{% translate 'Your reply' %}"></textarea>
+            <button class="btn btn-primary"><i class="fa-regular fa-paper-plane me-1"></i>{% translate "Send" %}</button>
           </div>
         </form>
         {% else %}
-        <div class="small text-muted">This conversation is closed.</div>
+        <div class="small text-muted">{% translate "This conversation is closed." %}</div>
         {% endif %}
       {% endwith %}
       </div>
@@ -75,9 +75,9 @@
   {% else %}
   <div class="convo-panel text-center py-5 mx-auto" style="max-width:520px">
     <div class="otp-icon mx-auto mb-3"><i class="fa-regular fa-comments"></i></div>
-    <h2 class="h5 fw-bold mb-1">No conversations on this device</h2>
-    <p class="small text-muted">Ask an agent from any property page. <a href="{% url 'pages:help' %}#ask">How it works</a></p>
-    <a href="{% url 'properties:list' %}" class="btn btn-primary">Browse properties</a>
+    <h2 class="h5 fw-bold mb-1">{% translate "No conversations on this device" %}</h2>
+    <p class="small text-muted">{% translate "Ask an agent from any property page." %} <a href="{% url 'pages:help' %}#ask">{% translate "How it works" %}</a></p>
+    <a href="{% url 'properties:list' %}" class="btn btn-primary">{% translate "Browse properties" %}</a>
   </div>
   {% endif %}
 </div>

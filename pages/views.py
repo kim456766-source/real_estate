@@ -1,5 +1,6 @@
 from django.db.models import Count, Q
 from django.shortcuts import render
+from django.utils.translation import gettext_lazy as _
 
 from accounts.models import User
 from inquiries.models import Inquiry
@@ -38,11 +39,11 @@ def about(request):
 
 # Support is by WhatsApp and phone. Each button opens WhatsApp with the question already typed.
 WHATSAPP_TOPICS = [
-    ("I want to buy", "Hello Theo Property, I want to buy a property. My budget is "),
-    ("I want to rent", "Hello Theo Property, I'm looking for a place to rent in "),
-    ("I want to sell or rent out", "Hello Theo Property, I'm a property owner and I want to sell / rent out my property."),
-    ("Book a visit", "Hello Theo Property, I'd like to visit a property. Reference: "),
-    ("Other question", "Hello Theo Property, I need help with "),
+    (_("I want to buy"), _("Hello Theo Property, I want to buy a property. My budget is ")),
+    (_("I want to rent"), _("Hello Theo Property, I'm looking for a place to rent in ")),
+    (_("I want to sell or rent out"), _("Hello Theo Property, I'm a property owner and I want to sell / rent out my property.")),
+    (_("Book a visit"), _("Hello Theo Property, I'd like to visit a property. Reference: ")),
+    (_("Other question"), _("Hello Theo Property, I need help with ")),
 ]
 
 

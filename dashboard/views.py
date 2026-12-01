@@ -1111,6 +1111,11 @@ def payment_action(request, pk, action):
 # ---------- reports ----------
 @dashboard_required
 def reports(request):
+    return render(request, "dashboard/reports.html", _reports_context(request))
+
+
+def _reports_context(request):
+    """Everything on the Reports page (also used for the PDF version)."""
     props = properties_for(request.user)
     by_sector = props.exclude(sector="").values("sector").annotate(n=Count("id")).order_by("-n")[:10]
     by_type = props.values("property_type").annotate(n=Count("id")).order_by("-n")
@@ -1154,6 +1159,10 @@ def reports(request):
                 ("Payments confirmed", Payment.objects.filter(status=Payment.Status.SUCCESSFUL).count())]),
         ]
     ctx["glance"] = glance
+    kinds = ["properties", "inquiries", "appointments"]
+    if request.user.is_admin_role:
+        kinds += ["payments", "agents", "problems", "visits"]
+    ctx["export_kinds"] = [(k, EXPORT_TITLES[k]) for k in kinds]
     if request.user.is_admin_role:
         ctx["payments_by_method"] = (Payment.objects.filter(status=Payment.Status.SUCCESSFUL)
                                      .values("method", "currency").annotate(total=Sum("amount"), n=Count("id")))
@@ -1163,15 +1172,27 @@ def reports(request):
                                               inq=Count("assigned_inquiries", distinct=True),
                                               visits=Count("agent_appointments", distinct=True))
                                     .order_by("-listings")[:10])
-    return render(request, "dashboard/reports.html", ctx)
+    return ctx
+
+
+class _Rows:
+    """Collects the rows of an export, so the same data can be sent as CSV (Excel) or as a branded PDF."""
+
+    def __init__(self):
+        self.rows = []
+
+    def writerow(self, row):
+        self.rows.append(list(row))
+
+
+EXPORT_TITLES = {"properties": "Properties", "inquiries": "Client inquiries", "appointments": "Visit requests",
+                 "agents": "Agents", "problems": "Problem reports", "visits": "Website visits", "payments": "Payments"}
 
 
 @dashboard_required
-def export_csv(request, kind):
+def export_csv(request, kind, fmt="csv"):
     user = request.user
-    response = HttpResponse(content_type="text/csv")
-    response["Content-Disposition"] = f'attachment; filename="theo_{kind}_{timezone.now():%Y%m%d}.csv"'
-    w = SafeCsvWriter(csv.writer(response))
+    w = _Rows()
     if kind == "properties":
         w.writerow(["Reference", "Title", "Type", "Purpose", "Price", "Currency", "District", "Sector",
                     "Bedrooms", "Bathrooms", "Size m2", "Availability", "Approval", "Owner", "Owner phone",
@@ -1222,7 +1243,58 @@ def export_csv(request, kind):
                         p.provider_transaction_id, f"{p.paid_at:%Y-%m-%d}" if p.paid_at else ""])
     else:
         raise PermissionDenied
-    log_action(request, "report_exported", description=kind)
+    log_action(request, "report_exported", description=f"{kind} ({fmt})")
+    stamp = f"{timezone.now():%Y%m%d}"
+    if fmt == "pdf":
+        from .pdf import render_pdf
+        header, rows = w.rows[0], w.rows[1:]
+        site = SiteSetting.load()
+        pdf = render_pdf(f"{EXPORT_TITLES.get(kind, kind.title())} ({len(rows)})", [("table", header, rows)],
+                         site.site_name, request.build_absolute_uri("/").rstrip("/"), wide=len(header) > 6,
+                         generated_by=request.user.get_full_name() or request.user.username)
+        response = HttpResponse(pdf, content_type="application/pdf")
+        response["Content-Disposition"] = f'attachment; filename="theo_{kind}_{stamp}.pdf"'
+        return response
+    response = HttpResponse(content_type="text/csv")
+    response["Content-Disposition"] = f'attachment; filename="theo_{kind}_{stamp}.csv"'
+    out = SafeCsvWriter(csv.writer(response))
+    for row in w.rows:
+        out.writerow(row)
+    return response
+
+
+@dashboard_required
+def reports_pdf(request):
+    """The whole Reports page as one branded PDF: everything at a glance plus the main tables."""
+    from .pdf import render_pdf
+    ctx = _reports_context(request)
+    type_labels, purpose_labels = ctx["type_labels"], ctx["purpose_labels"]
+    blocks = [("h2", "At a glance")]
+    for title, _icon, rows in ctx["glance"]:
+        blocks += [("h2", title), ("table", ["Item", "Count"], [[str(label), n] for label, n in rows])]
+    blocks += [
+        ("h2", "Listings by sector"), ("table", ["Sector", "Listings"], [[r["sector"], r["n"]] for r in ctx["by_sector"]]),
+        ("h2", "Listings by type"), ("table", ["Type", "Listings"],
+                                      [[str(type_labels.get(r["property_type"], r["property_type"])), r["n"]] for r in ctx["by_type"]]),
+        ("h2", "Sale vs rent"), ("table", ["Purpose", "Listings"],
+                                  [[str(purpose_labels.get(r["purpose"], r["purpose"])), r["n"]] for r in ctx["by_purpose"]]),
+        ("h2", "Most viewed listings"), ("table", ["Reference", "Title", "Views"],
+                                          [[p.reference, p.title, p.views] for p in ctx["top_viewed"]]),
+        ("h2", "Most inquired listings"), ("table", ["Reference", "Title", "Inquiries"],
+                                            [[p.reference, p.title, p.n] for p in ctx["most_inquired"]]),
+    ]
+    if request.user.is_admin_role:
+        blocks += [("h2", "Agent performance"), ("table", ["Agent", "Listings", "Inquiries", "Visits"],
+                                                  [[str(a), a.listings, a.inq, a.visits] for a in ctx["agent_performance"]]),
+                   ("h2", "Confirmed revenue by method"), ("table", ["Method", "Count", "Total"],
+                                                            [[str(ctx["method_labels"].get(r["method"], r["method"])), r["n"],
+                                                              f'{r["total"]:,.0f} {r["currency"]}'] for r in ctx["payments_by_method"]])]
+    site = SiteSetting.load()
+    pdf = render_pdf(f"{site.site_name} report", blocks, site.site_name, request.build_absolute_uri("/").rstrip("/"),
+                     generated_by=request.user.get_full_name() or request.user.username)
+    log_action(request, "report_exported", description="summary (pdf)")
+    response = HttpResponse(pdf, content_type="application/pdf")
+    response["Content-Disposition"] = f'attachment; filename="theo_report_{timezone.now():%Y%m%d}.pdf"'
     return response
 
 

@@ -1,12 +1,13 @@
 {% extends "base.html" %}
-{% block title %}Submit your property (owners) | {{ site.site_name }}{% endblock %}
+{% load i18n %}
+{% block title %}{% translate "Submit your property (owners)" %} | {{ site.site_name }}{% endblock %}
 {% block content %}
 <div class="page-header"><div class="container">
-  <div class="eyebrow">For property owners · Step 2 of 2</div>
-  <h1 class="mb-2">Tell us about your {{ type_label|lower }}</h1>
+  <div class="eyebrow">{% translate "For property owners · Step 2 of 2" %}</div>
+  <h1 class="mb-2">{% translate "Tell us about your property" %}</h1>
   <div class="d-flex flex-wrap align-items-center gap-2">
     <span class="badge bg-green fs-6 px-3 py-2"><i class="fa-solid {{ type_icon }} me-1"></i>{{ type_label }} · {{ purpose_label }}</span>
-    <a href="{% url 'properties:submit' %}?type={{ ptype }}&purpose={{ purpose }}&change=1" class="small">Change</a>
+    <a href="{% url 'properties:submit' %}?type={{ ptype }}&purpose={{ purpose }}&change=1" class="small">{% translate "Change" %}</a>
   </div>
 </div></div>
 
@@ -14,12 +15,12 @@
   <div class="row g-4">
     <div class="col-lg-8">
       <form method="post" action="{% url 'properties:submit' %}?type={{ ptype }}&purpose={{ purpose }}" enctype="multipart/form-data" novalidate>{% csrf_token %}
-        {% if form.errors %}<div class="alert alert-danger">Please correct the highlighted fields below.</div>{% endif %}
+        {% if form.errors %}<div class="alert alert-danger">{% translate "Please correct the highlighted fields below." %}</div>{% endif %}
         {% if form.non_field_errors %}<div class="alert alert-danger">{{ form.non_field_errors|join:" " }}</div>{% endif %}
         <div style="position:absolute;left:-9999px" aria-hidden="true">{{ form.website }}</div>
 
         <div class="side-card mb-4">
-          <h5 class="mb-3"><span class="badge bg-green me-2">1</span>Your contact details</h5>
+          <h5 class="mb-3"><span class="badge bg-green me-2">1</span>{% translate "Your contact details" %}</h5>
           <div class="row g-3">
             {% include "dashboard/properties/_field.html" with field=form.owner_name col="col-md-4" %}
             {% include "dashboard/properties/_field.html" with field=form.owner_phone col="col-md-4" %}
@@ -28,7 +29,7 @@
         </div>
 
         <div class="side-card mb-4">
-          <h5 class="mb-3"><span class="badge bg-green me-2">2</span>About the property</h5>
+          <h5 class="mb-3"><span class="badge bg-green me-2">2</span>{% translate "About the property" %}</h5>
           <div class="row g-3">
             {% include "dashboard/properties/_field.html" with field=form.title col="col-12" %}
             {% include "dashboard/properties/_field.html" with field=form.price col="col-md-5" %}
@@ -39,7 +40,7 @@
         </div>
 
         <div class="side-card mb-4">
-          <h5 class="mb-3"><span class="badge bg-green me-2">3</span>Location</h5>
+          <h5 class="mb-3"><span class="badge bg-green me-2">3</span>{% translate "Location" %}</h5>
           <div class="row g-3">
             {% include "dashboard/properties/_field.html" with field=form.sector col="col-md-6" %}
             {% include "dashboard/properties/_field.html" with field=form.village col="col-md-6" %}
@@ -48,7 +49,7 @@
         </div>
 
         <div class="side-card mb-4">
-          <h5 class="mb-3"><span class="badge bg-green me-2">4</span>Features</h5>
+          <h5 class="mb-3"><span class="badge bg-green me-2">4</span>{% translate "Features" %}</h5>
           <div class="row g-3">
             {% if form.bedrooms %}{% include "dashboard/properties/_field.html" with field=form.bedrooms col="col-6 col-md-3" %}{% endif %}
             {% if form.bathrooms %}{% include "dashboard/properties/_field.html" with field=form.bathrooms col="col-6 col-md-3" %}{% endif %}
@@ -60,24 +61,24 @@
         </div>
 
         <div class="side-card mb-4">
-          <h5 class="mb-3"><span class="badge bg-green me-2">5</span>Photos</h5>
+          <h5 class="mb-3"><span class="badge bg-green me-2">5</span>{% translate "Photos" %}</h5>
           {% include "dashboard/properties/_field.html" with field=form.new_images col="" %}
           <div class="row g-2 mt-2" id="upload-preview"></div>
         </div>
 
         <div class="side-card">
           {% include "dashboard/properties/_field.html" with field=form.agree col="" %}
-          <button class="btn btn-primary btn-lg mt-3"><i class="fa-regular fa-paper-plane me-1"></i>Send my property for listing</button>
+          <button class="btn btn-primary btn-lg mt-3"><i class="fa-regular fa-paper-plane me-1"></i>{% translate "Send my property for listing" %}</button>
         </div>
       </form>
     </div>
 
     <aside class="col-lg-4">
       <div class="side-card sticky-side">
-        <h5>Need help?</h5>
-        <a href="{% url 'pages:help' %}#owners" class="btn btn-light w-100 mt-1"><i class="fa-regular fa-circle-question me-1"></i>How listing works</a>
-        <a href="{% url 'properties:status' %}" class="btn btn-outline-primary w-100 mt-2">Check a submission's status</a>
-        <a href="https://wa.me/{{ site.whatsapp }}" target="_blank" rel="noopener" class="btn btn-success w-100 mt-2"><i class="fa-brands fa-whatsapp me-1"></i>Questions? WhatsApp us</a>
+        <h5>{% translate "Need help?" %}</h5>
+        <a href="{% url 'pages:help' %}#owners" class="btn btn-light w-100 mt-1"><i class="fa-regular fa-circle-question me-1"></i>{% translate "How listing works" %}</a>
+        <a href="{% url 'properties:status' %}" class="btn btn-outline-primary w-100 mt-2">{% translate "Check a submission's status" %}</a>
+        <a href="https://wa.me/{{ site.whatsapp }}" target="_blank" rel="noopener" class="btn btn-success w-100 mt-2"><i class="fa-brands fa-whatsapp me-1"></i>{% translate "Questions? WhatsApp us" %}</a>
       </div>
     </aside>
   </div>

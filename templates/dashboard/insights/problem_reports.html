@@ -39,6 +39,20 @@
         {% endif %}
         {% if r.property %}<a href="{% url 'dashboard:property_edit' r.property.pk %}" class="btn btn-sm btn-outline-primary">Check the listing</a>{% endif %}
       </form>
+      {# Answer to the person who reported: shown on their device, and emailed when they gave an email #}
+      {% if r.reply %}
+      <div class="small mt-2 p-2 rounded bg-green-soft"><i class="fa-solid fa-reply me-1 text-green"></i><strong>Answer sent</strong> {{ r.replied_at|naturaltime }}:
+        {{ r.reply|linebreaksbr }}</div>
+      {% endif %}
+      <form method="post" action="{% url 'dashboard:problem_report_action' r.pk 'answer' %}" class="mt-2">{% csrf_token %}
+        <input type="hidden" name="next" value="{{ request.get_full_path }}">
+        <div class="d-flex gap-2 align-items-end">
+          <textarea name="reply" rows="2" maxlength="2000" class="form-control form-control-sm" required
+                    placeholder="{% if r.reply %}Send another answer{% else %}Answer the person who reported{% endif %}" aria-label="Answer"></textarea>
+          <button class="btn btn-sm btn-primary text-nowrap"><i class="fa-regular fa-paper-plane me-1"></i>Send answer</button>
+        </div>
+        <div class="form-text">Shown on the device they reported from{% if r.contact_email %} and emailed to {{ r.contact_email }}{% else %} (no email given){% endif %}.</div>
+      </form>
     </div>
   {% empty %}
     <p class="text-center text-muted py-5 mb-0">No reports here.</p>

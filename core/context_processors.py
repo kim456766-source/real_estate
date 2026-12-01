@@ -22,6 +22,11 @@ def _owner_updates(request):
     return owner_updates(request)
 
 
+def _report_answers(request):
+    from dashboard.insights import report_answers
+    return report_answers(request)
+
+
 def site_context(request):
     ctx = {
         "site": SiteSetting.load(),
@@ -36,6 +41,8 @@ def site_context(request):
         "chat_conversations": SimpleLazyObject(lambda: list(my_inquiries(request)[:6])) if hasattr(request, "session") else [],
         # Owners: news about the property they submitted from this device (accepted, live, not accepted)
         "owner_updates": SimpleLazyObject(lambda: _owner_updates(request)) if hasattr(request, "session") else [],
+        # Answers from our team to problems reported from this device (shown at the bottom of the page)
+        "report_answers": SimpleLazyObject(lambda: _report_answers(request)) if hasattr(request, "session") else [],
     }
     if request.user.is_authenticated:
         ctx["unread_notifications"] = request.user.notifications.filter(is_read=False).count()

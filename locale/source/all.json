@@ -1,0 +1,2835 @@
+{
+ "English": {
+  "fr": "Anglais",
+  "rw": "Icyongereza",
+  "sw": "Kiingereza"
+ },
+ "French": {
+  "fr": "Français",
+  "rw": "Igifaransa",
+  "sw": "Kifaransa"
+ },
+ "Kinyarwanda": {
+  "fr": "Kinyarwanda",
+  "rw": "Ikinyarwanda",
+  "sw": "Kinyarwanda"
+ },
+ "Swahili": {
+  "fr": "Swahili",
+  "rw": "Igiswahili",
+  "sw": "Kiswahili"
+ },
+ "Language": {
+  "fr": "Langue",
+  "rw": "Ururimi",
+  "sw": "Lugha"
+ },
+ "Add 1 to 15 clear photos (JPG, PNG or WEBP, any size).": {
+  "fr": "Ajoutez 1 à 15 photos nettes (JPG, PNG ou WEBP, toute taille).",
+  "rw": "Ongeramo amafoto 1 kugeza kuri 15 agaragara neza (JPG, PNG cyangwa WEBP, ingano iyo ari yo yose).",
+  "sw": "Ongeza picha 1 hadi 15 zilizo wazi (JPG, PNG au WEBP, ukubwa wowote)."
+ },
+ "Agent": {
+  "fr": "Agent",
+  "rw": "Umuhuza",
+  "sw": "Wakala"
+ },
+ "All Properties": {
+  "fr": "Tous les biens",
+  "rw": "Imitungo yose",
+  "sw": "Mali zote"
+ },
+ "Already sold or rented": {
+  "fr": "Déjà vendu ou loué",
+  "rw": "Byamaze kugurishwa cyangwa gukodeshwa",
+  "sw": "Tayari imeuzwa au kukodishwa"
+ },
+ "Amenities": {
+  "fr": "Équipements",
+  "rw": "Ibikoresho n'ibyiza byayo",
+  "sw": "Huduma"
+ },
+ "Any status": {
+  "fr": "Tous les statuts",
+  "rw": "Uko byaba bimeze kose",
+  "sw": "Hali yoyote"
+ },
+ "Any type": {
+  "fr": "Tous les types",
+  "rw": "Ubwoko bwose",
+  "sw": "Aina yoyote"
+ },
+ "Apartment": {
+  "fr": "Appartement",
+  "rw": "Inzu yo mu igorofa",
+  "sw": "Fleti"
+ },
+ "Approved": {
+  "fr": "Approuvé",
+  "rw": "Byemejwe",
+  "sw": "Imeidhinishwa"
+ },
+ "Are the documents ready?": {
+  "fr": "Les documents sont-ils prêts ?",
+  "rw": "Ibyangombwa birateguye?",
+  "sw": "Hati ziko tayari?"
+ },
+ "Available": {
+  "fr": "Disponible",
+  "rw": "Kiraboneka",
+  "sw": "Inapatikana"
+ },
+ "Bathrooms": {
+  "fr": "Salles de bain",
+  "rw": "Ubwiherero",
+  "sw": "Bafu"
+ },
+ "Bathrooms (min)": {
+  "fr": "Salles de bain (min.)",
+  "rw": "Ubwiherero (nibura)",
+  "sw": "Bafu (angalau)"
+ },
+ "Bedrooms": {
+  "fr": "Chambres",
+  "rw": "Ibyumba byo kuraramo",
+  "sw": "Vyumba vya kulala"
+ },
+ "Bedrooms (min)": {
+  "fr": "Chambres (min.)",
+  "rw": "Ibyumba byo kuraramo (nibura)",
+  "sw": "Vyumba vya kulala (angalau)"
+ },
+ "Book a visit": {
+  "fr": "Réserver une visite",
+  "rw": "Saba gusura",
+  "sw": "Panga ziara"
+ },
+ "Building plot for a house": {
+  "fr": "Terrain à bâtir pour une maison",
+  "rw": "Ikibanza cyo kubakaho inzu",
+  "sw": "Kiwanja cha kujenga nyumba"
+ },
+ "Buy or rent": {
+  "fr": "Acheter ou louer",
+  "rw": "Kugura cyangwa gukodesha",
+  "sw": "Kununua au kukodisha"
+ },
+ "Can we schedule a time to view it?": {
+  "fr": "Pouvons-nous fixer un moment pour la visiter ?",
+  "rw": "Twashyiraho igihe cyo kuza kuyireba?",
+  "sw": "Tunaweza kupanga muda wa kuiona?"
+ },
+ "Commercial": {
+  "fr": "Commercial",
+  "rw": "Iby'ubucuruzi",
+  "sw": "Biashara"
+ },
+ "Commercial Building": {
+  "fr": "Immeuble commercial",
+  "rw": "Inyubako y'ubucuruzi",
+  "sw": "Jengo la biashara"
+ },
+ "Commercial Properties": {
+  "fr": "Biens commerciaux",
+  "rw": "Imitungo y'ubucuruzi",
+  "sw": "Mali za biashara"
+ },
+ "Currency": {
+  "fr": "Devise",
+  "rw": "Ifaranga",
+  "sw": "Sarafu"
+ },
+ "Deactivated": {
+  "fr": "Désactivé",
+  "rw": "Byahagaritswe",
+  "sw": "Imezimwa"
+ },
+ "Describe the property: rooms, condition, neighbourhood, documents available...": {
+  "fr": "Décrivez le bien : pièces, état, quartier, documents disponibles...",
+  "rw": "Sobanura umutungo: ibyumba, uko bimeze, agace uherereyemo, ibyangombwa bihari...",
+  "sw": "Eleza mali: vyumba, hali yake, mtaa, hati zilizopo..."
+ },
+ "Description": {
+  "fr": "Description",
+  "rw": "Ibisobanuro",
+  "sw": "Maelezo"
+ },
+ "Enter a valid phone number, e.g. 0788 123 456 or +250 788 123 456.": {
+  "fr": "Saisissez un numéro de téléphone valide, ex. 0788 123 456 ou +250 788 123 456.",
+  "rw": "Andika nimero ya telefone nyayo, urugero 0788 123 456 cyangwa +250 788 123 456.",
+  "sw": "Weka namba sahihi ya simu, mfano 0788 123 456 au +250 788 123 456."
+ },
+ "Fake listing / scam": {
+  "fr": "Fausse annonce / arnaque",
+  "rw": "Itangazo ry'ikinyoma / ubwambuzi",
+  "sw": "Tangazo bandia / utapeli"
+ },
+ "Family homes, bungalows, villas": {
+  "fr": "Maisons familiales, bungalows, villas",
+  "rw": "Amazu y'umuryango, amazu magufi, villa",
+  "sw": "Nyumba za familia, bangalo, villa"
+ },
+ "Farm land or large parcels": {
+  "fr": "Terres agricoles ou grandes parcelles",
+  "rw": "Ubutaka bw'ubuhinzi cyangwa ibibanza binini",
+  "sw": "Ardhi ya kilimo au viwanja vikubwa"
+ },
+ "Flats and apartments in a building": {
+  "fr": "Appartements dans un immeuble",
+  "rw": "Amazu yo mu igorofa",
+  "sw": "Fleti katika jengo"
+ },
+ "For Rent": {
+  "fr": "À louer",
+  "rw": "Ikodeshwa",
+  "sw": "Inakodishwa"
+ },
+ "For Sale": {
+  "fr": "À vendre",
+  "rw": "Iragurishwa",
+  "sw": "Inauzwa"
+ },
+ "For rent": {
+  "fr": "À louer",
+  "rw": "Ikodeshwa",
+  "sw": "Inakodishwa"
+ },
+ "For sale": {
+  "fr": "À vendre",
+  "rw": "Iragurishwa",
+  "sw": "Inauzwa"
+ },
+ "Furnished": {
+  "fr": "Meublé",
+  "rw": "Irimo ibikoresho",
+  "sw": "Ina samani"
+ },
+ "Good news: your property %(ref)s was accepted. %(agent)s, our agent, will call you to check the details and arrange photos.": {
+  "fr": "Bonne nouvelle : votre bien %(ref)s a été accepté. %(agent)s, notre agent, vous appellera pour vérifier les détails et organiser les photos.",
+  "rw": "Inkuru nziza: umutungo wawe %(ref)s wemewe. %(agent)s, umuhuza wacu, azaguhamagara kugira ngo agenzure amakuru kandi ategure amafoto.",
+  "sw": "Habari njema: mali yako %(ref)s imekubaliwa. %(agent)s, wakala wetu, atakupigia ili kuthibitisha taarifa na kupanga picha."
+ },
+ "Hello Theo Property, I need help with ": {
+  "fr": "Bonjour Theo Property, j'ai besoin d'aide pour ",
+  "rw": "Muraho Theo Property, nkeneye ubufasha kuri ",
+  "sw": "Habari Theo Property, nahitaji msaada kuhusu "
+ },
+ "Hello Theo Property, I want to buy a property. My budget is ": {
+  "fr": "Bonjour Theo Property, je souhaite acheter un bien. Mon budget est de ",
+  "rw": "Muraho Theo Property, ndashaka kugura umutungo. Ingengo y'imari yanjye ni ",
+  "sw": "Habari Theo Property, nataka kununua mali. Bajeti yangu ni "
+ },
+ "Hello Theo Property, I'd like to visit a property. Reference: ": {
+  "fr": "Bonjour Theo Property, j'aimerais visiter un bien. Référence : ",
+  "rw": "Muraho Theo Property, nifuza gusura umutungo. Nimero yawo: ",
+  "sw": "Habari Theo Property, ningependa kutembelea mali. Namba ya kumbukumbu: "
+ },
+ "Hello Theo Property, I'm a property owner and I want to sell / rent out my property.": {
+  "fr": "Bonjour Theo Property, je suis propriétaire et je souhaite vendre / louer mon bien.",
+  "rw": "Muraho Theo Property, ndi nyir'umutungo kandi ndashaka kuwugurisha / kuwukodesha.",
+  "sw": "Habari Theo Property, mimi ni mmiliki wa mali na ninataka kuiuza / kuikodisha."
+ },
+ "Hello Theo Property, I'm looking for a place to rent in ": {
+  "fr": "Bonjour Theo Property, je cherche un logement à louer à ",
+  "rw": "Muraho Theo Property, ndashaka aho nkodesha i ",
+  "sw": "Habari Theo Property, natafuta mahali pa kukodisha huko "
+ },
+ "Hello, I am interested in %(title)s (%(ref)s).": {
+  "fr": "Bonjour, je suis intéressé(e) par %(title)s (%(ref)s).",
+  "rw": "Muraho, nshishikajwe na %(title)s (%(ref)s).",
+  "sw": "Habari, ninavutiwa na %(title)s (%(ref)s)."
+ },
+ "Hot Deals": {
+  "fr": "Bonnes affaires",
+  "rw": "Amahirwe meza",
+  "sw": "Ofa motomoto"
+ },
+ "House": {
+  "fr": "Maison",
+  "rw": "Inzu",
+  "sw": "Nyumba"
+ },
+ "I confirm I am the owner (or authorised to sell/rent) and the details are correct.": {
+  "fr": "Je confirme être le propriétaire (ou autorisé à vendre/louer) et que les informations sont exactes.",
+  "rw": "Nemeza ko ndi nyir'umutungo (cyangwa nemerewe kuwugurisha/kuwukodesha) kandi amakuru ari ukuri.",
+  "sw": "Nathibitisha kuwa mimi ni mmiliki (au nimeruhusiwa kuuza/kukodisha) na taarifa ni sahihi."
+ },
+ "I want to buy": {
+  "fr": "Je veux acheter",
+  "rw": "Ndashaka kugura",
+  "sw": "Nataka kununua"
+ },
+ "I want to rent": {
+  "fr": "Je veux louer",
+  "rw": "Ndashaka gukodesha",
+  "sw": "Nataka kukodisha"
+ },
+ "I want to sell or rent out": {
+  "fr": "Je veux vendre ou mettre en location",
+  "rw": "Ndashaka kugurisha cyangwa gukodesha umutungo wanjye",
+  "sw": "Nataka kuuza au kukodisha mali yangu"
+ },
+ "Is the price negotiable?": {
+  "fr": "Le prix est-il négociable ?",
+  "rw": "Igiciro kiraganirwaho?",
+  "sw": "Bei inajadilika?"
+ },
+ "Is this property still available?": {
+  "fr": "Ce bien est-il toujours disponible ?",
+  "rw": "Uyu mutungo uracyaboneka?",
+  "sw": "Mali hii bado inapatikana?"
+ },
+ "Keyword": {
+  "fr": "Mot-clé",
+  "rw": "Ijambo ry'ingenzi",
+  "sw": "Neno kuu"
+ },
+ "Land": {
+  "fr": "Terrain",
+  "rw": "Ubutaka",
+  "sw": "Ardhi"
+ },
+ "Largest first": {
+  "fr": "Les plus grands d'abord",
+  "rw": "Binini mbere",
+  "sw": "Kubwa kwanza"
+ },
+ "Location": {
+  "fr": "Emplacement",
+  "rw": "Aho biherereye",
+  "sw": "Mahali"
+ },
+ "Max price": {
+  "fr": "Prix max.",
+  "rw": "Igiciro kinini",
+  "sw": "Bei ya juu"
+ },
+ "Max size (m²)": {
+  "fr": "Surface max. (m²)",
+  "rw": "Ingano nini (m²)",
+  "sw": "Ukubwa wa juu (m²)"
+ },
+ "Message": {
+  "fr": "Message",
+  "rw": "Ubutumwa",
+  "sw": "Ujumbe"
+ },
+ "Min price": {
+  "fr": "Prix min.",
+  "rw": "Igiciro gito",
+  "sw": "Bei ya chini"
+ },
+ "Min size (m²)": {
+  "fr": "Surface min. (m²)",
+  "rw": "Ingano nto (m²)",
+  "sw": "Ukubwa wa chini (m²)"
+ },
+ "Most viewed": {
+  "fr": "Les plus vus",
+  "rw": "Byarebwe cyane",
+  "sw": "Zilizotazamwa zaidi"
+ },
+ "Name": {
+  "fr": "Nom",
+  "rw": "Izina",
+  "sw": "Jina"
+ },
+ "Newest first": {
+  "fr": "Les plus récents d'abord",
+  "rw": "Bishya mbere",
+  "sw": "Mpya kwanza"
+ },
+ "No property found with that reference and phone number.": {
+  "fr": "Aucun bien trouvé avec cette référence et ce numéro de téléphone.",
+  "rw": "Nta mutungo ubonetse ufite iyo nimero n'iyo telefone.",
+  "sw": "Hakuna mali iliyopatikana yenye namba hiyo ya kumbukumbu na simu hiyo."
+ },
+ "Offensive or inappropriate content": {
+  "fr": "Contenu offensant ou inapproprié",
+  "rw": "Ibintu bitukana cyangwa bidakwiye",
+  "sw": "Maudhui ya kuudhi au yasiyofaa"
+ },
+ "Office": {
+  "fr": "Bureau",
+  "rw": "Ibiro",
+  "sw": "Ofisi"
+ },
+ "Other question": {
+  "fr": "Autre question",
+  "rw": "Ikindi kibazo",
+  "sw": "Swali jingine"
+ },
+ "Parking spaces": {
+  "fr": "Places de parking",
+  "rw": "Aho guparika",
+  "sw": "Nafasi za maegesho"
+ },
+ "Pending Approval": {
+  "fr": "En attente d'approbation",
+  "rw": "Bitegereje kwemezwa",
+  "sw": "Inasubiri idhini"
+ },
+ "Phone number used when submitting": {
+  "fr": "Numéro de téléphone utilisé lors de l'envoi",
+  "rw": "Nimero ya telefone wakoresheje wohereza",
+  "sw": "Namba ya simu uliyotumia kutuma"
+ },
+ "Phone or email (optional, if you want an answer)": {
+  "fr": "Téléphone ou e-mail (facultatif, si vous voulez une réponse)",
+  "rw": "Telefone cyangwa imeyili (si ngombwa, niba ushaka igisubizo)",
+  "sw": "Simu au barua pepe (si lazima, ukitaka jibu)"
+ },
+ "Please add at least one photo.": {
+  "fr": "Veuillez ajouter au moins une photo.",
+  "rw": "Ongeramo nibura ifoto imwe.",
+  "sw": "Tafadhali ongeza angalau picha moja."
+ },
+ "Please choose one of the property types below and whether it is for sale or rent.": {
+  "fr": "Veuillez choisir un des types de bien ci-dessous et indiquer s'il est à vendre ou à louer.",
+  "rw": "Hitamo ubwoko bw'umutungo hepfo, kandi uvuge niba ugurishwa cyangwa ukodeshwa.",
+  "sw": "Tafadhali chagua aina ya mali hapa chini na kama inauzwa au inakodishwa."
+ },
+ "Please confirm that your number is registered on WhatsApp: the agent will answer you there.": {
+  "fr": "Veuillez confirmer que votre numéro est enregistré sur WhatsApp : l'agent vous y répondra.",
+  "rw": "Emeza ko nimero yawe iri kuri WhatsApp: umuhuza azagusubiza aho.",
+  "sw": "Tafadhali thibitisha kuwa namba yako imesajiliwa WhatsApp: wakala atakujibu huko."
+ },
+ "Please write a message before sending.": {
+  "fr": "Veuillez écrire un message avant d'envoyer.",
+  "rw": "Andika ubutumwa mbere yo kohereza.",
+  "sw": "Tafadhali andika ujumbe kabla ya kutuma."
+ },
+ "Please write a message.": {
+  "fr": "Veuillez écrire un message.",
+  "rw": "Andika ubutumwa.",
+  "sw": "Tafadhali andika ujumbe."
+ },
+ "Please write your name, so the agent knows who is asking.": {
+  "fr": "Veuillez écrire votre nom, pour que l'agent sache qui pose la question.",
+  "rw": "Andika izina ryawe, kugira ngo umuhuza amenye ubaza.",
+  "sw": "Tafadhali andika jina lako, ili wakala ajue anayeuliza."
+ },
+ "Plot": {
+  "fr": "Parcelle",
+  "rw": "Ikibanza",
+  "sw": "Kiwanja"
+ },
+ "Plots & Land": {
+  "fr": "Parcelles & terrains",
+  "rw": "Ibibanza n'ubutaka",
+  "sw": "Viwanja na ardhi"
+ },
+ "Price": {
+  "fr": "Prix",
+  "rw": "Igiciro",
+  "sw": "Bei"
+ },
+ "Price: high to low": {
+  "fr": "Prix : décroissant",
+  "rw": "Igiciro: kinini ujya ku gito",
+  "sw": "Bei: juu hadi chini"
+ },
+ "Price: low to high": {
+  "fr": "Prix : croissant",
+  "rw": "Igiciro: gito ujya ku kinini",
+  "sw": "Bei: chini hadi juu"
+ },
+ "Problem with an agent": {
+  "fr": "Problème avec un agent",
+  "rw": "Ikibazo n'umuhuza",
+  "sw": "Tatizo na wakala"
+ },
+ "Properties for Rent": {
+  "fr": "Biens à louer",
+  "rw": "Imitungo ikodeshwa",
+  "sw": "Mali za kukodisha"
+ },
+ "Properties for Sale": {
+  "fr": "Biens à vendre",
+  "rw": "Imitungo igurishwa",
+  "sw": "Mali zinazouzwa"
+ },
+ "Properties our team has picked for you right now.": {
+  "fr": "Les biens que notre équipe a sélectionnés pour vous en ce moment.",
+  "rw": "Imitungo itsinda ryacu ryaguhitiyemo ubu.",
+  "sw": "Mali ambazo timu yetu imekuchagulia sasa."
+ },
+ "Property photos": {
+  "fr": "Photos du bien",
+  "rw": "Amafoto y'umutungo",
+  "sw": "Picha za mali"
+ },
+ "Reason: %(reason)s": {
+  "fr": "Motif : %(reason)s",
+  "rw": "Impamvu: %(reason)s",
+  "sw": "Sababu: %(reason)s"
+ },
+ "Reference number": {
+  "fr": "Numéro de référence",
+  "rw": "Nimero y'umutungo",
+  "sw": "Namba ya kumbukumbu"
+ },
+ "Rejected": {
+  "fr": "Refusé",
+  "rw": "Byanzwe",
+  "sw": "Imekataliwa"
+ },
+ "Rent is paid": {
+  "fr": "Le loyer est payé",
+  "rw": "Ubukode bwishyurwa",
+  "sw": "Kodi inalipwa"
+ },
+ "Rent price": {
+  "fr": "Loyer",
+  "rw": "Igiciro cy'ubukode",
+  "sw": "Bei ya kodi"
+ },
+ "Rented": {
+  "fr": "Loué",
+  "rw": "Byakodeshejwe",
+  "sw": "Imekodishwa"
+ },
+ "Reserved": {
+  "fr": "Réservé",
+  "rw": "Byafashwe",
+  "sw": "Imehifadhiwa"
+ },
+ "Same area (%(place)s)": {
+  "fr": "Même quartier (%(place)s)",
+  "rw": "Agace kamwe (%(place)s)",
+  "sw": "Eneo moja (%(place)s)"
+ },
+ "Same area (%(place)s) · similar price": {
+  "fr": "Même quartier (%(place)s) · prix similaire",
+  "rw": "Agace kamwe (%(place)s) · igiciro gisa",
+  "sw": "Eneo moja (%(place)s) · bei inayofanana"
+ },
+ "Sector / area": {
+  "fr": "Secteur / quartier",
+  "rw": "Umurenge / agace",
+  "sw": "Sekta / eneo"
+ },
+ "Select": {
+  "fr": "Choisir",
+  "rw": "Hitamo",
+  "sw": "Chagua"
+ },
+ "Shops, offices, warehouses, buildings": {
+  "fr": "Boutiques, bureaux, entrepôts, immeubles",
+  "rw": "Amaduka, ibiro, ububiko, inyubako",
+  "sw": "Maduka, ofisi, maghala, majengo"
+ },
+ "Similar price": {
+  "fr": "Prix similaire",
+  "rw": "Igiciro gisa",
+  "sw": "Bei inayofanana"
+ },
+ "Size (m²)": {
+  "fr": "Surface (m²)",
+  "rw": "Ingano (m²)",
+  "sw": "Ukubwa (m²)"
+ },
+ "Sold": {
+  "fr": "Vendu",
+  "rw": "Byagurishijwe",
+  "sw": "Imeuzwa"
+ },
+ "Something else": {
+  "fr": "Autre chose",
+  "rw": "Ikindi",
+  "sw": "Kitu kingine"
+ },
+ "Sort": {
+  "fr": "Trier",
+  "rw": "Gutondeka",
+  "sw": "Panga"
+ },
+ "Sort by": {
+  "fr": "Trier par",
+  "rw": "Tondeka ukurikije",
+  "sw": "Panga kwa"
+ },
+ "Street / landmark": {
+  "fr": "Rue / point de repère",
+  "rw": "Umuhanda / ikimenyetso",
+  "sw": "Mtaa / alama"
+ },
+ "Submission rejected.": {
+  "fr": "Envoi refusé.",
+  "rw": "Ibyoherejwe byanzwe.",
+  "sw": "Ombi limekataliwa."
+ },
+ "Tell us more": {
+  "fr": "Dites-nous en plus",
+  "rw": "Tubwire byinshi",
+  "sw": "Tueleze zaidi"
+ },
+ "Thank you. Your report was sent to our administrators, who will look into it.": {
+  "fr": "Merci. Votre signalement a été envoyé à nos administrateurs, qui vont l'examiner.",
+  "rw": "Murakoze. Raporo yanyu yoherejwe abayobozi bacu, bazayisuzuma.",
+  "sw": "Asante. Ripoti yako imetumwa kwa wasimamizi wetu, wataishughulikia."
+ },
+ "This number is registered on WhatsApp": {
+  "fr": "Ce numéro est enregistré sur WhatsApp",
+  "rw": "Iyi nimero iri kuri WhatsApp",
+  "sw": "Namba hii imesajiliwa WhatsApp"
+ },
+ "This property is no longer available.": {
+  "fr": "Ce bien n'est plus disponible.",
+  "rw": "Uyu mutungo ntukiboneka.",
+  "sw": "Mali hii haipatikani tena."
+ },
+ "This property is no longer available. Have a look at similar properties below.": {
+  "fr": "Ce bien n'est plus disponible. Regardez les biens similaires ci-dessous.",
+  "rw": "Uyu mutungo ntukiboneka. Reba imitungo isa nawo hepfo.",
+  "sw": "Mali hii haipatikani tena. Angalia mali zinazofanana hapa chini."
+ },
+ "Title": {
+  "fr": "Titre",
+  "rw": "Umutwe",
+  "sw": "Kichwa"
+ },
+ "Too many submissions from your connection. Please try again later or contact us directly.": {
+  "fr": "Trop d'envois depuis votre connexion. Veuillez réessayer plus tard ou nous contacter directement.",
+  "rw": "Hoherejwe byinshi cyane kuri internet yawe. Ongera ugerageze nyuma cyangwa utwandikire.",
+  "sw": "Maombi mengi mno kutoka kwenye muunganisho wako. Tafadhali jaribu tena baadaye au wasiliana nasi moja kwa moja."
+ },
+ "Villa": {
+  "fr": "Villa",
+  "rw": "Villa",
+  "sw": "Villa"
+ },
+ "Village": {
+  "fr": "Village",
+  "rw": "Umudugudu",
+  "sw": "Kijiji"
+ },
+ "Website not working": {
+  "fr": "Le site ne fonctionne pas",
+  "rw": "Urubuga ntirukora",
+  "sw": "Tovuti haifanyi kazi"
+ },
+ "What is the problem?": {
+  "fr": "Quel est le problème ?",
+  "rw": "Ikibazo ni ikihe?",
+  "sw": "Tatizo ni nini?"
+ },
+ "Where exactly is it located?": {
+  "fr": "Où se trouve-t-il exactement ?",
+  "rw": "Iherereye he neza neza?",
+  "sw": "Iko wapi hasa?"
+ },
+ "Write a reply…": {
+  "fr": "Écrire une réponse…",
+  "rw": "Andika igisubizo…",
+  "sw": "Andika jibu…"
+ },
+ "Wrong information (price, location, photos)": {
+  "fr": "Informations erronées (prix, emplacement, photos)",
+  "rw": "Amakuru atari yo (igiciro, aho biherereye, amafoto)",
+  "sw": "Taarifa zisizo sahihi (bei, mahali, picha)"
+ },
+ "You": {
+  "fr": "Vous",
+  "rw": "Wowe",
+  "sw": "Wewe"
+ },
+ "You are signed in as an agent or admin. Answer clients from Dashboard > Inquiries, where each client's conversation is listed (to ask as a client, sign out first).": {
+  "fr": "Vous êtes connecté en tant qu'agent ou administrateur. Répondez aux clients depuis Tableau de bord > Demandes (pour poser une question en tant que client, déconnectez-vous d'abord).",
+  "rw": "Winjiye nk'umuhuza cyangwa umuyobozi. Subiza abakiriya muri Dashboard > Inquiries (kugira ngo ubaze nk'umukiriya, banza usohoke).",
+  "sw": "Umeingia kama wakala au msimamizi. Jibu wateja kupitia Dashibodi > Maswali (ili uulize kama mteja, toka kwanza)."
+ },
+ "You can upload at most %(n)s images at once.": {
+  "fr": "Vous pouvez envoyer au maximum %(n)s images à la fois.",
+  "rw": "Ushobora kohereza amafoto %(n)s gusa icyarimwe.",
+  "sw": "Unaweza kupakia picha %(n)s tu kwa wakati mmoja."
+ },
+ "You have sent several reports already. Please try again later or contact us on WhatsApp.": {
+  "fr": "Vous avez déjà envoyé plusieurs signalements. Veuillez réessayer plus tard ou nous contacter sur WhatsApp.",
+  "rw": "Wamaze kohereza raporo nyinshi. Ongera ugerageze nyuma cyangwa utwandikire kuri WhatsApp.",
+  "sw": "Umeshatuma ripoti kadhaa. Tafadhali jaribu tena baadaye au wasiliana nasi kwa WhatsApp."
+ },
+ "You have sent too many messages in a short time. Please try again later or contact us on WhatsApp.": {
+  "fr": "Vous avez envoyé trop de messages en peu de temps. Veuillez réessayer plus tard ou nous contacter sur WhatsApp.",
+  "rw": "Wohereje ubutumwa bwinshi mu gihe gito. Ongera ugerageze nyuma cyangwa utwandikire kuri WhatsApp.",
+  "sw": "Umetuma jumbe nyingi kwa muda mfupi. Tafadhali jaribu tena baadaye au wasiliana nasi kwa WhatsApp."
+ },
+ "You have sent too many messages in a short time. Please try again later.": {
+  "fr": "Vous avez envoyé trop de messages en peu de temps. Veuillez réessayer plus tard.",
+  "rw": "Wohereje ubutumwa bwinshi mu gihe gito. Ongera ugerageze nyuma.",
+  "sw": "Umetuma jumbe nyingi kwa muda mfupi. Tafadhali jaribu tena baadaye."
+ },
+ "You have sent too many messages. Please try again later.": {
+  "fr": "Vous avez envoyé trop de messages. Veuillez réessayer plus tard.",
+  "rw": "Wohereje ubutumwa bwinshi cyane. Ongera ugerageze nyuma.",
+  "sw": "Umetuma jumbe nyingi mno. Tafadhali jaribu tena baadaye."
+ },
+ "Your WhatsApp number": {
+  "fr": "Votre numéro WhatsApp",
+  "rw": "Nimero yawe ya WhatsApp",
+  "sw": "Namba yako ya WhatsApp"
+ },
+ "Your email (optional)": {
+  "fr": "Votre e-mail (facultatif)",
+  "rw": "Imeyili yawe (si ngombwa)",
+  "sw": "Barua pepe yako (si lazima)"
+ },
+ "Your full name": {
+  "fr": "Votre nom complet",
+  "rw": "Amazina yawe yose",
+  "sw": "Jina lako kamili"
+ },
+ "Your message was not sent.": {
+  "fr": "Votre message n'a pas été envoyé.",
+  "rw": "Ubutumwa bwawe ntibwoherejwe.",
+  "sw": "Ujumbe wako haukutumwa."
+ },
+ "Your message was sent to %(name)s. You will find the reply under \"Agent replies\".": {
+  "fr": "Votre message a été envoyé à %(name)s. Vous trouverez la réponse dans « Réponses de l'agent ».",
+  "rw": "Ubutumwa bwawe bwoherejwe %(name)s. Igisubizo uzakibona muri \"Ibisubizo by'umuhuza\".",
+  "sw": "Ujumbe wako umetumwa kwa %(name)s. Utapata jibu katika \"Majibu ya wakala\"."
+ },
+ "Your name (optional)": {
+  "fr": "Votre nom (facultatif)",
+  "rw": "Izina ryawe (si ngombwa)",
+  "sw": "Jina lako (si lazima)"
+ },
+ "Your phone number": {
+  "fr": "Votre numéro de téléphone",
+  "rw": "Nimero yawe ya telefone",
+  "sw": "Namba yako ya simu"
+ },
+ "Your property %(ref)s is now live on our website, handled by %(agent)s.": {
+  "fr": "Votre bien %(ref)s est maintenant en ligne sur notre site, géré par %(agent)s.",
+  "rw": "Umutungo wawe %(ref)s ubu uri ku rubuga rwacu, ukurikiranwa na %(agent)s.",
+  "sw": "Mali yako %(ref)s sasa iko kwenye tovuti yetu, inashughulikiwa na %(agent)s."
+ },
+ "Your property %(ref)s is now live on our website.": {
+  "fr": "Votre bien %(ref)s est maintenant en ligne sur notre site.",
+  "rw": "Umutungo wawe %(ref)s ubu uri ku rubuga rwacu.",
+  "sw": "Mali yako %(ref)s sasa iko kwenye tovuti yetu."
+ },
+ "Your property %(ref)s was not accepted.": {
+  "fr": "Votre bien %(ref)s n'a pas été accepté.",
+  "rw": "Umutungo wawe %(ref)s ntiwemewe.",
+  "sw": "Mali yako %(ref)s haikukubaliwa."
+ },
+ "Your reply has been sent to %(name)s.": {
+  "fr": "Votre réponse a été envoyée à %(name)s.",
+  "rw": "Igisubizo cyawe cyoherejwe %(name)s.",
+  "sw": "Jibu lako limetumwa kwa %(name)s."
+ },
+ "Your reply has been sent to our team.": {
+  "fr": "Votre réponse a été envoyée à notre équipe.",
+  "rw": "Igisubizo cyawe cyoherejwe itsinda ryacu.",
+  "sw": "Jibu lako limetumwa kwa timu yetu."
+ },
+ "e.g. 2 hectares of farm land in Bugesera": {
+  "fr": "ex. 2 hectares de terres agricoles à Bugesera",
+  "rw": "urugero: hegitari 2 z'ubutaka bw'ubuhinzi i Bugesera",
+  "sw": "mf. hekta 2 za ardhi ya kilimo Bugesera"
+ },
+ "e.g. 2-bedroom apartment in Kimihurura": {
+  "fr": "ex. appartement 2 chambres à Kimihurura",
+  "rw": "urugero: inzu y'ibyumba 2 yo mu igorofa i Kimihurura",
+  "sw": "mf. fleti ya vyumba 2 Kimihurura"
+ },
+ "e.g. 4-bedroom house in Kibagabaga": {
+  "fr": "ex. maison 4 chambres à Kibagabaga",
+  "rw": "urugero: inzu y'ibyumba 4 i Kibagabaga",
+  "sw": "mf. nyumba ya vyumba 4 Kibagabaga"
+ },
+ "e.g. 600 m² plot in Rebero": {
+  "fr": "ex. parcelle de 600 m² à Rebero",
+  "rw": "urugero: ikibanza cya m² 600 i Rebero",
+  "sw": "mf. kiwanja cha m² 600 Rebero"
+ },
+ "e.g. Kimironko": {
+  "fr": "ex. Kimironko",
+  "rw": "urugero: Kimironko",
+  "sw": "mf. Kimironko"
+ },
+ "e.g. Shop space on KN 4 Ave": {
+  "fr": "ex. local commercial sur KN 4 Ave",
+  "rw": "urugero: iduka ku muhanda KN 4 Ave",
+  "sw": "mf. nafasi ya duka KN 4 Ave"
+ },
+ "our team": {
+  "fr": "notre équipe",
+  "rw": "itsinda ryacu",
+  "sw": "timu yetu"
+ },
+ "per month": {
+  "fr": "par mois",
+  "rw": "buri kwezi",
+  "sw": "kwa mwezi"
+ },
+ "per night": {
+  "fr": "par nuit",
+  "rw": "buri joro",
+  "sw": "kwa usiku"
+ },
+ "per year": {
+  "fr": "par an",
+  "rw": "buri mwaka",
+  "sw": "kwa mwaka"
+ },
+ "%(n)s Bath": {
+  "fr": [
+   "%(n)s salle de bain",
+   "%(n)s salles de bain"
+  ],
+  "rw": [
+   "Ubwiherero %(n)s",
+   "Ubwiherero %(n)s"
+  ],
+  "sw": [
+   "Bafu %(n)s",
+   "Bafu %(n)s"
+  ]
+ },
+ "%(n)s Bed": {
+  "fr": [
+   "%(n)s chambre",
+   "%(n)s chambres"
+  ],
+  "rw": [
+   "Icyumba %(n)s",
+   "Ibyumba %(n)s"
+  ],
+  "sw": [
+   "Chumba %(n)s",
+   "Vyumba %(n)s"
+  ]
+ },
+ "%(n)s Parking": {
+  "fr": [
+   "%(n)s parking",
+   "%(n)s parkings"
+  ],
+  "rw": [
+   "Parikingi %(n)s",
+   "Parikingi %(n)s"
+  ],
+  "sw": [
+   "Maegesho %(n)s",
+   "Maegesho %(n)s"
+  ]
+ },
+ "%(n)s listing": {
+  "fr": [
+   "%(n)s annonce",
+   "%(n)s annonces"
+  ],
+  "rw": [
+   "Itangazo %(n)s",
+   "Amatangazo %(n)s"
+  ],
+  "sw": [
+   "Tangazo %(n)s",
+   "Matangazo %(n)s"
+  ]
+ },
+ "%(n)s photo": {
+  "fr": [
+   "%(n)s photo",
+   "%(n)s photos"
+  ],
+  "rw": [
+   "Ifoto %(n)s",
+   "Amafoto %(n)s"
+  ],
+  "sw": [
+   "Picha %(n)s",
+   "Picha %(n)s"
+  ]
+ },
+ "%(n)s property found": {
+  "fr": [
+   "%(n)s bien trouvé",
+   "%(n)s biens trouvés"
+  ],
+  "rw": [
+   "Umutungo %(n)s wabonetse",
+   "Imitungo %(n)s yabonetse"
+  ],
+  "sw": [
+   "Mali %(n)s imepatikana",
+   "Mali %(n)s zimepatikana"
+  ]
+ },
+ "Ref: %(ref)s · %(n)s view": {
+  "fr": [
+   "Réf. : %(ref)s · %(n)s vue",
+   "Réf. : %(ref)s · %(n)s vues"
+  ],
+  "rw": [
+   "Nimero: %(ref)s · yarebwe %(n)s",
+   "Nimero: %(ref)s · yarebwe %(n)s"
+  ],
+  "sw": [
+   "Namba: %(ref)s · imetazamwa mara %(n)s",
+   "Namba: %(ref)s · imetazamwa mara %(n)s"
+  ]
+ },
+ "%(name)s home": {
+  "fr": "Accueil %(name)s",
+  "rw": "Ahabanza ha %(name)s",
+  "sw": "Nyumbani %(name)s"
+ },
+ "%(status)s: no longer available": {
+  "fr": "%(status)s : plus disponible",
+  "rw": "%(status)s: ntikiboneka",
+  "sw": "%(status)s: haipatikani tena"
+ },
+ "1. Type of property": {
+  "fr": "1. Type de bien",
+  "rw": "1. Ubwoko bw'umutungo",
+  "sw": "1. Aina ya mali"
+ },
+ "2. Is it for sale or for rent?": {
+  "fr": "2. À vendre ou à louer ?",
+  "rw": "2. Uragurishwa cyangwa urakodeshwa?",
+  "sw": "2. Inauzwa au inakodishwa?"
+ },
+ "<strong>Hot deals</strong> are properties our team recommends seeing now. Prices are set by the owner and the agent.": {
+  "fr": "Les <strong>bonnes affaires</strong> sont des biens que notre équipe recommande de voir maintenant. Les prix sont fixés par le propriétaire et l'agent.",
+  "rw": "<strong>Amahirwe meza</strong> ni imitungo itsinda ryacu rigusaba kureba ubu. Ibiciro bishyirwaho na nyir'umutungo n'umuhuza.",
+  "sw": "<strong>Ofa motomoto</strong> ni mali ambazo timu yetu inapendekeza uzione sasa. Bei zinawekwa na mmiliki na wakala."
+ },
+ "<strong>Never pay money before visiting the property</strong> and meeting the agent in person.": {
+  "fr": "<strong>Ne payez jamais avant d'avoir visité le bien</strong> et rencontré l'agent en personne.",
+  "rw": "<strong>Ntuzigere wishyura amafaranga mbere yo gusura umutungo</strong> no guhura n'umuhuza imbonankubone.",
+  "sw": "<strong>Usilipe pesa kamwe kabla ya kutembelea mali</strong> na kukutana na wakala ana kwa ana."
+ },
+ "A trusted way to buy, rent and sell property in Rwanda": {
+  "fr": "Une façon fiable d'acheter, louer et vendre un bien au Rwanda",
+  "rw": "Uburyo bwizewe bwo kugura, gukodesha no kugurisha imitungo mu Rwanda",
+  "sw": "Njia ya kuaminika ya kununua, kukodisha na kuuza mali nchini Rwanda"
+ },
+ "About": {
+  "fr": "À propos",
+  "rw": "Abo turi bo",
+  "sw": "Kuhusu"
+ },
+ "About the property": {
+  "fr": "À propos du bien",
+  "rw": "Ibyerekeye umutungo",
+  "sw": "Kuhusu mali"
+ },
+ "About us": {
+  "fr": "À propos de nous",
+  "rw": "Abo turi bo",
+  "sw": "Kuhusu sisi"
+ },
+ "Access denied": {
+  "fr": "Accès refusé",
+  "rw": "Ntiwemerewe kwinjira",
+  "sw": "Ufikiaji umekataliwa"
+ },
+ "Active listings": {
+  "fr": "Annonces actives",
+  "rw": "Amatangazo ari ku isoko",
+  "sw": "Matangazo yaliyopo"
+ },
+ "Agent replies": {
+  "fr": "Réponses de l'agent",
+  "rw": "Ibisubizo by'umuhuza",
+  "sw": "Majibu ya wakala"
+ },
+ "Agent replies: chat with the agent": {
+  "fr": "Réponses de l'agent : discuter avec l'agent",
+  "rw": "Ibisubizo by'umuhuza: vugana n'umuhuza",
+  "sw": "Majibu ya wakala: zungumza na wakala"
+ },
+ "Agent:": {
+  "fr": "Agent :",
+  "rw": "Umuhuza:",
+  "sw": "Wakala:"
+ },
+ "Agents who know Kigali and every province.": {
+  "fr": "Des agents qui connaissent Kigali et chaque province.",
+  "rw": "Abahuza bazi Kigali n'intara zose.",
+  "sw": "Mawakala wanaojua Kigali na kila mkoa."
+ },
+ "All": {
+  "fr": "Tous",
+  "rw": "Byose",
+  "sw": "Zote"
+ },
+ "All new listings": {
+  "fr": "Toutes les nouvelles annonces",
+  "rw": "Amatangazo mashya yose",
+  "sw": "Matangazo mapya yote"
+ },
+ "All rights reserved.": {
+  "fr": "Tous droits réservés.",
+  "rw": "Uburenganzira bwose burabitswe.",
+  "sw": "Haki zote zimehifadhiwa."
+ },
+ "An agent calls you to check the details and arrange photos. Your phone (or computer) shows a notice when an agent accepts your property.": {
+  "fr": "Un agent vous appelle pour vérifier les détails et organiser les photos. Votre téléphone (ou ordinateur) affiche un avis quand un agent accepte votre bien.",
+  "rw": "Umuhuza aguhamagara kugira ngo agenzure amakuru kandi ategure amafoto. Telefone yawe (cyangwa mudasobwa) yerekana itangazo iyo umuhuza yemeye umutungo wawe.",
+  "sw": "Wakala anakupigia kuthibitisha taarifa na kupanga picha. Simu yako (au kompyuta) inaonyesha taarifa wakala anapokubali mali yako."
+ },
+ "Android (Android 7 or newer)": {
+  "fr": "Android (Android 7 ou plus récent)",
+  "rw": "Android (Android 7 cyangwa irenga)",
+  "sw": "Android (Android 7 au mpya zaidi)"
+ },
+ "Android 7 or newer.": {
+  "fr": "Android 7 ou plus récent.",
+  "rw": "Android 7 cyangwa irenga.",
+  "sw": "Android 7 au mpya zaidi."
+ },
+ "Android phones": {
+  "fr": "Téléphones Android",
+  "rw": "Telefone za Android",
+  "sw": "Simu za Android"
+ },
+ "Answer in the dashboard": {
+  "fr": "Répondre dans le tableau de bord",
+  "rw": "Subiza muri dashboard",
+  "sw": "Jibu kwenye dashibodi"
+ },
+ "Answered": {
+  "fr": "Répondu",
+  "rw": "Byasubijwe",
+  "sw": "Imejibiwa"
+ },
+ "Any": {
+  "fr": "Tous",
+  "rw": "Uko ari ko kose",
+  "sw": "Yoyote"
+ },
+ "Ask about this property and get a reply right here.": {
+  "fr": "Posez une question sur ce bien et recevez la réponse ici.",
+  "rw": "Baza ibyerekeye uyu mutungo, igisubizo ukibone hano.",
+  "sw": "Uliza kuhusu mali hii na upate jibu hapa hapa."
+ },
+ "Ask an agent from any property page.": {
+  "fr": "Posez une question à un agent depuis n'importe quelle page de bien.",
+  "rw": "Baza umuhuza uhereye ku rupapuro rw'umutungo uwo ari wo wose.",
+  "sw": "Muulize wakala kutoka ukurasa wowote wa mali."
+ },
+ "Ask any agent a question and get a reply right here.": {
+  "fr": "Posez une question à un agent et recevez la réponse ici.",
+  "rw": "Baza umuhuza uwo ari we wese, igisubizo ukibone hano.",
+  "sw": "Muulize wakala yeyote swali na upate jibu hapa hapa."
+ },
+ "Ask the agent": {
+  "fr": "Demander à l'agent",
+  "rw": "Baza umuhuza",
+  "sw": "Muulize wakala"
+ },
+ "Ask the agent a question": {
+  "fr": "Poser une question à l'agent",
+  "rw": "Baza umuhuza ikibazo",
+  "sw": "Muulize wakala swali"
+ },
+ "Ask to see the documents (title deed / UPI) before any agreement.": {
+  "fr": "Demandez à voir les documents (titre de propriété / UPI) avant tout accord.",
+  "rw": "Saba kubona ibyangombwa (icyangombwa cy'ubutaka / UPI) mbere y'amasezerano ayo ari yo yose.",
+  "sw": "Omba kuona hati (hati ya umiliki / UPI) kabla ya makubaliano yoyote."
+ },
+ "Asking an agent": {
+  "fr": "Interroger un agent",
+  "rw": "Kubaza umuhuza",
+  "sw": "Kumuuliza wakala"
+ },
+ "Availability": {
+  "fr": "Disponibilité",
+  "rw": "Uko biboneka",
+  "sw": "Upatikanaji"
+ },
+ "Back": {
+  "fr": "Retour",
+  "rw": "Subira inyuma",
+  "sw": "Rudi"
+ },
+ "Back to home": {
+  "fr": "Retour à l'accueil",
+  "rw": "Subira ahabanza",
+  "sw": "Rudi nyumbani"
+ },
+ "Bad request": {
+  "fr": "Requête invalide",
+  "rw": "Ibisabwa ntibyumvikana",
+  "sw": "Ombi batili"
+ },
+ "Baths (min)": {
+  "fr": "Salles de bain (min.)",
+  "rw": "Ubwiherero (nibura)",
+  "sw": "Bafu (angalau)"
+ },
+ "Become East Africa's most trusted real estate marketplace.": {
+  "fr": "Devenir la plateforme immobilière la plus fiable d'Afrique de l'Est.",
+  "rw": "Kuba isoko ry'imitungo ryizewe kurusha ayandi muri Afurika y'Iburasirazuba.",
+  "sw": "Kuwa soko la mali linaloaminika zaidi Afrika Mashariki."
+ },
+ "Beds": {
+  "fr": "Chambres",
+  "rw": "Ibyumba",
+  "sw": "Vyumba"
+ },
+ "Being assigned": {
+  "fr": "En cours d'attribution",
+  "rw": "Ari gushyirwaho",
+  "sw": "Anapangiwa"
+ },
+ "Blog": {
+  "fr": "Blog",
+  "rw": "Inkuru",
+  "sw": "Blogu"
+ },
+ "Blog & news": {
+  "fr": "Blog & actualités",
+  "rw": "Inkuru n'amakuru",
+  "sw": "Blogu na habari"
+ },
+ "Book visits online": {
+  "fr": "Réservez des visites en ligne",
+  "rw": "Saba gusura ukoresheje internet",
+  "sw": "Panga ziara mtandaoni"
+ },
+ "Browse by category": {
+  "fr": "Parcourir par catégorie",
+  "rw": "Reba ukurikije icyiciro",
+  "sw": "Vinjari kwa kategoria"
+ },
+ "Browse properties": {
+  "fr": "Voir les biens",
+  "rw": "Reba imitungo",
+  "sw": "Tazama mali"
+ },
+ "Buy": {
+  "fr": "Acheter",
+  "rw": "Kugura",
+  "sw": "Nunua"
+ },
+ "Buy / Rent": {
+  "fr": "Acheter / Louer",
+  "rw": "Kugura / Gukodesha",
+  "sw": "Nunua / Kodisha"
+ },
+ "By %(author)s": {
+  "fr": "Par %(author)s",
+  "rw": "Byanditswe na %(author)s",
+  "sw": "Na %(author)s"
+ },
+ "Call us": {
+  "fr": "Appelez-nous",
+  "rw": "Duhamagare",
+  "sw": "Tupigie"
+ },
+ "Category:": {
+  "fr": "Catégorie :",
+  "rw": "Icyiciro:",
+  "sw": "Kategoria:"
+ },
+ "Change": {
+  "fr": "Modifier",
+  "rw": "Hindura",
+  "sw": "Badilisha"
+ },
+ "Chat on WhatsApp": {
+  "fr": "Discuter sur WhatsApp",
+  "rw": "Vugana natwe kuri WhatsApp",
+  "sw": "Zungumza kwa WhatsApp"
+ },
+ "Chat with support on WhatsApp": {
+  "fr": "Discuter avec le support sur WhatsApp",
+  "rw": "Vugana n'abatanga ubufasha kuri WhatsApp",
+  "sw": "Zungumza na huduma kwa wateja kwa WhatsApp"
+ },
+ "Chat with the agent": {
+  "fr": "Discuter avec l'agent",
+  "rw": "Vugana n'umuhuza",
+  "sw": "Zungumza na wakala"
+ },
+ "Chat with us on WhatsApp or give us a call.": {
+  "fr": "Écrivez-nous sur WhatsApp ou appelez-nous.",
+  "rw": "Twandikire kuri WhatsApp cyangwa uduhamagare.",
+  "sw": "Tuandikie kwa WhatsApp au utupigie simu."
+ },
+ "Check a submission's status": {
+  "fr": "Vérifier l'état d'un envoi",
+  "rw": "Reba aho ibyo wohereje bigeze",
+  "sw": "Angalia hali ya ombi"
+ },
+ "Check listing status": {
+  "fr": "Vérifier l'état d'une annonce",
+  "rw": "Reba aho itangazo rigeze",
+  "sw": "Angalia hali ya tangazo"
+ },
+ "Check status": {
+  "fr": "Vérifier l'état",
+  "rw": "Reba aho bigeze",
+  "sw": "Angalia hali"
+ },
+ "Check your listing status": {
+  "fr": "Vérifiez l'état de votre annonce",
+  "rw": "Reba aho itangazo ryawe rigeze",
+  "sw": "Angalia hali ya tangazo lako"
+ },
+ "Check your mobile data or Wi-Fi, then try again. Your saved properties and conversations are still there.": {
+  "fr": "Vérifiez vos données mobiles ou votre Wi-Fi, puis réessayez. Vos biens enregistrés et vos conversations sont toujours là.",
+  "rw": "Reba interineti ya telefone cyangwa Wi-Fi, hanyuma wongere ugerageze. Imitungo wabitse n'ibiganiro byawe biracyahari.",
+  "sw": "Angalia data ya simu au Wi-Fi, kisha jaribu tena. Mali ulizohifadhi na mazungumzo yako bado yapo."
+ },
+ "Clear filters": {
+  "fr": "Effacer les filtres",
+  "rw": "Kuraho ibyatoranyijwe",
+  "sw": "Futa vichujio"
+ },
+ "Clear search": {
+  "fr": "Effacer la recherche",
+  "rw": "Siba ibyo washakishije",
+  "sw": "Futa utafutaji"
+ },
+ "Click <strong>Install</strong>. The app opens in its own window.": {
+  "fr": "Cliquez sur <strong>Installer</strong>. L'application s'ouvre dans sa propre fenêtre.",
+  "rw": "Kanda <strong>Install</strong>. Porogaramu ifunguka mu idirishya ryayo.",
+  "sw": "Bofya <strong>Install</strong>. Programu inafunguka katika dirisha lake."
+ },
+ "Click to view all photos": {
+  "fr": "Cliquez pour voir toutes les photos",
+  "rw": "Kanda urebe amafoto yose",
+  "sw": "Bofya kuona picha zote"
+ },
+ "Client inquiries": {
+  "fr": "Demandes de clients",
+  "rw": "Ibibazo by'abakiriya",
+  "sw": "Maswali ya wateja"
+ },
+ "Close": {
+  "fr": "Fermer",
+  "rw": "Funga",
+  "sw": "Funga"
+ },
+ "Close this notice": {
+  "fr": "Fermer cet avis",
+  "rw": "Funga iri tangazo",
+  "sw": "Funga taarifa hii"
+ },
+ "Community": {
+  "fr": "Communauté",
+  "rw": "Umuryango",
+  "sw": "Jamii"
+ },
+ "Company": {
+  "fr": "Entreprise",
+  "rw": "Ikigo",
+  "sw": "Kampuni"
+ },
+ "Computer": {
+  "fr": "Ordinateur",
+  "rw": "Mudasobwa",
+  "sw": "Kompyuta"
+ },
+ "Connecting Rwanda to the right property": {
+  "fr": "Relier le Rwanda au bon bien",
+  "rw": "Duhuza u Rwanda n'umutungo ukwiye",
+  "sw": "Tunaunganisha Rwanda na mali sahihi"
+ },
+ "Connection problem. Please check your internet and try again.": {
+  "fr": "Problème de connexion. Vérifiez votre internet et réessayez.",
+  "rw": "Ikibazo cya interineti. Reba interineti yawe hanyuma wongere ugerageze.",
+  "sw": "Tatizo la muunganisho. Tafadhali angalia intaneti yako kisha ujaribu tena."
+ },
+ "Contact": {
+  "fr": "Contact",
+  "rw": "Twandikire",
+  "sw": "Mawasiliano"
+ },
+ "Contact & reports": {
+  "fr": "Contact & signalements",
+  "rw": "Twandikire na raporo",
+  "sw": "Mawasiliano na ripoti"
+ },
+ "Contact us": {
+  "fr": "Contactez-nous",
+  "rw": "Twandikire",
+  "sw": "Wasiliana nasi"
+ },
+ "Contact us & report a problem": {
+  "fr": "Nous contacter & signaler un problème",
+  "rw": "Twandikire kandi utumenyeshe ikibazo",
+  "sw": "Wasiliana nasi na ripoti tatizo"
+ },
+ "Continue": {
+  "fr": "Continuer",
+  "rw": "Komeza",
+  "sw": "Endelea"
+ },
+ "Conversations are kept for a year after the last message, then deleted.": {
+  "fr": "Les conversations sont conservées un an après le dernier message, puis supprimées.",
+  "rw": "Ibiganiro bibikwa umwaka umwe nyuma y'ubutumwa bwa nyuma, hanyuma bigasibwa.",
+  "sw": "Mazungumzo yanahifadhiwa mwaka mmoja baada ya ujumbe wa mwisho, kisha yanafutwa."
+ },
+ "Copy this link:": {
+  "fr": "Copiez ce lien :",
+  "rw": "Koporora iyi link:",
+  "sw": "Nakili kiungo hiki:"
+ },
+ "Could not send. Please try again.": {
+  "fr": "Envoi impossible. Veuillez réessayer.",
+  "rw": "Ntibyoherejwe. Ongera ugerageze.",
+  "sw": "Imeshindikana kutuma. Tafadhali jaribu tena."
+ },
+ "Customer service": {
+  "fr": "Service client",
+  "rw": "Serivisi z'abakiriya",
+  "sw": "Huduma kwa wateja"
+ },
+ "Delete": {
+  "fr": "Supprimer",
+  "rw": "Siba",
+  "sw": "Futa"
+ },
+ "Delete %(ref)s permanently? Its photos are deleted too.": {
+  "fr": "Supprimer définitivement %(ref)s ? Ses photos seront aussi supprimées.",
+  "rw": "Gusiba burundu %(ref)s? Amafoto yawo nayo arasibwa.",
+  "sw": "Futa %(ref)s kabisa? Picha zake pia zitafutwa."
+ },
+ "Details": {
+  "fr": "Détails",
+  "rw": "Ibisobanuro",
+  "sw": "Maelezo"
+ },
+ "District:": {
+  "fr": "District :",
+  "rw": "Akarere:",
+  "sw": "Wilaya:"
+ },
+ "Download the %(name)s app for Android: houses, apartments, plots and land across Rwanda.": {
+  "fr": "Téléchargez l'application %(name)s pour Android : maisons, appartements, parcelles et terrains au Rwanda.",
+  "rw": "Kuramo porogaramu ya %(name)s ya Android: amazu, amazu yo mu igorofa, ibibanza n'ubutaka mu Rwanda hose.",
+  "sw": "Pakua programu ya %(name)s kwa Android: nyumba, fleti, viwanja na ardhi kote Rwanda."
+ },
+ "Download the app (APK)": {
+  "fr": "Télécharger l'application (APK)",
+  "rw": "Kuramo porogaramu (APK)",
+  "sw": "Pakua programu (APK)"
+ },
+ "Each property page shows <strong>similar properties</strong>: the same type, in the same area or at a similar price.": {
+  "fr": "Chaque page de bien affiche des <strong>biens similaires</strong> : même type, même quartier ou prix proche.",
+  "rw": "Buri rupapuro rw'umutungo rwerekana <strong>imitungo isa nawo</strong>: ubwoko bumwe, mu gace kamwe cyangwa ku giciro gisa.",
+  "sw": "Kila ukurasa wa mali unaonyesha <strong>mali zinazofanana</strong>: aina moja, eneo moja au bei inayofanana."
+ },
+ "Edit": {
+  "fr": "Modifier",
+  "rw": "Hindura",
+  "sw": "Hariri"
+ },
+ "Every listing is reviewed before it is published.": {
+  "fr": "Chaque annonce est vérifiée avant publication.",
+  "rw": "Buri tangazo rigenzurwa mbere yo gutangazwa.",
+  "sw": "Kila tangazo linakaguliwa kabla ya kuchapishwa."
+ },
+ "Every property is reviewed by our team before it goes live.": {
+  "fr": "Chaque bien est vérifié par notre équipe avant sa mise en ligne.",
+  "rw": "Buri mutungo ugenzurwa n'itsinda ryacu mbere yo gushyirwa ku rubuga.",
+  "sw": "Kila mali inakaguliwa na timu yetu kabla ya kuwekwa mtandaoni."
+ },
+ "Fastest reply · opens WhatsApp with a message ready to send": {
+  "fr": "Réponse la plus rapide · ouvre WhatsApp avec un message prêt à envoyer",
+  "rw": "Igisubizo cyihuse · ifungura WhatsApp ifite ubutumwa bwiteguye koherezwa",
+  "sw": "Jibu la haraka zaidi · inafungua WhatsApp ikiwa na ujumbe tayari kutumwa"
+ },
+ "Featured": {
+  "fr": "En vedette",
+  "rw": "Byatoranyijwe",
+  "sw": "Iliyoangaziwa"
+ },
+ "Features": {
+  "fr": "Caractéristiques",
+  "rw": "Ibiranga umutungo",
+  "sw": "Sifa"
+ },
+ "Find the right place to <span class=\"hero-accent\">live, work</span> and invest.": {
+  "fr": "Trouvez le bon endroit pour <span class=\"hero-accent\">vivre, travailler</span> et investir.",
+  "rw": "Bona ahantu heza ho <span class=\"hero-accent\">gutura, gukorera</span> no gushora imari.",
+  "sw": "Pata mahali sahihi pa <span class=\"hero-accent\">kuishi, kufanya kazi</span> na kuwekeza."
+ },
+ "Finding a property": {
+  "fr": "Trouver un bien",
+  "rw": "Gushaka umutungo",
+  "sw": "Kupata mali"
+ },
+ "Follow us for new properties": {
+  "fr": "Suivez-nous pour les nouveaux biens",
+  "rw": "Dukurikire umenye imitungo mishya",
+  "sw": "Tufuate kwa mali mpya"
+ },
+ "For land: 1 hectare = 10,000 m². Mention the UPI / title deed in the description if you have it.": {
+  "fr": "Pour un terrain : 1 hectare = 10 000 m². Indiquez l'UPI / le titre de propriété dans la description si vous l'avez.",
+  "rw": "Ku butaka: hegitari 1 = m² 10.000. Vuga UPI / icyangombwa cy'ubutaka mu bisobanuro niba ukifite.",
+  "sw": "Kwa ardhi: hekta 1 = m² 10,000. Taja UPI / hati ya umiliki katika maelezo kama unayo."
+ },
+ "For property owners": {
+  "fr": "Pour les propriétaires",
+  "rw": "Ku ba nyir'imitungo",
+  "sw": "Kwa wamiliki wa mali"
+ },
+ "For property owners · Step 1 of 2": {
+  "fr": "Pour les propriétaires · Étape 1 sur 2",
+  "rw": "Ku ba nyir'imitungo · Intambwe 1 kuri 2",
+  "sw": "Kwa wamiliki wa mali · Hatua 1 kati ya 2"
+ },
+ "For property owners · Step 2 of 2": {
+  "fr": "Pour les propriétaires · Étape 2 sur 2",
+  "rw": "Ku ba nyir'imitungo · Intambwe 2 kuri 2",
+  "sw": "Kwa wamiliki wa mali · Hatua 2 kati ya 2"
+ },
+ "Free. Every listing, hot deals and your conversations with agents, in one tap from your home screen.": {
+  "fr": "Gratuit. Toutes les annonces, les bonnes affaires et vos conversations avec les agents, en un geste depuis votre écran d'accueil.",
+  "rw": "Ni ubuntu. Amatangazo yose, amahirwe meza n'ibiganiro byawe n'abahuza, ukanze rimwe uhereye kuri ecran yawe.",
+  "sw": "Bure. Matangazo yote, ofa motomoto na mazungumzo yako na mawakala, kwa mguso mmoja kutoka skrini yako ya mwanzo."
+ },
+ "Free. It opens like a normal app, from your home screen.": {
+  "fr": "Gratuit. Elle s'ouvre comme une application normale, depuis votre écran d'accueil.",
+  "rw": "Ni ubuntu. Ifunguka nk'izindi porogaramu, uhereye kuri ecran yawe.",
+  "sw": "Bure. Inafunguka kama programu ya kawaida, kutoka skrini yako ya mwanzo."
+ },
+ "Fresh on the market": {
+  "fr": "Nouveau sur le marché",
+  "rw": "Bishya ku isoko",
+  "sw": "Mpya sokoni"
+ },
+ "Furnished:": {
+  "fr": "Meublé :",
+  "rw": "Irimo ibikoresho:",
+  "sw": "Ina samani:"
+ },
+ "Get the %(name)s app": {
+  "fr": "Obtenez l'application %(name)s",
+  "rw": "Bona porogaramu ya %(name)s",
+  "sw": "Pata programu ya %(name)s"
+ },
+ "Get the app": {
+  "fr": "Obtenir l'appli",
+  "rw": "Bona porogaramu",
+  "sw": "Pata programu"
+ },
+ "Get app": {
+  "fr": "Appli",
+  "rw": "Porogaramu",
+  "sw": "Programu"
+ },
+ "Go back": {
+  "fr": "Retour",
+  "rw": "Subira inyuma",
+  "sw": "Rudi nyuma"
+ },
+ "Go back, refresh the page and send it again.": {
+  "fr": "Revenez en arrière, actualisez la page et renvoyez-le.",
+  "rw": "Subira inyuma, ongera ufungure urupapuro hanyuma wongere wohereze.",
+  "sw": "Rudi nyuma, onyesha upya ukurasa na utume tena."
+ },
+ "Help": {
+  "fr": "Aide",
+  "rw": "Ubufasha",
+  "sw": "Msaada"
+ },
+ "Help & safety tips": {
+  "fr": "Aide & conseils de sécurité",
+  "rw": "Ubufasha n'inama z'umutekano",
+  "sw": "Msaada na vidokezo vya usalama"
+ },
+ "Help topics": {
+  "fr": "Sujets d'aide",
+  "rw": "Ingingo z'ubufasha",
+  "sw": "Mada za msaada"
+ },
+ "Hide password": {
+  "fr": "Masquer le mot de passe",
+  "rw": "Hisha ijambo ry'ibanga",
+  "sw": "Ficha nenosiri"
+ },
+ "Home": {
+  "fr": "Accueil",
+  "rw": "Ahabanza",
+  "sw": "Nyumbani"
+ },
+ "Hot deal": {
+  "fr": "Bonne affaire",
+  "rw": "Amahirwe meza",
+  "sw": "Ofa motomoto"
+ },
+ "Hot deals": {
+  "fr": "Bonnes affaires",
+  "rw": "Amahirwe meza",
+  "sw": "Ofa motomoto"
+ },
+ "Houses, apartments, land and commercial buildings across Rwanda, listed by verified owners and agents.": {
+  "fr": "Maisons, appartements, terrains et immeubles commerciaux partout au Rwanda, publiés par des propriétaires et agents vérifiés.",
+  "rw": "Amazu, amazu yo mu igorofa, ubutaka n'inyubako z'ubucuruzi mu Rwanda hose, bishyizweho na ba nyirabyo n'abahuza bagenzuwe.",
+  "sw": "Nyumba, fleti, ardhi na majengo ya biashara kote Rwanda, yaliyowekwa na wamiliki na mawakala waliothibitishwa."
+ },
+ "How can we help?": {
+  "fr": "Comment pouvons-nous vous aider ?",
+  "rw": "Twagufasha iki?",
+  "sw": "Tunawezaje kukusaidia?"
+ },
+ "How it works": {
+  "fr": "Comment ça marche",
+  "rw": "Uko bikora",
+  "sw": "Jinsi inavyofanya kazi"
+ },
+ "How listing works": {
+  "fr": "Comment fonctionne la publication",
+  "rw": "Uko gutangaza umutungo bikorwa",
+  "sw": "Jinsi kutangaza mali kunavyofanya kazi"
+ },
+ "How to find a property, ask an agent, stay safe, list your property and install the %(name)s app.": {
+  "fr": "Comment trouver un bien, interroger un agent, rester prudent, publier votre bien et installer l'application %(name)s.",
+  "rw": "Uko washaka umutungo, ukabaza umuhuza, ukirinda, ugatangaza umutungo wawe kandi ugashyiraho porogaramu ya %(name)s.",
+  "sw": "Jinsi ya kupata mali, kumuuliza wakala, kuwa salama, kutangaza mali yako na kusakinisha programu ya %(name)s."
+ },
+ "If your phone asks, allow <strong>Install unknown apps</strong> for your browser (normal for apps outside the Play Store), then go back.": {
+  "fr": "Si votre téléphone le demande, autorisez <strong>Installer des applis inconnues</strong> pour votre navigateur (normal hors Play Store), puis revenez.",
+  "rw": "Niba telefone ibikubaza, emerera mushakisha yawe <strong>Install unknown apps</strong> (ni ibisanzwe ku porogaramu zitari muri Play Store), hanyuma usubire inyuma.",
+  "sw": "Simu ikiuliza, ruhusu <strong>Install unknown apps</strong> kwa kivinjari chako (ni kawaida kwa programu nje ya Play Store), kisha rudi."
+ },
+ "In Chrome or Edge, click the <strong>install</strong> icon at the right of the address bar (or the <strong>⋮ / …</strong> menu → <strong>Install %(name)s</strong>).": {
+  "fr": "Dans Chrome ou Edge, cliquez sur l'icône <strong>installer</strong> à droite de la barre d'adresse (ou le menu <strong>⋮ / …</strong> → <strong>Installer %(name)s</strong>).",
+  "rw": "Muri Chrome cyangwa Edge, kanda ikimenyetso cya <strong>install</strong> iburyo bw'aho wandika aderesi (cyangwa menu <strong>⋮ / …</strong> → <strong>Install %(name)s</strong>).",
+  "sw": "Katika Chrome au Edge, bofya alama ya <strong>install</strong> upande wa kulia wa sehemu ya anwani (au menyu <strong>⋮ / …</strong> → <strong>Install %(name)s</strong>)."
+ },
+ "In Chrome or Edge, click the install icon at the right of the address bar (or the menu → <strong>Install %(name)s</strong>).": {
+  "fr": "Dans Chrome ou Edge, cliquez sur l'icône d'installation à droite de la barre d'adresse (ou le menu → <strong>Installer %(name)s</strong>).",
+  "rw": "Muri Chrome cyangwa Edge, kanda ikimenyetso cya install iburyo bw'aho wandika aderesi (cyangwa menu → <strong>Install %(name)s</strong>).",
+  "sw": "Katika Chrome au Edge, bofya alama ya kusakinisha upande wa kulia wa sehemu ya anwani (au menyu → <strong>Install %(name)s</strong>)."
+ },
+ "Install %(name)s on your phone or computer: free, opens like a normal app": {
+  "fr": "Installez %(name)s sur votre téléphone ou ordinateur : gratuit, s'ouvre comme une application normale",
+  "rw": "Shyira %(name)s kuri telefone cyangwa mudasobwa yawe: ni ubuntu, ifunguka nk'izindi porogaramu",
+  "sw": "Sakinisha %(name)s kwenye simu au kompyuta yako: bure, inafunguka kama programu ya kawaida"
+ },
+ "Install the %(name)s app": {
+  "fr": "Installer l'application %(name)s",
+  "rw": "Shyiraho porogaramu ya %(name)s",
+  "sw": "Sakinisha programu ya %(name)s"
+ },
+ "Installation steps": {
+  "fr": "Étapes d'installation",
+  "rw": "Intambwe zo kuyishyiraho",
+  "sw": "Hatua za usakinishaji"
+ },
+ "Integrity": {
+  "fr": "Intégrité",
+  "rw": "Ubunyangamugayo",
+  "sw": "Uadilifu"
+ },
+ "Interested clients contact the agent, who arranges visits with you.": {
+  "fr": "Les clients intéressés contactent l'agent, qui organise les visites avec vous.",
+  "rw": "Abakiriya babishaka bavugana n'umuhuza, utegura gusura hamwe nawe.",
+  "sw": "Wateja wanaovutiwa huwasiliana na wakala, anayepanga ziara pamoja nawe."
+ },
+ "Just listed": {
+  "fr": "Nouvellement publiés",
+  "rw": "Bishya byashyizweho",
+  "sw": "Yaliyowekwa karibuni"
+ },
+ "Keyword or reference": {
+  "fr": "Mot-clé ou référence",
+  "rw": "Ijambo cyangwa nimero",
+  "sw": "Neno au namba ya kumbukumbu"
+ },
+ "Link copied": {
+  "fr": "Lien copié",
+  "rw": "Link yakopowe",
+  "sw": "Kiungo kimenakiliwa"
+ },
+ "Listed:": {
+  "fr": "Publié :",
+  "rw": "Yashyizweho:",
+  "sw": "Imewekwa:"
+ },
+ "Listing status": {
+  "fr": "État de l'annonce",
+  "rw": "Aho itangazo rigeze",
+  "sw": "Hali ya tangazo"
+ },
+ "Listing type:": {
+  "fr": "Type d'annonce :",
+  "rw": "Ubwoko bw'itangazo:",
+  "sw": "Aina ya tangazo:"
+ },
+ "Local agents who know each district.": {
+  "fr": "Des agents locaux qui connaissent chaque district.",
+  "rw": "Abahuza bo mu karere bazi buri karere.",
+  "sw": "Mawakala wa ndani wanaojua kila wilaya."
+ },
+ "Local expertise": {
+  "fr": "Expertise locale",
+  "rw": "Ubumenyi bw'aho",
+  "sw": "Utaalamu wa ndani"
+ },
+ "Locations covered": {
+  "fr": "Lieux couverts",
+  "rw": "Ahantu tugeraho",
+  "sw": "Maeneo yanayohudumiwa"
+ },
+ "Lock": {
+  "fr": "Verrouiller",
+  "rw": "Funga",
+  "sw": "Funga"
+ },
+ "Lock this listing? It will be taken off the website.": {
+  "fr": "Verrouiller cette annonce ? Elle sera retirée du site.",
+  "rw": "Gufunga iri tangazo? Rizakurwa ku rubuga.",
+  "sw": "Funga tangazo hili? Litaondolewa kwenye tovuti."
+ },
+ "Made in Kigali, Rwanda": {
+  "fr": "Fait à Kigali, Rwanda",
+  "rw": "Byakorewe i Kigali, mu Rwanda",
+  "sw": "Imetengenezwa Kigali, Rwanda"
+ },
+ "Make finding, renting and selling property in Rwanda simple, safe and fair.": {
+  "fr": "Rendre la recherche, la location et la vente de biens au Rwanda simples, sûres et équitables.",
+  "rw": "Koroshya gushaka, gukodesha no kugurisha imitungo mu Rwanda, mu mutekano no mu butabera.",
+  "sw": "Kufanya kutafuta, kukodisha na kuuza mali nchini Rwanda kuwa rahisi, salama na haki."
+ },
+ "Manage listing": {
+  "fr": "Gérer l'annonce",
+  "rw": "Gucunga itangazo",
+  "sw": "Simamia tangazo"
+ },
+ "Max m²": {
+  "fr": "m² max.",
+  "rw": "m² nyinshi",
+  "sw": "m² za juu"
+ },
+ "Max price (RWF)": {
+  "fr": "Prix max. (RWF)",
+  "rw": "Igiciro kinini (RWF)",
+  "sw": "Bei ya juu (RWF)"
+ },
+ "Meet our agents": {
+  "fr": "Rencontrez nos agents",
+  "rw": "Menya abahuza bacu",
+  "sw": "Kutana na mawakala wetu"
+ },
+ "Menu": {
+  "fr": "Menu",
+  "rw": "Menu",
+  "sw": "Menyu"
+ },
+ "Min m²": {
+  "fr": "m² min.",
+  "rw": "m² nkeya",
+  "sw": "m² za chini"
+ },
+ "Mission": {
+  "fr": "Mission",
+  "rw": "Inshingano",
+  "sw": "Dhamira"
+ },
+ "Monday – Saturday, 8:00 – 18:00": {
+  "fr": "Lundi – samedi, 8 h 00 – 18 h 00",
+  "rw": "Kuwa mbere – Kuwa gatandatu, 8:00 – 18:00",
+  "sw": "Jumatatu – Jumamosi, 8:00 – 18:00"
+ },
+ "Mon–Sat, 8:00–18:00": {
+  "fr": "Lun–sam, 8 h–18 h",
+  "rw": "Mbere–Gatandatu, 8:00–18:00",
+  "sw": "Jtatu–Jmosi, 8:00–18:00"
+ },
+ "More filters": {
+  "fr": "Plus de filtres",
+  "rw": "Ibindi byo gutoranya",
+  "sw": "Vichujio zaidi"
+ },
+ "Most popular this week": {
+  "fr": "Les plus populaires cette semaine",
+  "rw": "Byakunzwe cyane iki cyumweru",
+  "sw": "Maarufu zaidi wiki hii"
+ },
+ "My account": {
+  "fr": "Mon compte",
+  "rw": "Konti yanjye",
+  "sw": "Akaunti yangu"
+ },
+ "My conversations": {
+  "fr": "Mes conversations",
+  "rw": "Ibiganiro byanjye",
+  "sw": "Mazungumzo yangu"
+ },
+ "Need help?": {
+  "fr": "Besoin d'aide ?",
+  "rw": "Ukeneye ubufasha?",
+  "sw": "Unahitaji msaada?"
+ },
+ "Needs an answer": {
+  "fr": "Réponse attendue",
+  "rw": "Bikeneye igisubizo",
+  "sw": "Inahitaji jibu"
+ },
+ "New": {
+  "fr": "Nouveau",
+  "rw": "Gishya",
+  "sw": "Mpya"
+ },
+ "New reply from the agent. Tap Agent replies to read it.": {
+  "fr": "Nouvelle réponse de l'agent. Touchez Réponses de l'agent pour la lire.",
+  "rw": "Igisubizo gishya cy'umuhuza. Kanda Ibisubizo by'umuhuza ugisome.",
+  "sw": "Jibu jipya kutoka kwa wakala. Gusa Majibu ya wakala kulisoma."
+ },
+ "Next photo": {
+  "fr": "Photo suivante",
+  "rw": "Ifoto ikurikira",
+  "sw": "Picha inayofuata"
+ },
+ "No": {
+  "fr": "Non",
+  "rw": "Oya",
+  "sw": "Hapana"
+ },
+ "No articles yet.": {
+  "fr": "Aucun article pour le moment.",
+  "rw": "Nta nkuru zirahari.",
+  "sw": "Hakuna makala bado."
+ },
+ "No client has asked about this listing yet.": {
+  "fr": "Aucun client n'a encore posé de question sur cette annonce.",
+  "rw": "Nta mukiriya urabaza ibyerekeye iri tangazo.",
+  "sw": "Hakuna mteja aliyeuliza kuhusu tangazo hili bado."
+ },
+ "No conversations on this device": {
+  "fr": "Aucune conversation sur cet appareil",
+  "rw": "Nta biganiro biri kuri iki gikoresho",
+  "sw": "Hakuna mazungumzo kwenye kifaa hiki"
+ },
+ "No internet": {
+  "fr": "Pas d'internet",
+  "rw": "Nta interineti",
+  "sw": "Hakuna intaneti"
+ },
+ "No other articles.": {
+  "fr": "Aucun autre article.",
+  "rw": "Nta zindi nkuru.",
+  "sw": "Hakuna makala nyingine."
+ },
+ "No properties listed yet.": {
+  "fr": "Aucun bien publié pour le moment.",
+  "rw": "Nta mutungo urashyirwaho.",
+  "sw": "Hakuna mali iliyowekwa bado."
+ },
+ "No properties match your search": {
+  "fr": "Aucun bien ne correspond à votre recherche",
+  "rw": "Nta mutungo uhuye n'ibyo ushaka",
+  "sw": "Hakuna mali inayolingana na utafutaji wako"
+ },
+ "No properties match “{q}”. Try a place (e.g. Kicukiro) or a type (house, plot).": {
+  "fr": "Aucun bien ne correspond à « {q} ». Essayez un lieu (ex. Kicukiro) ou un type (maison, parcelle).",
+  "rw": "Nta mutungo uhuye na “{q}”. Gerageza ahantu (urugero Kicukiro) cyangwa ubwoko (inzu, ikibanza).",
+  "sw": "Hakuna mali inayolingana na “{q}”. Jaribu mahali (mf. Kicukiro) au aina (nyumba, kiwanja)."
+ },
+ "No saved properties yet": {
+  "fr": "Aucun bien enregistré pour le moment",
+  "rw": "Nta mutungo urabika",
+  "sw": "Hakuna mali iliyohifadhiwa bado"
+ },
+ "Note": {
+  "fr": "Remarque",
+  "rw": "Icyitonderwa",
+  "sw": "Kumbuka"
+ },
+ "OK": {
+  "fr": "OK",
+  "rw": "Sawa",
+  "sw": "Sawa"
+ },
+ "On a property, under <strong>Ask the agent</strong>, choose a question (or write your own) and write your name. No phone number or email is needed.": {
+  "fr": "Sur un bien, sous <strong>Demander à l'agent</strong>, choisissez une question (ou écrivez la vôtre) et écrivez votre nom. Aucun téléphone ni e-mail n'est nécessaire.",
+  "rw": "Ku mutungo, munsi ya <strong>Baza umuhuza</strong>, hitamo ikibazo (cyangwa wandike icyawe) kandi wandike izina ryawe. Nta telefone cyangwa imeyili bikenewe.",
+  "sw": "Kwenye mali, chini ya <strong>Muulize wakala</strong>, chagua swali (au andika lako) na uandike jina lako. Hakuna simu wala barua pepe inayohitajika."
+ },
+ "Once verified, it goes live on the website and is shared on our social media.": {
+  "fr": "Une fois vérifié, il est mis en ligne sur le site et partagé sur nos réseaux sociaux.",
+  "rw": "Umaze kugenzurwa, ushyirwa ku rubuga kandi ugasangizwa ku mbuga nkoranyambaga zacu.",
+  "sw": "Baada ya kuthibitishwa, inawekwa kwenye tovuti na kushirikiwa kwenye mitandao yetu ya kijamii."
+ },
+ "Only download the app from <a href=\"%(app_url)s\">%(host)s/app/</a>.": {
+  "fr": "Téléchargez l'application uniquement depuis <a href=\"%(app_url)s\">%(host)s/app/</a>.",
+  "rw": "Kuramo porogaramu gusa kuri <a href=\"%(app_url)s\">%(host)s/app/</a>.",
+  "sw": "Pakua programu kutoka <a href=\"%(app_url)s\">%(host)s/app/</a> pekee."
+ },
+ "Open a property, then tap <strong>Agent replies</strong> to write to its agent.": {
+  "fr": "Ouvrez un bien, puis touchez <strong>Réponses de l'agent</strong> pour écrire à son agent.",
+  "rw": "Fungura umutungo, hanyuma ukande <strong>Ibisubizo by'umuhuza</strong> wandikire umuhuza wawo.",
+  "sw": "Fungua mali, kisha gusa <strong>Majibu ya wakala</strong> kumwandikia wakala wake."
+ },
+ "Open all conversations": {
+  "fr": "Ouvrir toutes les conversations",
+  "rw": "Fungura ibiganiro byose",
+  "sw": "Fungua mazungumzo yote"
+ },
+ "Open in Google Maps": {
+  "fr": "Ouvrir dans Google Maps",
+  "rw": "Fungura muri Google Maps",
+  "sw": "Fungua katika Google Maps"
+ },
+ "Open the downloaded file <strong>TheoProperty.apk</strong>.": {
+  "fr": "Ouvrez le fichier téléchargé <strong>TheoProperty.apk</strong>.",
+  "rw": "Fungura dosiye wakuruye <strong>TheoProperty.apk</strong>.",
+  "sw": "Fungua faili uliyopakua <strong>TheoProperty.apk</strong>."
+ },
+ "Open the website in <strong>Safari</strong>.": {
+  "fr": "Ouvrez le site dans <strong>Safari</strong>.",
+  "rw": "Fungura urubuga muri <strong>Safari</strong>.",
+  "sw": "Fungua tovuti katika <strong>Safari</strong>."
+ },
+ "Opening hours": {
+  "fr": "Heures d'ouverture",
+  "rw": "Amasaha y'akazi",
+  "sw": "Saa za kazi"
+ },
+ "Our administrators read every report. You don't need an account, and you can stay anonymous.": {
+  "fr": "Nos administrateurs lisent chaque signalement. Aucun compte n'est nécessaire et vous pouvez rester anonyme.",
+  "rw": "Abayobozi bacu basoma buri raporo. Ntukeneye konti, kandi ushobora kutivuga izina.",
+  "sw": "Wasimamizi wetu wanasoma kila ripoti. Huhitaji akaunti, na unaweza kubaki bila kujulikana."
+ },
+ "Our agent": {
+  "fr": "Notre agent",
+  "rw": "Umuhuza wacu",
+  "sw": "Wakala wetu"
+ },
+ "Our agents never ask for your password or sign-in code.": {
+  "fr": "Nos agents ne demandent jamais votre mot de passe ni votre code de connexion.",
+  "rw": "Abahuza bacu ntibazigera bagusaba ijambo ry'ibanga cyangwa kode yo kwinjira.",
+  "sw": "Mawakala wetu hawaombi kamwe nenosiri lako wala msimbo wa kuingia."
+ },
+ "Our team": {
+  "fr": "Notre équipe",
+  "rw": "Itsinda ryacu",
+  "sw": "Timu yetu"
+ },
+ "Our team has picked this property as one to see now.": {
+  "fr": "Notre équipe a sélectionné ce bien comme un bien à voir maintenant.",
+  "rw": "Itsinda ryacu ryahisemo uyu mutungo nk'uwo ukwiye kureba ubu.",
+  "sw": "Timu yetu imechagua mali hii kama ya kuona sasa."
+ },
+ "Own a property?": {
+  "fr": "Vous êtes propriétaire ?",
+  "rw": "Ufite umutungo?",
+  "sw": "Unamiliki mali?"
+ },
+ "Owners: submit your property": {
+  "fr": "Propriétaires : publiez votre bien",
+  "rw": "Ba nyir'imitungo: ohereza umutungo wawe",
+  "sw": "Wamiliki: tuma mali yako"
+ },
+ "Page not found": {
+  "fr": "Page introuvable",
+  "rw": "Urupapuro ntirubonetse",
+  "sw": "Ukurasa haupatikani"
+ },
+ "Pagination": {
+  "fr": "Pagination",
+  "rw": "Impapuro",
+  "sw": "Kurasa"
+ },
+ "Parking": {
+  "fr": "Parking",
+  "rw": "Aho guparika",
+  "sw": "Maegesho"
+ },
+ "Photo not available": {
+  "fr": "Photo non disponible",
+  "rw": "Ifoto ntiboneka",
+  "sw": "Picha haipatikani"
+ },
+ "Photos": {
+  "fr": "Photos",
+  "rw": "Amafoto",
+  "sw": "Picha"
+ },
+ "Picked by our team": {
+  "fr": "Sélectionnés par notre équipe",
+  "rw": "Byatoranyijwe n'itsinda ryacu",
+  "sw": "Imechaguliwa na timu yetu"
+ },
+ "Places": {
+  "fr": "Lieux",
+  "rw": "Ahantu",
+  "sw": "Maeneo"
+ },
+ "Please correct the highlighted fields below.": {
+  "fr": "Veuillez corriger les champs signalés ci-dessous.",
+  "rw": "Kosora ahagaragajwe hepfo.",
+  "sw": "Tafadhali sahihisha sehemu zilizoangaziwa hapa chini."
+ },
+ "Please enter your username or email, and your password.": {
+  "fr": "Veuillez saisir votre nom d'utilisateur ou e-mail, et votre mot de passe.",
+  "rw": "Andika izina ukoresha cyangwa imeyili, n'ijambo ry'ibanga.",
+  "sw": "Tafadhali weka jina la mtumiaji au barua pepe, na nenosiri lako."
+ },
+ "Please try again": {
+  "fr": "Veuillez réessayer",
+  "rw": "Ongera ugerageze",
+  "sw": "Tafadhali jaribu tena"
+ },
+ "Preview only. This listing is <strong>%(status)s</strong> and not visible to the public.": {
+  "fr": "Aperçu uniquement. Cette annonce est <strong>%(status)s</strong> et n'est pas visible du public.",
+  "rw": "Ni ukureba gusa. Iri tangazo ni <strong>%(status)s</strong> kandi ntirigaragara ku bantu bose.",
+  "sw": "Hakikisho tu. Tangazo hili ni <strong>%(status)s</strong> na halionekani kwa umma."
+ },
+ "Previous photo": {
+  "fr": "Photo précédente",
+  "rw": "Ifoto ibanza",
+  "sw": "Picha iliyotangulia"
+ },
+ "Privacy": {
+  "fr": "Confidentialité",
+  "rw": "Ibanga",
+  "sw": "Faragha"
+ },
+ "Professional agents": {
+  "fr": "Agents professionnels",
+  "rw": "Abahuza b'umwuga",
+  "sw": "Mawakala wa kitaalamu"
+ },
+ "Properties": {
+  "fr": "Biens",
+  "rw": "Imitungo",
+  "sw": "Mali"
+ },
+ "Properties our team recommends seeing now.": {
+  "fr": "Les biens que notre équipe recommande de voir maintenant.",
+  "rw": "Imitungo itsinda ryacu rigusaba kureba ubu.",
+  "sw": "Mali ambazo timu yetu inapendekeza uzione sasa."
+ },
+ "Property details": {
+  "fr": "Détails du bien",
+  "rw": "Amakuru y'umutungo",
+  "sw": "Maelezo ya mali"
+ },
+ "Property owner?": {
+  "fr": "Propriétaire ?",
+  "rw": "Uri nyir'umutungo?",
+  "sw": "Wewe ni mmiliki wa mali?"
+ },
+ "Property owners": {
+  "fr": "Propriétaires",
+  "rw": "Ba nyir'imitungo",
+  "sw": "Wamiliki wa mali"
+ },
+ "Property owners: list your property": {
+  "fr": "Propriétaires : publiez votre bien",
+  "rw": "Ba nyir'imitungo: tangaza umutungo wawe",
+  "sw": "Wamiliki wa mali: tangaza mali yako"
+ },
+ "Property submitted": {
+  "fr": "Bien envoyé",
+  "rw": "Umutungo woherejwe",
+  "sw": "Mali imetumwa"
+ },
+ "Property type:": {
+  "fr": "Type de bien :",
+  "rw": "Ubwoko bw'umutungo:",
+  "sw": "Aina ya mali:"
+ },
+ "Publish": {
+  "fr": "Publier",
+  "rw": "Tangaza",
+  "sw": "Chapisha"
+ },
+ "Questions for the agent": {
+  "fr": "Questions pour l'agent",
+  "rw": "Ibibazo ku muhuza",
+  "sw": "Maswali kwa wakala"
+ },
+ "Questions? WhatsApp us": {
+  "fr": "Des questions ? Écrivez-nous sur WhatsApp",
+  "rw": "Ufite ibibazo? Twandikire kuri WhatsApp",
+  "sw": "Maswali? Tuandikie kwa WhatsApp"
+ },
+ "Quick questions": {
+  "fr": "Questions rapides",
+  "rw": "Ibibazo byihuse",
+  "sw": "Maswali ya haraka"
+ },
+ "Quick questions on WhatsApp": {
+  "fr": "Questions rapides sur WhatsApp",
+  "rw": "Ibibazo byihuse kuri WhatsApp",
+  "sw": "Maswali ya haraka kwa WhatsApp"
+ },
+ "Real Estate in Rwanda": {
+  "fr": "Immobilier au Rwanda",
+  "rw": "Imitungo itimukanwa mu Rwanda",
+  "sw": "Mali isiyohamishika nchini Rwanda"
+ },
+ "Real estate agent": {
+  "fr": "Agent immobilier",
+  "rw": "Umuhuza mu mitungo",
+  "sw": "Wakala wa mali"
+ },
+ "Real estate news & advice": {
+  "fr": "Actualités & conseils immobiliers",
+  "rw": "Amakuru n'inama ku mitungo",
+  "sw": "Habari na ushauri wa mali"
+ },
+ "Recent articles": {
+  "fr": "Articles récents",
+  "rw": "Inkuru ziheruka",
+  "sw": "Makala za karibuni"
+ },
+ "Recommended (hot deals first)": {
+  "fr": "Recommandés (bonnes affaires d'abord)",
+  "rw": "Byatoranyijwe (amahirwe meza mbere)",
+  "sw": "Zinazopendekezwa (ofa motomoto kwanza)"
+ },
+ "Rent": {
+  "fr": "Louer",
+  "rw": "Gukodesha",
+  "sw": "Kodisha"
+ },
+ "Report a problem": {
+  "fr": "Signaler un problème",
+  "rw": "Tumenyeshe ikibazo",
+  "sw": "Ripoti tatizo"
+ },
+ "Report this listing": {
+  "fr": "Signaler cette annonce",
+  "rw": "Tanga raporo kuri iri tangazo",
+  "sw": "Ripoti tangazo hili"
+ },
+ "Request a viewing and get confirmation from the agent.": {
+  "fr": "Demandez une visite et recevez la confirmation de l'agent.",
+  "rw": "Saba gusura kandi wakire icyemezo cy'umuhuza.",
+  "sw": "Omba kutembelea na upate uthibitisho kutoka kwa wakala."
+ },
+ "Rwanda's property marketplace": {
+  "fr": "La plateforme immobilière du Rwanda",
+  "rw": "Isoko ry'imitungo mu Rwanda",
+  "sw": "Soko la mali la Rwanda"
+ },
+ "Save": {
+  "fr": "Enregistrer",
+  "rw": "Bika",
+  "sw": "Hifadhi"
+ },
+ "Save %(title)s": {
+  "fr": "Enregistrer %(title)s",
+  "rw": "Bika %(title)s",
+  "sw": "Hifadhi %(title)s"
+ },
+ "Saved": {
+  "fr": "Enregistré",
+  "rw": "Byabitswe",
+  "sw": "Imehifadhiwa"
+ },
+ "Saved properties": {
+  "fr": "Biens enregistrés",
+  "rw": "Imitungo wabitse",
+  "sw": "Mali zilizohifadhiwa"
+ },
+ "Saved properties and conversations are linked to your phone or computer, not to an account.": {
+  "fr": "Les biens enregistrés et les conversations sont liés à votre téléphone ou ordinateur, pas à un compte.",
+  "rw": "Imitungo wabitse n'ibiganiro bifitanye isano na telefone cyangwa mudasobwa yawe, si konti.",
+  "sw": "Mali zilizohifadhiwa na mazungumzo yanahusishwa na simu au kompyuta yako, si akaunti."
+ },
+ "Scroll down and tap <strong>Add to Home Screen</strong>.": {
+  "fr": "Faites défiler et touchez <strong>Sur l'écran d'accueil</strong>.",
+  "rw": "Manuka hasi ukande <strong>Add to Home Screen</strong>.",
+  "sw": "Shuka chini na gusa <strong>Add to Home Screen</strong>."
+ },
+ "Search": {
+  "fr": "Rechercher",
+  "rw": "Shakisha",
+  "sw": "Tafuta"
+ },
+ "Search a house, apartment, plot or place, e.g. house Kimironko": {
+  "fr": "Cherchez une maison, un appartement, une parcelle ou un lieu, ex. maison Kimironko",
+  "rw": "Shakisha inzu, inzu yo mu igorofa, ikibanza cyangwa ahantu, urugero: inzu Kimironko",
+  "sw": "Tafuta nyumba, fleti, kiwanja au mahali, mf. nyumba Kimironko"
+ },
+ "Search properties": {
+  "fr": "Rechercher des biens",
+  "rw": "Shakisha imitungo",
+  "sw": "Tafuta mali"
+ },
+ "Sector / area:": {
+  "fr": "Secteur / quartier :",
+  "rw": "Umurenge / agace:",
+  "sw": "Sekta / eneo:"
+ },
+ "See all hot deals": {
+  "fr": "Voir toutes les bonnes affaires",
+  "rw": "Reba amahirwe meza yose",
+  "sw": "Tazama ofa zote motomoto"
+ },
+ "See all {n} results for “{q}”": {
+  "fr": "Voir les {n} résultats pour « {q} »",
+  "rw": "Reba ibisubizo {n} byose bya “{q}”",
+  "sw": "Tazama matokeo yote {n} ya “{q}”"
+ },
+ "See how to install": {
+  "fr": "Voir comment installer",
+  "rw": "Reba uko wayishyiraho",
+  "sw": "Tazama jinsi ya kusakinisha"
+ },
+ "See it": {
+  "fr": "Voir",
+  "rw": "Reba",
+  "sw": "Tazama"
+ },
+ "See similar properties": {
+  "fr": "Voir des biens similaires",
+  "rw": "Reba imitungo isa nawo",
+  "sw": "Tazama mali zinazofanana"
+ },
+ "See {n} result for “{q}”": {
+  "fr": "Voir {n} résultat pour « {q} »",
+  "rw": "Reba igisubizo {n} cya “{q}”",
+  "sw": "Tazama tokeo {n} la “{q}”"
+ },
+ "Sell or rent with us.": {
+  "fr": "Vendez ou louez avec nous.",
+  "rw": "Gurisha cyangwa ukodeshe natwe.",
+  "sw": "Uza au kodisha nasi."
+ },
+ "Sell or rent your house, apartment, plot, land or commercial property with us. No account needed.": {
+  "fr": "Vendez ou louez votre maison, appartement, parcelle, terrain ou bien commercial avec nous. Aucun compte nécessaire.",
+  "rw": "Gurisha cyangwa ukodeshe inzu yawe, inzu yo mu igorofa, ikibanza, ubutaka cyangwa umutungo w'ubucuruzi natwe. Nta konti ikenewe.",
+  "sw": "Uza au kodisha nyumba yako, fleti, kiwanja, ardhi au mali ya biashara nasi. Hakuna akaunti inayohitajika."
+ },
+ "Send": {
+  "fr": "Envoyer",
+  "rw": "Ohereza",
+  "sw": "Tuma"
+ },
+ "Send my property for listing": {
+  "fr": "Envoyer mon bien pour publication",
+  "rw": "Ohereza umutungo wanjye ngo utangazwe",
+  "sw": "Tuma mali yangu itangazwe"
+ },
+ "Send report": {
+  "fr": "Envoyer le signalement",
+  "rw": "Ohereza raporo",
+  "sw": "Tuma ripoti"
+ },
+ "Sent. The agent will reply here. You can also use WhatsApp below.": {
+  "fr": "Envoyé. L'agent répondra ici. Vous pouvez aussi utiliser WhatsApp ci-dessous.",
+  "rw": "Byoherejwe. Umuhuza azagusubiriza hano. Ushobora no gukoresha WhatsApp hepfo.",
+  "sw": "Imetumwa. Wakala atajibu hapa. Unaweza pia kutumia WhatsApp hapa chini."
+ },
+ "Share": {
+  "fr": "Partager",
+  "rw": "Sangiza",
+  "sw": "Shiriki"
+ },
+ "Share %(title)s": {
+  "fr": "Partager %(title)s",
+  "rw": "Sangiza %(title)s",
+  "sw": "Shiriki %(title)s"
+ },
+ "Show password": {
+  "fr": "Afficher le mot de passe",
+  "rw": "Erekana ijambo ry'ibanga",
+  "sw": "Onyesha nenosiri"
+ },
+ "Sign In": {
+  "fr": "Connexion",
+  "rw": "Injira",
+  "sw": "Ingia"
+ },
+ "Sign in failed. Please try again.": {
+  "fr": "Échec de la connexion. Veuillez réessayer.",
+  "rw": "Kwinjira byanze. Ongera ugerageze.",
+  "sw": "Kuingia kumeshindikana. Tafadhali jaribu tena."
+ },
+ "Signing in…": {
+  "fr": "Connexion…",
+  "rw": "Kwinjira…",
+  "sw": "Inaingia…"
+ },
+ "Similar properties": {
+  "fr": "Biens similaires",
+  "rw": "Imitungo isa nawo",
+  "sw": "Mali zinazofanana"
+ },
+ "Similar properties may still be available.": {
+  "fr": "Des biens similaires sont peut-être encore disponibles.",
+  "rw": "Imitungo isa nawo ishobora kuba igihari.",
+  "sw": "Mali zinazofanana huenda bado zinapatikana."
+ },
+ "Size": {
+  "fr": "Surface",
+  "rw": "Ingano",
+  "sw": "Ukubwa"
+ },
+ "Something in this request was not valid. Please go back and try again.": {
+  "fr": "Un élément de cette requête n'était pas valide. Revenez en arrière et réessayez.",
+  "rw": "Hari ikitari cyo mu byo wasabye. Subira inyuma wongere ugerageze.",
+  "sw": "Kitu fulani katika ombi hili hakikuwa sahihi. Tafadhali rudi nyuma na ujaribu tena."
+ },
+ "Something looks wrong (a fake listing, a request for money, wrong information)? Use <strong>Report this listing</strong> on the property page, or <a href=\"%(report_url)s\">Report a problem</a>.": {
+  "fr": "Quelque chose semble anormal (fausse annonce, demande d'argent, informations erronées) ? Utilisez <strong>Signaler cette annonce</strong> sur la page du bien, ou <a href=\"%(report_url)s\">Signaler un problème</a>.",
+  "rw": "Hari ikintu kidasanzwe (itangazo ry'ikinyoma, gusabwa amafaranga, amakuru atari yo)? Koresha <strong>Tanga raporo kuri iri tangazo</strong> ku rupapuro rw'umutungo, cyangwa <a href=\"%(report_url)s\">Tumenyeshe ikibazo</a>.",
+  "sw": "Kuna kitu kinachoonekana si sawa (tangazo bandia, kuombwa pesa, taarifa zisizo sahihi)? Tumia <strong>Ripoti tangazo hili</strong> kwenye ukurasa wa mali, au <a href=\"%(report_url)s\">Ripoti tatizo</a>."
+ },
+ "Something went wrong. Please try again.": {
+  "fr": "Une erreur s'est produite. Veuillez réessayer.",
+  "rw": "Hari ikitagenze neza. Ongera ugerageze.",
+  "sw": "Kuna hitilafu. Tafadhali jaribu tena."
+ },
+ "Status:": {
+  "fr": "État :",
+  "rw": "Uko bimeze:",
+  "sw": "Hali:"
+ },
+ "Staying safe": {
+  "fr": "Rester prudent",
+  "rw": "Kwirinda",
+  "sw": "Kuwa salama"
+ },
+ "Submit another property": {
+  "fr": "Envoyer un autre bien",
+  "rw": "Ohereza undi mutungo",
+  "sw": "Tuma mali nyingine"
+ },
+ "Submit the first one.": {
+  "fr": "Publiez le premier.",
+  "rw": "Ohereza uwa mbere.",
+  "sw": "Tuma ya kwanza."
+ },
+ "Submit your property": {
+  "fr": "Publiez votre bien",
+  "rw": "Ohereza umutungo wawe",
+  "sw": "Tuma mali yako"
+ },
+ "Submit your property (owners)": {
+  "fr": "Publiez votre bien (propriétaires)",
+  "rw": "Ohereza umutungo wawe (ba nyirabyo)",
+  "sw": "Tuma mali yako (wamiliki)"
+ },
+ "Submit your property in 5 minutes. Our agents verify it and advertise it for you.": {
+  "fr": "Publiez votre bien en 5 minutes. Nos agents le vérifient et en font la publicité pour vous.",
+  "rw": "Ohereza umutungo wawe mu minota 5. Abahuza bacu barawugenzura kandi bakawamamaza.",
+  "sw": "Tuma mali yako kwa dakika 5. Mawakala wetu wanaithibitisha na kuitangaza kwa ajili yako."
+ },
+ "Submitted": {
+  "fr": "Envoyé le",
+  "rw": "Byoherejwe",
+  "sw": "Imetumwa"
+ },
+ "Support": {
+  "fr": "Assistance",
+  "rw": "Ubufasha",
+  "sw": "Msaada"
+ },
+ "Tap <strong>Add</strong>. The app appears on your home screen.": {
+  "fr": "Touchez <strong>Ajouter</strong>. L'application apparaît sur votre écran d'accueil.",
+  "rw": "Kanda <strong>Add</strong>. Porogaramu igaragara kuri ecran yawe.",
+  "sw": "Gusa <strong>Add</strong>. Programu inaonekana kwenye skrini yako ya mwanzo."
+ },
+ "Tap <strong>Get the app</strong> at the top of the website, then <strong>Download the app</strong>.": {
+  "fr": "Touchez <strong>Obtenir l'appli</strong> en haut du site, puis <strong>Télécharger l'application</strong>.",
+  "rw": "Kanda <strong>Bona porogaramu</strong> hejuru ku rubuga, hanyuma <strong>Kuramo porogaramu</strong>.",
+  "sw": "Gusa <strong>Pata programu</strong> juu ya tovuti, kisha <strong>Pakua programu</strong>."
+ },
+ "Tap <strong>Install app</strong> (or <strong>Add to Home screen</strong>), then <strong>Install</strong>.": {
+  "fr": "Touchez <strong>Installer l'appli</strong> (ou <strong>Ajouter à l'écran d'accueil</strong>), puis <strong>Installer</strong>.",
+  "rw": "Kanda <strong>Install app</strong> (cyangwa <strong>Add to Home screen</strong>), hanyuma <strong>Install</strong>.",
+  "sw": "Gusa <strong>Install app</strong> (au <strong>Add to Home screen</strong>), kisha <strong>Install</strong>."
+ },
+ "Tap <strong>Install app</strong> (or <strong>Add to Home screen</strong>).": {
+  "fr": "Touchez <strong>Installer l'appli</strong> (ou <strong>Ajouter à l'écran d'accueil</strong>).",
+  "rw": "Kanda <strong>Install app</strong> (cyangwa <strong>Add to Home screen</strong>).",
+  "sw": "Gusa <strong>Install app</strong> (au <strong>Add to Home screen</strong>)."
+ },
+ "Tap <strong>Install</strong>, then <strong>Open</strong>.": {
+  "fr": "Touchez <strong>Installer</strong>, puis <strong>Ouvrir</strong>.",
+  "rw": "Kanda <strong>Install</strong>, hanyuma <strong>Open</strong>.",
+  "sw": "Gusa <strong>Install</strong>, kisha <strong>Open</strong>."
+ },
+ "Tap <strong>Install</strong>. The app appears on your home screen.": {
+  "fr": "Touchez <strong>Installer</strong>. L'application apparaît sur votre écran d'accueil.",
+  "rw": "Kanda <strong>Install</strong>. Porogaramu igaragara kuri ecran yawe.",
+  "sw": "Gusa <strong>Install</strong>. Programu inaonekana kwenye skrini yako ya mwanzo."
+ },
+ "Tap <strong>Share</strong>, then <strong>Add to Home Screen</strong>, then <strong>Add</strong>.": {
+  "fr": "Touchez <strong>Partager</strong>, puis <strong>Sur l'écran d'accueil</strong>, puis <strong>Ajouter</strong>.",
+  "rw": "Kanda <strong>Share</strong>, hanyuma <strong>Add to Home Screen</strong>, hanyuma <strong>Add</strong>.",
+  "sw": "Gusa <strong>Share</strong>, kisha <strong>Add to Home Screen</strong>, kisha <strong>Add</strong>."
+ },
+ "Tap <strong>Submit your property</strong>, choose the type and whether it is for sale or rent, then add the details and photos. No account needed.": {
+  "fr": "Touchez <strong>Publiez votre bien</strong>, choisissez le type et s'il est à vendre ou à louer, puis ajoutez les détails et les photos. Aucun compte nécessaire.",
+  "rw": "Kanda <strong>Ohereza umutungo wawe</strong>, hitamo ubwoko kandi uvuge niba ugurishwa cyangwa ukodeshwa, hanyuma wongeremo amakuru n'amafoto. Nta konti ikenewe.",
+  "sw": "Gusa <strong>Tuma mali yako</strong>, chagua aina na kama inauzwa au inakodishwa, kisha ongeza maelezo na picha. Hakuna akaunti inayohitajika."
+ },
+ "Tap the <strong>Share</strong> button at the bottom of Safari.": {
+  "fr": "Touchez le bouton <strong>Partager</strong> en bas de Safari.",
+  "rw": "Kanda akabuto <strong>Share</strong> hasi muri Safari.",
+  "sw": "Gusa kitufe cha <strong>Share</strong> chini ya Safari."
+ },
+ "Tap the <strong>⋮</strong> menu at the top right of Chrome.": {
+  "fr": "Touchez le menu <strong>⋮</strong> en haut à droite de Chrome.",
+  "rw": "Kanda menu <strong>⋮</strong> hejuru iburyo muri Chrome.",
+  "sw": "Gusa menyu ya <strong>⋮</strong> juu kulia ya Chrome."
+ },
+ "Tap the heart on any property to save it here.": {
+  "fr": "Touchez le cœur d'un bien pour l'enregistrer ici.",
+  "rw": "Kanda umutima ku mutungo uwo ari wo wose kugira ngo uwubike hano.",
+  "sw": "Gusa moyo kwenye mali yoyote ili kuihifadhi hapa."
+ },
+ "Tap the heart to save a property. Saved properties stay on your phone or computer; no account needed.": {
+  "fr": "Touchez le cœur pour enregistrer un bien. Les biens enregistrés restent sur votre téléphone ou ordinateur ; aucun compte nécessaire.",
+  "rw": "Kanda umutima kugira ngo ubike umutungo. Imitungo ubitse iguma kuri telefone cyangwa mudasobwa yawe; nta konti ikenewe.",
+  "sw": "Gusa moyo ili kuhifadhi mali. Mali zilizohifadhiwa zinabaki kwenye simu au kompyuta yako; hakuna akaunti inayohitajika."
+ },
+ "Tell us about your property": {
+  "fr": "Parlez-nous de votre bien",
+  "rw": "Tubwire ibyerekeye umutungo wawe",
+  "sw": "Tueleze kuhusu mali yako"
+ },
+ "Tell us what went wrong": {
+  "fr": "Dites-nous ce qui ne va pas",
+  "rw": "Tubwire ikitagenze neza",
+  "sw": "Tuambie kilichoenda vibaya"
+ },
+ "Thank you!": {
+  "fr": "Merci !",
+  "rw": "Murakoze!",
+  "sw": "Asante!"
+ },
+ "The Android download will be available here very soon. Meanwhile you can install the app straight from Chrome:": {
+  "fr": "Le téléchargement Android sera bientôt disponible ici. En attendant, vous pouvez installer l'application directement depuis Chrome :",
+  "rw": "Kuramo ku Android bizaboneka hano vuba. Hagati aho ushobora gushyiraho porogaramu uhereye muri Chrome:",
+  "sw": "Upakuaji wa Android utapatikana hapa hivi karibuni. Kwa sasa unaweza kusakinisha programu moja kwa moja kutoka Chrome:"
+ },
+ "The agent's reply appears in <strong>Agent replies</strong> (the round button at the bottom right). A red number shows when you have a new reply.": {
+  "fr": "La réponse de l'agent apparaît dans <strong>Réponses de l'agent</strong> (le bouton rond en bas à droite). Un chiffre rouge s'affiche quand vous avez une nouvelle réponse.",
+  "rw": "Igisubizo cy'umuhuza kigaragara muri <strong>Ibisubizo by'umuhuza</strong> (akabuto k'uruziga hasi iburyo). Umubare utukura ugaragara iyo ufite igisubizo gishya.",
+  "sw": "Jibu la wakala linaonekana katika <strong>Majibu ya wakala</strong> (kitufe cha duara chini kulia). Namba nyekundu inaonyesha ukiwa na jibu jipya."
+ },
+ "The page or property you're looking for doesn't exist or is no longer listed.": {
+  "fr": "La page ou le bien que vous cherchez n'existe pas ou n'est plus publié.",
+  "rw": "Urupapuro cyangwa umutungo ushaka ntubaho cyangwa ntukiri ku rubuga.",
+  "sw": "Ukurasa au mali unayotafuta haipo au haipo tena kwenye orodha."
+ },
+ "This conversation is closed.": {
+  "fr": "Cette conversation est fermée.",
+  "rw": "Iki kiganiro cyarafunzwe.",
+  "sw": "Mazungumzo haya yamefungwa."
+ },
+ "This page was open too long or your browser blocked cookies, so the form could not be sent safely.": {
+  "fr": "Cette page est restée ouverte trop longtemps ou votre navigateur a bloqué les cookies : le formulaire n'a pas pu être envoyé en sécurité.",
+  "rw": "Uru rupapuro rwamaze igihe kirekire rufunguye cyangwa mushakisha yawe yahagaritse cookies, bityo ifishi ntiyashoboye koherezwa mu mutekano.",
+  "sw": "Ukurasa huu ulikaa wazi muda mrefu au kivinjari chako kilizuia vidakuzi, kwa hivyo fomu haikuweza kutumwa kwa usalama."
+ },
+ "This property is no longer available": {
+  "fr": "Ce bien n'est plus disponible",
+  "rw": "Uyu mutungo ntukiboneka",
+  "sw": "Mali hii haipatikani tena"
+ },
+ "Trending": {
+  "fr": "Tendance",
+  "rw": "Bikunzwe",
+  "sw": "Inavuma"
+ },
+ "Trending now": {
+  "fr": "Tendances du moment",
+  "rw": "Bikunzwe ubu",
+  "sw": "Zinazovuma sasa"
+ },
+ "Try again": {
+  "fr": "Réessayer",
+  "rw": "Ongera ugerageze",
+  "sw": "Jaribu tena"
+ },
+ "Try widening the price range or removing some filters.": {
+  "fr": "Essayez d'élargir la fourchette de prix ou de retirer des filtres.",
+  "rw": "Gerageza kongera urwego rw'ibiciro cyangwa ukureho bimwe mu byo watoranyije.",
+  "sw": "Jaribu kupanua kiwango cha bei au kuondoa baadhi ya vichujio."
+ },
+ "Type": {
+  "fr": "Type",
+  "rw": "Ubwoko",
+  "sw": "Aina"
+ },
+ "Type a place or a kind of property in the search bar (for example <em>house Kimironko</em>), or use the filters: location, type, buy or rent, price and bedrooms.": {
+  "fr": "Tapez un lieu ou un type de bien dans la barre de recherche (par exemple <em>maison Kimironko</em>), ou utilisez les filtres : emplacement, type, achat ou location, prix et chambres.",
+  "rw": "Andika ahantu cyangwa ubwoko bw'umutungo aho bashakishiriza (urugero <em>inzu Kimironko</em>), cyangwa ukoreshe ibyo gutoranya: aho biherereye, ubwoko, kugura cyangwa gukodesha, igiciro n'ibyumba.",
+  "sw": "Andika mahali au aina ya mali kwenye sehemu ya kutafuta (kwa mfano <em>nyumba Kimironko</em>), au tumia vichujio: mahali, aina, kununua au kukodisha, bei na vyumba."
+ },
+ "Type your message…": {
+  "fr": "Tapez votre message…",
+  "rw": "Andika ubutumwa bwawe…",
+  "sw": "Andika ujumbe wako…"
+ },
+ "Under review": {
+  "fr": "En cours d'examen",
+  "rw": "Biri gusuzumwa",
+  "sw": "Inakaguliwa"
+ },
+ "Verified": {
+  "fr": "Vérifié",
+  "rw": "Yagenzuwe",
+  "sw": "Amethibitishwa"
+ },
+ "Verified listings": {
+  "fr": "Annonces vérifiées",
+  "rw": "Amatangazo yagenzuwe",
+  "sw": "Matangazo yaliyothibitishwa"
+ },
+ "View all": {
+  "fr": "Tout voir",
+  "rw": "Reba byose",
+  "sw": "Tazama zote"
+ },
+ "View listing": {
+  "fr": "Voir l'annonce",
+  "rw": "Reba itangazo",
+  "sw": "Tazama tangazo"
+ },
+ "View photos full screen": {
+  "fr": "Voir les photos en plein écran",
+  "rw": "Reba amafoto kuri ecran yose",
+  "sw": "Tazama picha skrini nzima"
+ },
+ "View your listing": {
+  "fr": "Voir votre annonce",
+  "rw": "Reba itangazo ryawe",
+  "sw": "Tazama tangazo lako"
+ },
+ "Views": {
+  "fr": "Vues",
+  "rw": "Abayirebye",
+  "sw": "Mara zilizotazamwa"
+ },
+ "Vision": {
+  "fr": "Vision",
+  "rw": "Icyerekezo",
+  "sw": "Maono"
+ },
+ "Waiting for the agent's reply. They may also answer you on WhatsApp.": {
+  "fr": "En attente de la réponse de l'agent. Il peut aussi vous répondre sur WhatsApp.",
+  "rw": "Turategereje igisubizo cy'umuhuza. Ashobora no kugusubiza kuri WhatsApp.",
+  "sw": "Inasubiri jibu la wakala. Anaweza pia kukujibu kwa WhatsApp."
+ },
+ "We bring property owners, professional agents and clients together on one platform, with verified listings, online viewing requests and transparent communication.": {
+  "fr": "Nous réunissons propriétaires, agents professionnels et clients sur une seule plateforme, avec des annonces vérifiées, des demandes de visite en ligne et une communication transparente.",
+  "rw": "Duhuza ba nyir'imitungo, abahuza b'umwuga n'abakiriya ku rubuga rumwe, dufite amatangazo yagenzuwe, gusaba gusura ukoresheje internet n'itumanaho rinyuze mu mucyo.",
+  "sw": "Tunawaleta pamoja wamiliki wa mali, mawakala wa kitaalamu na wateja kwenye jukwaa moja, lenye matangazo yaliyothibitishwa, maombi ya ziara mtandaoni na mawasiliano ya wazi."
+ },
+ "We list houses, apartments, plots, land and commercial properties.": {
+  "fr": "Nous publions des maisons, appartements, parcelles, terrains et biens commerciaux.",
+  "rw": "Dutangaza amazu, amazu yo mu igorofa, ibibanza, ubutaka n'imitungo y'ubucuruzi.",
+  "sw": "Tunatangaza nyumba, fleti, viwanja, ardhi na mali za biashara."
+ },
+ "What are you looking for?": {
+  "fr": "Que recherchez-vous ?",
+  "rw": "Urashaka iki?",
+  "sw": "Unatafuta nini?"
+ },
+ "What kind of property are you submitting?": {
+  "fr": "Quel type de bien proposez-vous ?",
+  "rw": "Ni ubuhe bwoko bw'umutungo wohereza?",
+  "sw": "Unatuma aina gani ya mali?"
+ },
+ "Who we are": {
+  "fr": "Qui sommes-nous",
+  "rw": "Abo turi bo",
+  "sw": "Sisi ni nani"
+ },
+ "Why Theo Property": {
+  "fr": "Pourquoi Theo Property",
+  "rw": "Kuki Theo Property",
+  "sw": "Kwa nini Theo Property"
+ },
+ "Write my own question": {
+  "fr": "Écrire ma propre question",
+  "rw": "Andika ikibazo cyanjye",
+  "sw": "Andika swali langu"
+ },
+ "Write your name": {
+  "fr": "Écrivez votre nom",
+  "rw": "Andika izina ryawe",
+  "sw": "Andika jina lako"
+ },
+ "Write your name, then press Send.": {
+  "fr": "Écrivez votre nom, puis appuyez sur Envoyer.",
+  "rw": "Andika izina ryawe, hanyuma ukande Ohereza.",
+  "sw": "Andika jina lako, kisha bonyeza Tuma."
+ },
+ "Year built:": {
+  "fr": "Année de construction :",
+  "rw": "Umwaka yubatswemo:",
+  "sw": "Mwaka wa ujenzi:"
+ },
+ "Yes": {
+  "fr": "Oui",
+  "rw": "Yego",
+  "sw": "Ndiyo"
+ },
+ "You are offline": {
+  "fr": "Vous êtes hors ligne",
+  "rw": "Nta interineti ufite",
+  "sw": "Uko nje ya mtandao"
+ },
+ "You are signed in as staff. Answer this client from the dashboard.": {
+  "fr": "Vous êtes connecté en tant que membre de l'équipe. Répondez à ce client depuis le tableau de bord.",
+  "rw": "Winjiye nk'umukozi. Subiza uyu mukiriya muri dashboard.",
+  "sw": "Umeingia kama mfanyakazi. Mjibu mteja huyu kupitia dashibodi."
+ },
+ "You are signed in as staff. Tap a client to answer in the dashboard.": {
+  "fr": "Vous êtes connecté en tant que membre de l'équipe. Touchez un client pour lui répondre dans le tableau de bord.",
+  "rw": "Winjiye nk'umukozi. Kanda ku mukiriya umusubirize muri dashboard.",
+  "sw": "Umeingia kama mfanyakazi. Gusa mteja ili kumjibu kwenye dashibodi."
+ },
+ "You can also <strong>call</strong> the agent or chat on <strong>WhatsApp</strong> with the buttons on the property page.": {
+  "fr": "Vous pouvez aussi <strong>appeler</strong> l'agent ou discuter sur <strong>WhatsApp</strong> avec les boutons de la page du bien.",
+  "rw": "Ushobora kandi <strong>guhamagara</strong> umuhuza cyangwa kumwandikira kuri <strong>WhatsApp</strong> ukoresheje utubuto two ku rupapuro rw'umutungo.",
+  "sw": "Unaweza pia <strong>kumpigia</strong> wakala au kuzungumza kwa <strong>WhatsApp</strong> kwa vitufe vilivyo kwenye ukurasa wa mali."
+ },
+ "You don't have permission to view this page.": {
+  "fr": "Vous n'avez pas l'autorisation de voir cette page.",
+  "rw": "Ntiwemerewe kureba uru rupapuro.",
+  "sw": "Huna ruhusa ya kuona ukurasa huu."
+ },
+ "You get a <strong>reference number</strong>: keep it to <a href=\"%(status_url)s\">check your listing's status</a>.": {
+  "fr": "Vous recevez un <strong>numéro de référence</strong> : gardez-le pour <a href=\"%(status_url)s\">vérifier l'état de votre annonce</a>.",
+  "rw": "Uhabwa <strong>nimero y'umutungo</strong>: yibike kugira ngo <a href=\"%(status_url)s\">urebe aho itangazo ryawe rigeze</a>.",
+  "sw": "Unapata <strong>namba ya kumbukumbu</strong>: ihifadhi ili <a href=\"%(status_url)s\">kuangalia hali ya tangazo lako</a>."
+ },
+ "Your contact details": {
+  "fr": "Vos coordonnées",
+  "rw": "Amakuru yo kukubona",
+  "sw": "Taarifa zako za mawasiliano"
+ },
+ "Your conversations": {
+  "fr": "Vos conversations",
+  "rw": "Ibiganiro byawe",
+  "sw": "Mazungumzo yako"
+ },
+ "Your conversations open on the <strong>same phone or computer</strong> you used to send them. Use that device to read replies and continue.": {
+  "fr": "Vos conversations s'ouvrent sur le <strong>même téléphone ou ordinateur</strong> que celui utilisé pour les envoyer. Utilisez cet appareil pour lire les réponses et continuer.",
+  "rw": "Ibiganiro byawe bifunguka kuri <strong>telefone cyangwa mudasobwa imwe</strong> wakoresheje ubyohereza. Koresha icyo gikoresho usome ibisubizo kandi ukomeze.",
+  "sw": "Mazungumzo yako yanafunguka kwenye <strong>simu au kompyuta ileile</strong> uliyotumia kuyatuma. Tumia kifaa hicho kusoma majibu na kuendelea."
+ },
+ "Your conversations with our agents": {
+  "fr": "Vos conversations avec nos agents",
+  "rw": "Ibiganiro byawe n'abahuza bacu",
+  "sw": "Mazungumzo yako na mawakala wetu"
+ },
+ "Your message": {
+  "fr": "Votre message",
+  "rw": "Ubutumwa bwawe",
+  "sw": "Ujumbe wako"
+ },
+ "Your message was not sent. Please check the form.": {
+  "fr": "Votre message n'a pas été envoyé. Veuillez vérifier le formulaire.",
+  "rw": "Ubutumwa bwawe ntibwoherejwe. Reba neza ifishi.",
+  "sw": "Ujumbe wako haukutumwa. Tafadhali angalia fomu."
+ },
+ "Your messages are private: only you and the agent (and our administrators) can read them.": {
+  "fr": "Vos messages sont privés : seuls vous et l'agent (et nos administrateurs) pouvez les lire.",
+  "rw": "Ubutumwa bwawe ni ibanga: wowe n'umuhuza (n'abayobozi bacu) ni mwe gusa mushobora kubusoma.",
+  "sw": "Jumbe zako ni za faragha: wewe na wakala (na wasimamizi wetu) pekee mnaweza kuzisoma."
+ },
+ "Your name": {
+  "fr": "Votre nom",
+  "rw": "Izina ryawe",
+  "sw": "Jina lako"
+ },
+ "Your name and phone number are only seen by our team. Clients contact the agent.": {
+  "fr": "Votre nom et votre numéro ne sont vus que par notre équipe. Les clients contactent l'agent.",
+  "rw": "Izina ryawe na nimero ya telefone bibonwa n'itsinda ryacu gusa. Abakiriya bavugana n'umuhuza.",
+  "sw": "Jina lako na namba ya simu zinaonekana na timu yetu pekee. Wateja huwasiliana na wakala."
+ },
+ "Your property has been submitted. An agent will call you shortly to verify the details.": {
+  "fr": "Votre bien a été envoyé. Un agent vous appellera bientôt pour vérifier les détails.",
+  "rw": "Umutungo wawe woherejwe. Umuhuza azaguhamagara vuba kugira ngo agenzure amakuru.",
+  "sw": "Mali yako imetumwa. Wakala atakupigia hivi karibuni kuthibitisha taarifa."
+ },
+ "Your reference number": {
+  "fr": "Votre numéro de référence",
+  "rw": "Nimero y'umutungo wawe",
+  "sw": "Namba yako ya kumbukumbu"
+ },
+ "Your reply": {
+  "fr": "Votre réponse",
+  "rw": "Igisubizo cyawe",
+  "sw": "Jibu lako"
+ },
+ "e.g. Kicukiro, Kimihurura": {
+  "fr": "ex. Kicukiro, Kimihurura",
+  "rw": "urugero: Kicukiro, Kimihurura",
+  "sw": "mf. Kicukiro, Kimihurura"
+ },
+ "iPhone or computer?": {
+  "fr": "iPhone ou ordinateur ?",
+  "rw": "iPhone cyangwa mudasobwa?",
+  "sw": "iPhone au kompyuta?"
+ },
+ "optional": {
+  "fr": "facultatif",
+  "rw": "si ngombwa",
+  "sw": "si lazima"
+ },
+ "{n} listing": {
+  "fr": "{n} annonce",
+  "rw": "Itangazo {n}",
+  "sw": "Tangazo {n}"
+ },
+ "{n} listings": {
+  "fr": "{n} annonces",
+  "rw": "Amatangazo {n}",
+  "sw": "Matangazo {n}"
+ },
+ "Answer to your report": {
+  "fr": "Réponse à votre signalement",
+  "rw": "Igisubizo kuri raporo yawe",
+  "sw": "Jibu kwa ripoti yako"
+ },
+ "What you reported": {
+  "fr": "Ce que vous avez signalé",
+  "rw": "Ibyo watangarije raporo",
+  "sw": "Ulichoripoti"
+ },
+ "Your email (optional: to receive our answer by email)": {
+  "fr": "Votre e-mail (facultatif : pour recevoir notre réponse par e-mail)",
+  "rw": "Imeyili yawe (si ngombwa: kugira ngo wakire igisubizo cyacu kuri imeyili)",
+  "sw": "Barua pepe yako (si lazima: ili upokee jibu letu kwa barua pepe)"
+ },
+ "Thank you. Your report was sent to our administrators. Their answer will appear at the bottom of the website on this device (and by email if you gave one).": {
+  "fr": "Merci. Votre signalement a été envoyé à nos administrateurs. Leur réponse apparaîtra en bas du site sur cet appareil (et par e-mail si vous en avez donné un).",
+  "rw": "Murakoze. Raporo yanyu yoherejwe abayobozi bacu. Igisubizo cyabo kizagaragara hasi ku rubuga kuri iki gikoresho (no kuri imeyili niba mwayitanze).",
+  "sw": "Asante. Ripoti yako imetumwa kwa wasimamizi wetu. Jibu lao litaonekana chini ya tovuti kwenye kifaa hiki (na kwa barua pepe ukiitoa)."
+ },
+ "Residential": {
+  "fr": "Résidentiel",
+  "rw": "Amacumbi",
+  "sw": "Makazi"
+ },
+ "Apartments": {
+  "fr": "Appartements",
+  "rw": "Amazu yo mu igorofa",
+  "sw": "Fleti"
+ },
+ "Land & Plots": {
+  "fr": "Terrains & parcelles",
+  "rw": "Ubutaka n'ibibanza",
+  "sw": "Ardhi na viwanja"
+ },
+ "Luxury": {
+  "fr": "Luxe",
+  "rw": "Iby'akataraboneka",
+  "sw": "Za kifahari"
+ },
+ "Offices": {
+  "fr": "Bureaux",
+  "rw": "Ibiro",
+  "sw": "Ofisi"
+ },
+ "month": {
+  "fr": "mois",
+  "rw": "ukwezi",
+  "sw": "mwezi"
+ },
+ "year": {
+  "fr": "an",
+  "rw": "umwaka",
+  "sw": "mwaka"
+ },
+ "night": {
+  "fr": "nuit",
+  "rw": "ijoro",
+  "sw": "usiku"
+ },
+ "week": {
+  "fr": "semaine",
+  "rw": "icyumweru",
+  "sw": "wiki"
+ },
+ "day": {
+  "fr": "jour",
+  "rw": "umunsi",
+  "sw": "siku"
+ },
+ "Security guard": {
+  "fr": "Gardien",
+  "rw": "Umuzamu",
+  "sw": "Mlinzi"
+ },
+ "CCTV": {
+  "fr": "Vidéosurveillance",
+  "rw": "Camera z'umutekano",
+  "sw": "CCTV"
+ },
+ "Fence & gate": {
+  "fr": "Clôture & portail",
+  "rw": "Uruzitiro n'igipangu",
+  "sw": "Uzio na lango"
+ },
+ "Garden": {
+  "fr": "Jardin",
+  "rw": "Ubusitani",
+  "sw": "Bustani"
+ },
+ "Water tank": {
+  "fr": "Citerne d'eau",
+  "rw": "Ikigega cy'amazi",
+  "sw": "Tangi la maji"
+ },
+ "Backup generator": {
+  "fr": "Groupe électrogène",
+  "rw": "Moteri y'umuriro",
+  "sw": "Jenereta ya akiba"
+ },
+ "Solar power": {
+  "fr": "Énergie solaire",
+  "rw": "Imirasire y'izuba",
+  "sw": "Umeme wa jua"
+ },
+ "Wi-Fi": {
+  "fr": "Wi-Fi",
+  "rw": "Wi-Fi",
+  "sw": "Wi-Fi"
+ },
+ "Elevator": {
+  "fr": "Ascenseur",
+  "rw": "Asanseri",
+  "sw": "Lifti"
+ },
+ "Swimming pool": {
+  "fr": "Piscine",
+  "rw": "Pisine",
+  "sw": "Bwawa la kuogelea"
+ },
+ "Gym": {
+  "fr": "Salle de sport",
+  "rw": "Aho gukorera siporo",
+  "sw": "Ukumbi wa mazoezi"
+ },
+ "Balcony": {
+  "fr": "Balcon",
+  "rw": "Balikoni",
+  "sw": "Roshani"
+ },
+ "Servant quarters": {
+  "fr": "Logement du personnel",
+  "rw": "Inzu y'abakozi",
+  "sw": "Nyumba ya wafanyakazi"
+ },
+ "Title deed": {
+  "fr": "Titre de propriété",
+  "rw": "Icyangombwa cy'ubutaka",
+  "sw": "Hati ya umiliki"
+ },
+ "Road access": {
+  "fr": "Accès routier",
+  "rw": "Umuhanda ugerayo",
+  "sw": "Barabara ya kufika"
+ },
+ "Electricity": {
+  "fr": "Électricité",
+  "rw": "Amashanyarazi",
+  "sw": "Umeme"
+ },
+ "Water connection": {
+  "fr": "Raccordement à l'eau",
+  "rw": "Amazi",
+  "sw": "Muunganisho wa maji"
+ },
+ "Security": {
+  "fr": "Sécurité",
+  "rw": "Umutekano",
+  "sw": "Usalama"
+ },
+ "Water": {
+  "fr": "Eau",
+  "rw": "Amazi",
+  "sw": "Maji"
+ },
+ "Staff quarters": {
+  "fr": "Logement du personnel",
+  "rw": "Inzu y'abakozi",
+  "sw": "Nyumba ya wafanyakazi"
+ },
+ "Rooftop terrace": {
+  "fr": "Toit-terrasse",
+  "rw": "Terasi yo hejuru",
+  "sw": "Mtaro wa juu"
+ },
+ "Solar water heater": {
+  "fr": "Chauffe-eau solaire",
+  "rw": "Icyuma gishyushya amazi cy'izuba",
+  "sw": "Hita ya maji ya jua"
+ },
+ "Servant quarter": {
+  "fr": "Logement du personnel",
+  "rw": "Inzu y'abakozi",
+  "sw": "Nyumba ya mfanyakazi"
+ },
+ "Internet": {
+  "fr": "Internet",
+  "rw": "Interineti",
+  "sw": "Intaneti"
+ },
+ "Air conditioning": {
+  "fr": "Climatisation",
+  "rw": "Icyuma gikonjesha",
+  "sw": "Kiyoyozi"
+ },
+ "Generator": {
+  "fr": "Groupe électrogène",
+  "rw": "Moteri y'umuriro",
+  "sw": "Jenereta"
+ },
+ "This field is required.": {
+  "fr": "Ce champ est obligatoire.",
+  "rw": "Aha hagomba kuzuzwa.",
+  "sw": "Sehemu hii inahitajika."
+ },
+ "Enter a valid email address.": {
+  "fr": "Saisissez une adresse e-mail valide.",
+  "rw": "Andika imeyili nyayo.",
+  "sw": "Weka anwani sahihi ya barua pepe."
+ },
+ "Enter a whole number.": {
+  "fr": "Saisissez un nombre entier.",
+  "rw": "Andika umubare wuzuye.",
+  "sw": "Weka namba kamili."
+ },
+ "Enter a number.": {
+  "fr": "Saisissez un nombre.",
+  "rw": "Andika umubare.",
+  "sw": "Weka namba."
+ },
+ "Select a valid choice. That choice is not one of the available choices.": {
+  "fr": "Sélectionnez un choix valide. Ce choix ne fait pas partie de ceux disponibles.",
+  "rw": "Hitamo igikwiye. Icyo wahisemo ntikiri mu byo guhitamo.",
+  "sw": "Chagua chaguo sahihi. Chaguo hilo si mojawapo ya yaliyopo."
+ },
+ "Upload a valid image. The file you uploaded was either not an image or a corrupted image.": {
+  "fr": "Envoyez une image valide. Le fichier envoyé n'était pas une image ou était corrompu.",
+  "rw": "Ohereza ifoto nyayo. Dosiye wohereje si ifoto cyangwa yangiritse.",
+  "sw": "Pakia picha sahihi. Faili uliyopakia haikuwa picha au imeharibika."
+ },
+ "No file was submitted. Check the encoding type on the form.": {
+  "fr": "Aucun fichier n'a été envoyé.",
+  "rw": "Nta dosiye yoherejwe.",
+  "sw": "Hakuna faili iliyotumwa."
+ },
+ "The submitted file is empty.": {
+  "fr": "Le fichier envoyé est vide.",
+  "rw": "Dosiye yoherejwe irimo ubusa.",
+  "sw": "Faili iliyotumwa ni tupu."
+ },
+ "Ensure this value is greater than or equal to %(limit_value)s.": {
+  "fr": "Assurez-vous que cette valeur est supérieure ou égale à %(limit_value)s.",
+  "rw": "Menya neza ko uyu mubare ungana cyangwa urenze %(limit_value)s.",
+  "sw": "Hakikisha thamani hii ni kubwa kuliko au sawa na %(limit_value)s."
+ },
+ "Ensure this value is less than or equal to %(limit_value)s.": {
+  "fr": "Assurez-vous que cette valeur est inférieure ou égale à %(limit_value)s.",
+  "rw": "Menya neza ko uyu mubare ungana cyangwa uri munsi ya %(limit_value)s.",
+  "sw": "Hakikisha thamani hii ni ndogo kuliko au sawa na %(limit_value)s."
+ }
+}

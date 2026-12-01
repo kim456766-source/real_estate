@@ -48,6 +48,8 @@ urlpatterns = [
     # Reports & settings
     path("reports/", views.reports, name="reports"),
     path("reports/export/<str:kind>.csv", views.export_csv, name="export"),
+    path("reports/export/<str:kind>.pdf", views.export_csv, {"fmt": "pdf"}, name="export_pdf"),
+    path("reports/report.pdf", views.reports_pdf, name="reports_pdf"),
     path("settings/", views.site_settings, name="settings"),
     path("categories/<int:pk>/delete/", views.category_delete, name="category_delete"),
     path("settings/test-email/", views.send_test_email, name="test_email"),

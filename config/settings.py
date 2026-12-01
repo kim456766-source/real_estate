@@ -58,6 +58,7 @@ MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
     "whitenoise.middleware.WhiteNoiseMiddleware",  # serves static files in production
     "django.contrib.sessions.middleware.SessionMiddleware",
+    "django.middleware.locale.LocaleMiddleware",  # language: the visitor's choice, else the phone's language
     "django.middleware.common.CommonMiddleware",
     "django.middleware.csrf.CsrfViewMiddleware",
     "django.contrib.auth.middleware.AuthenticationMiddleware",
@@ -116,7 +117,18 @@ LOGIN_REDIRECT_URL = "accounts:after_login"
 AUTHENTICATION_BACKENDS = ["accounts.backends.EmailOrUsernameBackend"]  # sign in with username or email
 LOGOUT_REDIRECT_URL = "pages:home"
 
-LANGUAGE_CODE = "en-us"
+LANGUAGE_CODE = "en"  # default language
+# Website languages. The visitor's phone language is used when it is one of these (else English);
+# the language menu in the top bar changes it (remembered in a cookie). Translations: locale/<code>/.
+from django.utils.translation import gettext_lazy as _  # noqa: E402
+LANGUAGES = [("en", _("English")), ("fr", _("French")), ("rw", _("Kinyarwanda")), ("sw", _("Swahili"))]
+LOCALE_PATHS = [BASE_DIR / "locale"]
+LANGUAGE_COOKIE_NAME = "tp_language"
+LANGUAGE_COOKIE_AGE = 365 * 24 * 60 * 60
+# Django doesn't know Kinyarwanda yet: add it (name shown in the language menu)
+import django.conf.locale  # noqa: E402
+django.conf.locale.LANG_INFO.setdefault("rw", {"bidi": False, "code": "rw", "name": "Kinyarwanda",
+                                               "name_local": "Ikinyarwanda"})
 TIME_ZONE = "Africa/Kigali"
 USE_I18N = True
 USE_TZ = True

@@ -2,16 +2,16 @@
 {% load humanize %}
 {% block page_title %}Reports{% endblock %}
 {% block content %}
-<div class="dash-card mb-3"><div class="card-head"><h6>Download data (CSV / Excel)</h6>
-  <div class="d-flex flex-wrap gap-2">
-    <a href="{% url 'dashboard:export' 'properties' %}" class="btn btn-sm btn-outline-primary"><i class="fa-solid fa-file-csv me-1"></i>Properties</a>
-    <a href="{% url 'dashboard:export' 'inquiries' %}" class="btn btn-sm btn-outline-primary"><i class="fa-solid fa-file-csv me-1"></i>Inquiries</a>
-    <a href="{% url 'dashboard:export' 'appointments' %}" class="btn btn-sm btn-outline-primary"><i class="fa-solid fa-file-csv me-1"></i>Appointments</a>
-    {% if user.is_admin_role %}<a href="{% url 'dashboard:export' 'payments' %}" class="btn btn-sm btn-outline-primary"><i class="fa-solid fa-file-csv me-1"></i>Payments</a>
-    <a href="{% url 'dashboard:export' 'agents' %}" class="btn btn-sm btn-outline-primary"><i class="fa-solid fa-file-csv me-1"></i>Agents</a>
-    <a href="{% url 'dashboard:export' 'problems' %}" class="btn btn-sm btn-outline-primary"><i class="fa-solid fa-file-csv me-1"></i>Problem reports</a>
-    <a href="{% url 'dashboard:export' 'visits' %}" class="btn btn-sm btn-outline-primary"><i class="fa-solid fa-file-csv me-1"></i>Website visits</a>{% endif %}
-  </div></div></div>
+<div class="dash-card mb-3"><div class="card-head flex-wrap gap-2"><h6>Download reports</h6>
+  <a href="{% url 'dashboard:reports_pdf' %}" class="btn btn-sm btn-danger"><i class="fa-solid fa-file-pdf me-1"></i>This whole report (PDF)</a></div>
+  <div class="table-responsive"><table class="table table-tp mb-0"><tbody>
+    {% for kind, label in export_kinds %}
+    <tr><td class="small fw-semibold">{{ label }}</td>
+      <td class="text-end text-nowrap">
+        <a href="{% url 'dashboard:export_pdf' kind %}" class="btn btn-sm btn-outline-danger"><i class="fa-solid fa-file-pdf me-1"></i>PDF</a>
+        <a href="{% url 'dashboard:export' kind %}" class="btn btn-sm btn-outline-primary"><i class="fa-solid fa-file-csv me-1"></i>Excel (CSV)</a></td></tr>
+    {% endfor %}
+  </tbody></table></div></div>
 
 <h6 class="text-muted text-uppercase small fw-bold mb-2">At a glance</h6>
 <div class="row g-3 mb-4">

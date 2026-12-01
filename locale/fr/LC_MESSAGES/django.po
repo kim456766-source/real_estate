@@ -1,0 +1,2549 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Theo Property\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: config\settings.py
+msgid "English"
+msgstr "Anglais"
+
+#: config\settings.py
+msgid "French"
+msgstr "Français"
+
+#: config\settings.py
+msgid "Kinyarwanda"
+msgstr "Kinyarwanda"
+
+#: config\settings.py
+msgid "Swahili"
+msgstr "Swahili"
+
+#: properties\forms.py
+msgid "Add 1 to 15 clear photos (JPG, PNG or WEBP, any size)."
+msgstr "Ajoutez 1 à 15 photos nettes (JPG, PNG ou WEBP, toute taille)."
+
+#: inquiries\views.py templates\properties\status.html
+msgid "Agent"
+msgstr "Agent"
+
+#: properties\views.py
+msgid "All Properties"
+msgstr "Tous les biens"
+
+#: dashboard\models.py
+msgid "Already sold or rented"
+msgstr "Déjà vendu ou loué"
+
+#: properties\forms.py templates\properties\detail.html
+msgid "Amenities"
+msgstr "Équipements"
+
+#: properties\filters.py
+msgid "Any status"
+msgstr "Tous les statuts"
+
+#: properties\filters.py
+msgid "Any type"
+msgstr "Tous les types"
+
+#: properties\forms.py properties\models.py
+msgid "Apartment"
+msgstr "Appartement"
+
+#: properties\models.py
+msgid "Approved"
+msgstr "Approuvé"
+
+#: properties\views.py
+msgid "Are the documents ready?"
+msgstr "Les documents sont-ils prêts ?"
+
+#: properties\models.py
+msgid "Available"
+msgstr "Disponible"
+
+#: properties\forms.py templates\properties\detail.html
+msgid "Bathrooms"
+msgstr "Salles de bain"
+
+#: properties\filters.py
+msgid "Bathrooms (min)"
+msgstr "Salles de bain (min.)"
+
+#: properties\forms.py templates\properties\detail.html
+msgid "Bedrooms"
+msgstr "Chambres"
+
+#: properties\filters.py
+msgid "Bedrooms (min)"
+msgstr "Chambres (min.)"
+
+#: pages\views.py
+msgid "Book a visit"
+msgstr "Réserver une visite"
+
+#: properties\forms.py
+msgid "Building plot for a house"
+msgstr "Terrain à bâtir pour une maison"
+
+#: properties\filters.py templates\properties\list.html
+msgid "Buy or rent"
+msgstr "Acheter ou louer"
+
+#: properties\views.py
+msgid "Can we schedule a time to view it?"
+msgstr "Pouvons-nous fixer un moment pour la visiter ?"
+
+#: properties\forms.py properties\models.py templates\pages\home.html
+#: templates\partials\footer.html
+msgid "Commercial"
+msgstr "Commercial"
+
+#: properties\models.py
+msgid "Commercial Building"
+msgstr "Immeuble commercial"
+
+#: properties\views.py
+msgid "Commercial Properties"
+msgstr "Biens commerciaux"
+
+#: properties\forms.py
+msgid "Currency"
+msgstr "Devise"
+
+#: properties\models.py
+msgid "Deactivated"
+msgstr "Désactivé"
+
+#: properties\forms.py
+msgid ""
+"Describe the property: rooms, condition, neighbourhood, documents "
+"available..."
+msgstr "Décrivez le bien : pièces, état, quartier, documents disponibles..."
+
+#: properties\forms.py templates\properties\detail.html
+msgid "Description"
+msgstr "Description"
+
+#: inquiries\forms.py
+msgid "Enter a valid phone number, e.g. 0788 123 456 or +250 788 123 456."
+msgstr ""
+"Saisissez un numéro de téléphone valide, ex. 0788 123 456 ou +250 788 123 "
+"456."
+
+#: dashboard\models.py
+msgid "Fake listing / scam"
+msgstr "Fausse annonce / arnaque"
+
+#: properties\forms.py
+msgid "Family homes, bungalows, villas"
+msgstr "Maisons familiales, bungalows, villas"
+
+#: properties\forms.py
+msgid "Farm land or large parcels"
+msgstr "Terres agricoles ou grandes parcelles"
+
+#: properties\forms.py
+msgid "Flats and apartments in a building"
+msgstr "Appartements dans un immeuble"
+
+#: properties\models.py
+msgid "For Rent"
+msgstr "À louer"
+
+#: properties\models.py
+msgid "For Sale"
+msgstr "À vendre"
+
+#: properties\forms.py templates\pages\home.html
+#: templates\partials\footer.html
+msgid "For rent"
+msgstr "À louer"
+
+#: properties\forms.py templates\pages\home.html
+#: templates\partials\footer.html
+msgid "For sale"
+msgstr "À vendre"
+
+#: properties\forms.py properties\models.py
+msgid "Furnished"
+msgstr "Meublé"
+
+#: properties\views.py
+msgid ""
+"Good news: your property %(ref)s was accepted. %(agent)s, our agent, will "
+"call you to check the details and arrange photos."
+msgstr ""
+"Bonne nouvelle : votre bien %(ref)s a été accepté. %(agent)s, notre agent, "
+"vous appellera pour vérifier les détails et organiser les photos."
+
+#: pages\views.py templates\base.html templates\pages\contact.html
+msgid "Hello Theo Property, I need help with "
+msgstr "Bonjour Theo Property, j'ai besoin d'aide pour "
+
+#: pages\views.py
+msgid "Hello Theo Property, I want to buy a property. My budget is "
+msgstr ""
+"Bonjour Theo Property, je souhaite acheter un bien. Mon budget est de "
+
+#: pages\views.py
+msgid "Hello Theo Property, I'd like to visit a property. Reference: "
+msgstr "Bonjour Theo Property, j'aimerais visiter un bien. Référence : "
+
+#: pages\views.py
+msgid ""
+"Hello Theo Property, I'm a property owner and I want to sell / rent out my "
+"property."
+msgstr ""
+"Bonjour Theo Property, je suis propriétaire et je souhaite vendre / louer "
+"mon bien."
+
+#: pages\views.py
+msgid "Hello Theo Property, I'm looking for a place to rent in "
+msgstr "Bonjour Theo Property, je cherche un logement à louer à "
+
+#: properties\views.py
+msgid "Hello, I am interested in %(title)s (%(ref)s)."
+msgstr "Bonjour, je suis intéressé(e) par %(title)s (%(ref)s)."
+
+#: properties\views.py
+msgid "Hot Deals"
+msgstr "Bonnes affaires"
+
+#: properties\forms.py properties\models.py
+msgid "House"
+msgstr "Maison"
+
+#: properties\forms.py
+msgid ""
+"I confirm I am the owner (or authorised to sell/rent) and the details are "
+"correct."
+msgstr ""
+"Je confirme être le propriétaire (ou autorisé à vendre/louer) et que les "
+"informations sont exactes."
+
+#: pages\views.py
+msgid "I want to buy"
+msgstr "Je veux acheter"
+
+#: pages\views.py
+msgid "I want to rent"
+msgstr "Je veux louer"
+
+#: pages\views.py
+msgid "I want to sell or rent out"
+msgstr "Je veux vendre ou mettre en location"
+
+#: properties\views.py
+msgid "Is the price negotiable?"
+msgstr "Le prix est-il négociable ?"
+
+#: properties\views.py
+msgid "Is this property still available?"
+msgstr "Ce bien est-il toujours disponible ?"
+
+#: properties\filters.py
+msgid "Keyword"
+msgstr "Mot-clé"
+
+#: properties\forms.py properties\models.py templates\pages\home.html
+#: templates\partials\footer.html
+msgid "Land"
+msgstr "Terrain"
+
+#: properties\filters.py templates\properties\list.html
+msgid "Largest first"
+msgstr "Les plus grands d'abord"
+
+#: properties\filters.py templates\pages\home.html
+#: templates\properties\detail.html templates\properties\list.html
+msgid "Location"
+msgstr "Emplacement"
+
+#: properties\filters.py templates\properties\list.html
+msgid "Max price"
+msgstr "Prix max."
+
+#: properties\filters.py
+msgid "Max size (m²)"
+msgstr "Surface max. (m²)"
+
+#: inquiries\forms.py
+msgid "Message"
+msgstr "Message"
+
+#: properties\filters.py templates\properties\list.html
+msgid "Min price"
+msgstr "Prix min."
+
+#: properties\filters.py
+msgid "Min size (m²)"
+msgstr "Surface min. (m²)"
+
+#: properties\filters.py templates\properties\list.html
+msgid "Most viewed"
+msgstr "Les plus vus"
+
+#: inquiries\forms.py
+msgid "Name"
+msgstr "Nom"
+
+#: properties\filters.py templates\properties\list.html
+msgid "Newest first"
+msgstr "Les plus récents d'abord"
+
+#: properties\views.py
+msgid "No property found with that reference and phone number."
+msgstr "Aucun bien trouvé avec cette référence et ce numéro de téléphone."
+
+#: dashboard\models.py
+msgid "Offensive or inappropriate content"
+msgstr "Contenu offensant ou inapproprié"
+
+#: properties\models.py templates\pages\contact.html
+msgid "Office"
+msgstr "Bureau"
+
+#: pages\views.py
+msgid "Other question"
+msgstr "Autre question"
+
+#: properties\forms.py
+msgid "Parking spaces"
+msgstr "Places de parking"
+
+#: properties\models.py
+msgid "Pending Approval"
+msgstr "En attente d'approbation"
+
+#: properties\forms.py
+msgid "Phone number used when submitting"
+msgstr "Numéro de téléphone utilisé lors de l'envoi"
+
+#: properties\forms.py
+msgid "Please add at least one photo."
+msgstr "Veuillez ajouter au moins une photo."
+
+#: properties\views.py
+msgid ""
+"Please choose one of the property types below and whether it is for sale or "
+"rent."
+msgstr ""
+"Veuillez choisir un des types de bien ci-dessous et indiquer s'il est à "
+"vendre ou à louer."
+
+#: inquiries\forms.py
+msgid ""
+"Please confirm that your number is registered on WhatsApp: the agent will "
+"answer you there."
+msgstr ""
+"Veuillez confirmer que votre numéro est enregistré sur WhatsApp : l'agent "
+"vous y répondra."
+
+#: inquiries\views.py
+msgid "Please write a message before sending."
+msgstr "Veuillez écrire un message avant d'envoyer."
+
+#: inquiries\views.py templates\partials\js_text.html
+msgid "Please write a message."
+msgstr "Veuillez écrire un message."
+
+#: inquiries\forms.py templates\partials\js_text.html
+msgid "Please write your name, so the agent knows who is asking."
+msgstr ""
+"Veuillez écrire votre nom, pour que l'agent sache qui pose la question."
+
+#: properties\forms.py properties\models.py
+msgid "Plot"
+msgstr "Parcelle"
+
+#: properties\views.py templates\partials\navbar.html
+msgid "Plots & Land"
+msgstr "Parcelles & terrains"
+
+#: properties\forms.py
+msgid "Price"
+msgstr "Prix"
+
+#: properties\filters.py templates\properties\list.html
+msgid "Price: high to low"
+msgstr "Prix : décroissant"
+
+#: properties\filters.py templates\properties\list.html
+msgid "Price: low to high"
+msgstr "Prix : croissant"
+
+#: dashboard\models.py
+msgid "Problem with an agent"
+msgstr "Problème avec un agent"
+
+#: properties\views.py
+msgid "Properties for Rent"
+msgstr "Biens à louer"
+
+#: properties\views.py
+msgid "Properties for Sale"
+msgstr "Biens à vendre"
+
+#: properties\views.py
+msgid "Properties our team has picked for you right now."
+msgstr "Les biens que notre équipe a sélectionnés pour vous en ce moment."
+
+#: properties\forms.py templates\properties\detail.html
+msgid "Property photos"
+msgstr "Photos du bien"
+
+#: properties\views.py
+msgid "Reason: %(reason)s"
+msgstr "Motif : %(reason)s"
+
+#: properties\forms.py
+msgid "Reference number"
+msgstr "Numéro de référence"
+
+#: properties\models.py
+msgid "Rejected"
+msgstr "Refusé"
+
+#: properties\forms.py
+msgid "Rent is paid"
+msgstr "Le loyer est payé"
+
+#: properties\forms.py
+msgid "Rent price"
+msgstr "Loyer"
+
+#: properties\models.py
+msgid "Rented"
+msgstr "Loué"
+
+#: properties\models.py
+msgid "Reserved"
+msgstr "Réservé"
+
+#: properties\similar.py
+msgid "Same area (%(place)s)"
+msgstr "Même quartier (%(place)s)"
+
+#: properties\similar.py
+msgid "Same area (%(place)s) · similar price"
+msgstr "Même quartier (%(place)s) · prix similaire"
+
+#: properties\forms.py
+msgid "Sector / area"
+msgstr "Secteur / quartier"
+
+#: properties\forms.py
+msgid "Select"
+msgstr "Choisir"
+
+#: properties\forms.py
+msgid "Shops, offices, warehouses, buildings"
+msgstr "Boutiques, bureaux, entrepôts, immeubles"
+
+#: properties\similar.py
+msgid "Similar price"
+msgstr "Prix similaire"
+
+#: properties\forms.py
+msgid "Size (m²)"
+msgstr "Surface (m²)"
+
+#: properties\models.py
+msgid "Sold"
+msgstr "Vendu"
+
+#: dashboard\models.py
+msgid "Something else"
+msgstr "Autre chose"
+
+#: properties\filters.py
+msgid "Sort"
+msgstr "Trier"
+
+#: properties\filters.py templates\properties\list.html
+msgid "Sort by"
+msgstr "Trier par"
+
+#: properties\forms.py
+msgid "Street / landmark"
+msgstr "Rue / point de repère"
+
+#: properties\forms.py
+msgid "Submission rejected."
+msgstr "Envoi refusé."
+
+#: dashboard\insights.py
+msgid "Tell us more"
+msgstr "Dites-nous en plus"
+
+#: inquiries\forms.py
+msgid "This number is registered on WhatsApp"
+msgstr "Ce numéro est enregistré sur WhatsApp"
+
+#: inquiries\views.py
+msgid "This property is no longer available."
+msgstr "Ce bien n'est plus disponible."
+
+#: inquiries\views.py
+msgid ""
+"This property is no longer available. Have a look at similar properties "
+"below."
+msgstr ""
+"Ce bien n'est plus disponible. Regardez les biens similaires ci-dessous."
+
+#: properties\forms.py
+msgid "Title"
+msgstr "Titre"
+
+#: properties\views.py
+msgid ""
+"Too many submissions from your connection. Please try again later or contact"
+" us directly."
+msgstr ""
+"Trop d'envois depuis votre connexion. Veuillez réessayer plus tard ou nous "
+"contacter directement."
+
+#: properties\models.py
+msgid "Villa"
+msgstr "Villa"
+
+#: properties\forms.py
+msgid "Village"
+msgstr "Village"
+
+#: dashboard\models.py
+msgid "Website not working"
+msgstr "Le site ne fonctionne pas"
+
+#: dashboard\insights.py
+msgid "What is the problem?"
+msgstr "Quel est le problème ?"
+
+#: properties\views.py
+msgid "Where exactly is it located?"
+msgstr "Où se trouve-t-il exactement ?"
+
+#: inquiries\forms.py templates\inquiries\conversations.html
+msgid "Write a reply…"
+msgstr "Écrire une réponse…"
+
+#: dashboard\models.py
+msgid "Wrong information (price, location, photos)"
+msgstr "Informations erronées (prix, emplacement, photos)"
+
+#: inquiries\views.py templates\inquiries\conversations.html
+msgid "You"
+msgstr "Vous"
+
+#: inquiries\views.py
+msgid ""
+"You are signed in as an agent or admin. Answer clients from Dashboard > "
+"Inquiries, where each client's conversation is listed (to ask as a client, "
+"sign out first)."
+msgstr ""
+"Vous êtes connecté en tant qu'agent ou administrateur. Répondez aux clients "
+"depuis Tableau de bord > Demandes (pour poser une question en tant que "
+"client, déconnectez-vous d'abord)."
+
+#: properties\forms.py
+msgid "You can upload at most %(n)s images at once."
+msgstr "Vous pouvez envoyer au maximum %(n)s images à la fois."
+
+#: dashboard\insights.py
+msgid ""
+"You have sent several reports already. Please try again later or contact us "
+"on WhatsApp."
+msgstr ""
+"Vous avez déjà envoyé plusieurs signalements. Veuillez réessayer plus tard "
+"ou nous contacter sur WhatsApp."
+
+#: inquiries\views.py
+msgid ""
+"You have sent too many messages in a short time. Please try again later or "
+"contact us on WhatsApp."
+msgstr ""
+"Vous avez envoyé trop de messages en peu de temps. Veuillez réessayer plus "
+"tard ou nous contacter sur WhatsApp."
+
+#: inquiries\views.py
+msgid ""
+"You have sent too many messages in a short time. Please try again later."
+msgstr ""
+"Vous avez envoyé trop de messages en peu de temps. Veuillez réessayer plus "
+"tard."
+
+#: inquiries\views.py
+msgid "You have sent too many messages. Please try again later."
+msgstr "Vous avez envoyé trop de messages. Veuillez réessayer plus tard."
+
+#: inquiries\forms.py
+msgid "Your WhatsApp number"
+msgstr "Votre numéro WhatsApp"
+
+#: properties\forms.py
+msgid "Your email (optional)"
+msgstr "Votre e-mail (facultatif)"
+
+#: properties\forms.py
+msgid "Your full name"
+msgstr "Votre nom complet"
+
+#: inquiries\views.py
+msgid "Your message was not sent."
+msgstr "Votre message n'a pas été envoyé."
+
+#: inquiries\views.py
+msgid ""
+"Your message was sent to %(name)s. You will find the reply under \"Agent "
+"replies\"."
+msgstr ""
+"Votre message a été envoyé à %(name)s. Vous trouverez la réponse dans « "
+"Réponses de l'agent »."
+
+#: dashboard\insights.py
+msgid "Your name (optional)"
+msgstr "Votre nom (facultatif)"
+
+#: properties\forms.py
+msgid "Your phone number"
+msgstr "Votre numéro de téléphone"
+
+#: properties\views.py
+msgid ""
+"Your property %(ref)s is now live on our website, handled by %(agent)s."
+msgstr ""
+"Votre bien %(ref)s est maintenant en ligne sur notre site, géré par "
+"%(agent)s."
+
+#: properties\views.py
+msgid "Your property %(ref)s is now live on our website."
+msgstr "Votre bien %(ref)s est maintenant en ligne sur notre site."
+
+#: properties\views.py
+msgid "Your property %(ref)s was not accepted."
+msgstr "Votre bien %(ref)s n'a pas été accepté."
+
+#: inquiries\views.py
+msgid "Your reply has been sent to %(name)s."
+msgstr "Votre réponse a été envoyée à %(name)s."
+
+#: inquiries\views.py
+msgid "Your reply has been sent to our team."
+msgstr "Votre réponse a été envoyée à notre équipe."
+
+#: properties\forms.py
+msgid "e.g. 2 hectares of farm land in Bugesera"
+msgstr "ex. 2 hectares de terres agricoles à Bugesera"
+
+#: properties\forms.py
+msgid "e.g. 2-bedroom apartment in Kimihurura"
+msgstr "ex. appartement 2 chambres à Kimihurura"
+
+#: properties\forms.py
+msgid "e.g. 4-bedroom house in Kibagabaga"
+msgstr "ex. maison 4 chambres à Kibagabaga"
+
+#: properties\forms.py
+msgid "e.g. 600 m² plot in Rebero"
+msgstr "ex. parcelle de 600 m² à Rebero"
+
+#: properties\forms.py
+msgid "e.g. Kimironko"
+msgstr "ex. Kimironko"
+
+#: properties\forms.py
+msgid "e.g. Shop space on KN 4 Ave"
+msgstr "ex. local commercial sur KN 4 Ave"
+
+#: inquiries\views.py templates\inquiries\conversations.html
+msgid "our team"
+msgstr "notre équipe"
+
+#: properties\forms.py
+msgid "per month"
+msgstr "par mois"
+
+#: properties\forms.py
+msgid "per night"
+msgstr "par nuit"
+
+#: properties\forms.py
+msgid "per year"
+msgstr "par an"
+
+#: templates\partials\property_card.html
+msgid "%(n)s Bath"
+msgid_plural "%(n)s Baths"
+msgstr[0] "%(n)s salle de bain"
+msgstr[1] "%(n)s salles de bain"
+
+#: templates\partials\property_card.html
+msgid "%(n)s Bed"
+msgid_plural "%(n)s Beds"
+msgstr[0] "%(n)s chambre"
+msgstr[1] "%(n)s chambres"
+
+#: templates\partials\property_card.html
+msgid "%(n)s Parking"
+msgid_plural "%(n)s Parking"
+msgstr[0] "%(n)s parking"
+msgstr[1] "%(n)s parkings"
+
+#: templates\pages\home.html
+msgid "%(n)s listing"
+msgid_plural "%(n)s listings"
+msgstr[0] "%(n)s annonce"
+msgstr[1] "%(n)s annonces"
+
+#: templates\properties\detail.html
+msgid "%(n)s photo"
+msgid_plural "%(n)s photos"
+msgstr[0] "%(n)s photo"
+msgstr[1] "%(n)s photos"
+
+#: templates\properties\list.html
+msgid "%(n)s property found"
+msgid_plural "%(n)s properties found"
+msgstr[0] "%(n)s bien trouvé"
+msgstr[1] "%(n)s biens trouvés"
+
+#: templates\partials\navbar.html
+msgid "%(name)s home"
+msgstr "Accueil %(name)s"
+
+#: templates\properties\detail.html
+msgid "%(status)s: no longer available"
+msgstr "%(status)s : plus disponible"
+
+#: templates\properties\submit_choose.html
+msgid "1. Type of property"
+msgstr "1. Type de bien"
+
+#: templates\properties\submit_choose.html
+msgid "2. Is it for sale or for rent?"
+msgstr "2. À vendre ou à louer ?"
+
+#: templates\pages\help.html
+msgid ""
+"<strong>Hot deals</strong> are properties our team recommends seeing now. "
+"Prices are set by the owner and the agent."
+msgstr ""
+"Les <strong>bonnes affaires</strong> sont des biens que notre équipe "
+"recommande de voir maintenant. Les prix sont fixés par le propriétaire et "
+"l'agent."
+
+#: templates\pages\help.html
+msgid ""
+"<strong>Never pay money before visiting the property</strong> and meeting "
+"the agent in person."
+msgstr ""
+"<strong>Ne payez jamais avant d'avoir visité le bien</strong> et rencontré "
+"l'agent en personne."
+
+#: templates\pages\home.html
+msgid "A trusted way to buy, rent and sell property in Rwanda"
+msgstr "Une façon fiable d'acheter, louer et vendre un bien au Rwanda"
+
+#: templates\partials\navbar.html
+msgid "About"
+msgstr "À propos"
+
+#: templates\properties\submit.html
+msgid "About the property"
+msgstr "À propos du bien"
+
+#: templates\pages\about.html templates\partials\footer.html
+msgid "About us"
+msgstr "À propos de nous"
+
+#: templates\403.html
+msgid "Access denied"
+msgstr "Accès refusé"
+
+#: templates\pages\home.html
+msgid "Active listings"
+msgstr "Annonces actives"
+
+#: templates\inquiries\conversations.html templates\partials\my_messages.html
+msgid "Agent replies"
+msgstr "Réponses de l'agent"
+
+#: templates\partials\my_messages.html
+msgid "Agent replies: chat with the agent"
+msgstr "Réponses de l'agent : discuter avec l'agent"
+
+#: templates\inquiries\conversations.html
+msgid "Agent:"
+msgstr "Agent :"
+
+#: templates\pages\home.html
+msgid "Agents who know Kigali and every province."
+msgstr "Des agents qui connaissent Kigali et chaque province."
+
+#: templates\blog\list.html
+msgid "All"
+msgstr "Tous"
+
+#: templates\pages\home.html
+msgid "All new listings"
+msgstr "Toutes les nouvelles annonces"
+
+#: templates\partials\footer.html
+msgid "All rights reserved."
+msgstr "Tous droits réservés."
+
+#: templates\pages\help.html
+msgid ""
+"An agent calls you to check the details and arrange photos. Your phone (or "
+"computer) shows a notice when an agent accepts your property."
+msgstr ""
+"Un agent vous appelle pour vérifier les détails et organiser les photos. "
+"Votre téléphone (ou ordinateur) affiche un avis quand un agent accepte votre"
+" bien."
+
+#: templates\pages\help.html
+msgid "Android (Android 7 or newer)"
+msgstr "Android (Android 7 ou plus récent)"
+
+#: templates\pages\get_app.html
+msgid "Android 7 or newer."
+msgstr "Android 7 ou plus récent."
+
+#: templates\pages\get_app.html
+msgid "Android phones"
+msgstr "Téléphones Android"
+
+#: templates\inquiries\conversations.html
+msgid "Answer in the dashboard"
+msgstr "Répondre dans le tableau de bord"
+
+#: templates\partials\my_messages.html
+msgid "Answered"
+msgstr "Répondu"
+
+#: templates\pages\home.html
+msgid "Any"
+msgstr "Tous"
+
+#: templates\partials\my_messages.html
+msgid "Ask about this property and get a reply right here."
+msgstr "Posez une question sur ce bien et recevez la réponse ici."
+
+#: templates\inquiries\conversations.html
+msgid "Ask an agent from any property page."
+msgstr "Posez une question à un agent depuis n'importe quelle page de bien."
+
+#: templates\partials\my_messages.html
+msgid "Ask any agent a question and get a reply right here."
+msgstr "Posez une question à un agent et recevez la réponse ici."
+
+#: templates\properties\detail.html
+msgid "Ask the agent"
+msgstr "Demander à l'agent"
+
+#: templates\properties\detail.html
+msgid "Ask the agent a question"
+msgstr "Poser une question à l'agent"
+
+#: templates\pages\help.html
+msgid "Ask to see the documents (title deed / UPI) before any agreement."
+msgstr ""
+"Demandez à voir les documents (titre de propriété / UPI) avant tout accord."
+
+#: templates\pages\help.html
+msgid "Asking an agent"
+msgstr "Interroger un agent"
+
+#: templates\properties\list.html templates\properties\status.html
+msgid "Availability"
+msgstr "Disponibilité"
+
+#: templates\base.html
+msgid "Back"
+msgstr "Retour"
+
+#: templates\400.html templates\403.html
+msgid "Back to home"
+msgstr "Retour à l'accueil"
+
+#: templates\400.html
+msgid "Bad request"
+msgstr "Requête invalide"
+
+#: templates\properties\list.html
+msgid "Baths (min)"
+msgstr "Salles de bain (min.)"
+
+#: templates\pages\about.html
+msgid "Become East Africa's most trusted real estate marketplace."
+msgstr "Devenir la plateforme immobilière la plus fiable d'Afrique de l'Est."
+
+#: templates\pages\home.html templates\properties\list.html
+msgid "Beds"
+msgstr "Chambres"
+
+#: templates\properties\status.html
+msgid "Being assigned"
+msgstr "En cours d'attribution"
+
+#: templates\blog\list.html templates\partials\navbar.html
+msgid "Blog"
+msgstr "Blog"
+
+#: templates\blog\list.html templates\partials\footer.html
+msgid "Blog & news"
+msgstr "Blog & actualités"
+
+#: templates\pages\home.html
+msgid "Book visits online"
+msgstr "Réservez des visites en ligne"
+
+#: templates\pages\home.html
+msgid "Browse by category"
+msgstr "Parcourir par catégorie"
+
+#: templates\404.html templates\favorites\list.html
+#: templates\inquiries\conversations.html templates\pages\home.html
+msgid "Browse properties"
+msgstr "Voir les biens"
+
+#: templates\partials\navbar.html
+msgid "Buy"
+msgstr "Acheter"
+
+#: templates\pages\home.html
+msgid "Buy / Rent"
+msgstr "Acheter / Louer"
+
+#: templates\blog\detail.html
+msgid "By %(author)s"
+msgstr "Par %(author)s"
+
+#: templates\pages\contact.html
+msgid "Call us"
+msgstr "Appelez-nous"
+
+#: templates\properties\detail.html
+msgid "Category:"
+msgstr "Catégorie :"
+
+#: templates\properties\submit.html
+msgid "Change"
+msgstr "Modifier"
+
+#: templates\pages\contact.html
+msgid "Chat on WhatsApp"
+msgstr "Discuter sur WhatsApp"
+
+#: templates\base.html
+msgid "Chat with support on WhatsApp"
+msgstr "Discuter avec le support sur WhatsApp"
+
+#: templates\partials\my_messages.html
+msgid "Chat with the agent"
+msgstr "Discuter avec l'agent"
+
+#: templates\pages\contact.html
+msgid "Chat with us on WhatsApp or give us a call."
+msgstr "Écrivez-nous sur WhatsApp ou appelez-nous."
+
+#: templates\properties\submit.html
+msgid "Check a submission's status"
+msgstr "Vérifier l'état d'un envoi"
+
+#: templates\partials\footer.html templates\properties\status.html
+msgid "Check listing status"
+msgstr "Vérifier l'état d'une annonce"
+
+#: templates\properties\status.html templates\properties\submit_done.html
+msgid "Check status"
+msgstr "Vérifier l'état"
+
+#: templates\properties\status.html
+msgid "Check your listing status"
+msgstr "Vérifiez l'état de votre annonce"
+
+#: templates\offline.html
+msgid ""
+"Check your mobile data or Wi-Fi, then try again. Your saved properties and "
+"conversations are still there."
+msgstr ""
+"Vérifiez vos données mobiles ou votre Wi-Fi, puis réessayez. Vos biens "
+"enregistrés et vos conversations sont toujours là."
+
+#: templates\properties\list.html
+msgid "Clear filters"
+msgstr "Effacer les filtres"
+
+#: templates\partials\navbar.html
+msgid "Clear search"
+msgstr "Effacer la recherche"
+
+#: templates\base.html
+msgid "Click <strong>Install</strong>. The app opens in its own window."
+msgstr ""
+"Cliquez sur <strong>Installer</strong>. L'application s'ouvre dans sa propre"
+" fenêtre."
+
+#: templates\properties\detail.html
+msgid "Click to view all photos"
+msgstr "Cliquez pour voir toutes les photos"
+
+#: templates\pages\home.html
+msgid "Client inquiries"
+msgstr "Demandes de clients"
+
+#: templates\partials\messages.html templates\partials\my_messages.html
+#: templates\properties\detail.html
+msgid "Close"
+msgstr "Fermer"
+
+#: templates\base.html
+msgid "Close this notice"
+msgstr "Fermer cet avis"
+
+#: templates\pages\about.html
+msgid "Community"
+msgstr "Communauté"
+
+#: templates\partials\footer.html
+msgid "Company"
+msgstr "Entreprise"
+
+#: templates\pages\help.html
+msgid "Computer"
+msgstr "Ordinateur"
+
+#: templates\pages\about.html
+msgid "Connecting Rwanda to the right property"
+msgstr "Relier le Rwanda au bon bien"
+
+#: templates\partials\js_text.html
+msgid "Connection problem. Please check your internet and try again."
+msgstr "Problème de connexion. Vérifiez votre internet et réessayez."
+
+#: templates\partials\footer.html templates\partials\navbar.html
+msgid "Contact"
+msgstr "Contact"
+
+#: templates\pages\help.html
+msgid "Contact & reports"
+msgstr "Contact & signalements"
+
+#: templates\pages\contact.html
+msgid "Contact us"
+msgstr "Contactez-nous"
+
+#: templates\pages\help.html
+msgid "Contact us & report a problem"
+msgstr "Nous contacter & signaler un problème"
+
+#: templates\properties\submit_choose.html
+msgid "Continue"
+msgstr "Continuer"
+
+#: templates\pages\help.html
+msgid ""
+"Conversations are kept for a year after the last message, then deleted."
+msgstr ""
+"Les conversations sont conservées un an après le dernier message, puis "
+"supprimées."
+
+#: templates\partials\js_text.html
+msgid "Copy this link:"
+msgstr "Copiez ce lien :"
+
+#: templates\partials\js_text.html
+msgid "Could not send. Please try again."
+msgstr "Envoi impossible. Veuillez réessayer."
+
+#: templates\properties\detail.html
+msgid "Customer service"
+msgstr "Service client"
+
+#: templates\properties\detail.html
+msgid "Delete"
+msgstr "Supprimer"
+
+#: templates\properties\detail.html
+msgid "Delete %(ref)s permanently? Its photos are deleted too."
+msgstr ""
+"Supprimer définitivement %(ref)s ? Ses photos seront aussi supprimées."
+
+#: templates\base.html
+msgid "Details"
+msgstr "Détails"
+
+#: templates\properties\detail.html
+msgid "District:"
+msgstr "District :"
+
+#: templates\pages\get_app.html
+msgid ""
+"Download the %(name)s app for Android: houses, apartments, plots and land "
+"across Rwanda."
+msgstr ""
+"Téléchargez l'application %(name)s pour Android : maisons, appartements, "
+"parcelles et terrains au Rwanda."
+
+#: templates\pages\get_app.html
+msgid "Download the app (APK)"
+msgstr "Télécharger l'application (APK)"
+
+#: templates\pages\help.html
+msgid ""
+"Each property page shows <strong>similar properties</strong>: the same type,"
+" in the same area or at a similar price."
+msgstr ""
+"Chaque page de bien affiche des <strong>biens similaires</strong> : même "
+"type, même quartier ou prix proche."
+
+#: templates\properties\detail.html
+msgid "Edit"
+msgstr "Modifier"
+
+#: templates\pages\about.html
+msgid "Every listing is reviewed before it is published."
+msgstr "Chaque annonce est vérifiée avant publication."
+
+#: templates\pages\home.html
+msgid "Every property is reviewed by our team before it goes live."
+msgstr "Chaque bien est vérifié par notre équipe avant sa mise en ligne."
+
+#: templates\pages\contact.html
+msgid "Fastest reply · opens WhatsApp with a message ready to send"
+msgstr ""
+"Réponse la plus rapide · ouvre WhatsApp avec un message prêt à envoyer"
+
+#: templates\properties\detail.html
+msgid "Featured"
+msgstr "En vedette"
+
+#: templates\properties\submit.html
+msgid "Features"
+msgstr "Caractéristiques"
+
+#: templates\pages\home.html
+msgid ""
+"Find the right place to <span class=\"hero-accent\">live, work</span> and "
+"invest."
+msgstr ""
+"Trouvez le bon endroit pour <span class=\"hero-accent\">vivre, "
+"travailler</span> et investir."
+
+#: templates\pages\help.html
+msgid "Finding a property"
+msgstr "Trouver un bien"
+
+#: templates\pages\contact.html
+msgid "Follow us for new properties"
+msgstr "Suivez-nous pour les nouveaux biens"
+
+#: templates\pages\help.html
+msgid ""
+"For land: 1 hectare = 10,000 m². Mention the UPI / title deed in the "
+"description if you have it."
+msgstr ""
+"Pour un terrain : 1 hectare = 10 000 m². Indiquez l'UPI / le titre de "
+"propriété dans la description si vous l'avez."
+
+#: templates\properties\status.html
+msgid "For property owners"
+msgstr "Pour les propriétaires"
+
+#: templates\properties\submit_choose.html
+msgid "For property owners · Step 1 of 2"
+msgstr "Pour les propriétaires · Étape 1 sur 2"
+
+#: templates\properties\submit.html
+msgid "For property owners · Step 2 of 2"
+msgstr "Pour les propriétaires · Étape 2 sur 2"
+
+#: templates\pages\get_app.html
+msgid ""
+"Free. Every listing, hot deals and your conversations with agents, in one "
+"tap from your home screen."
+msgstr ""
+"Gratuit. Toutes les annonces, les bonnes affaires et vos conversations avec "
+"les agents, en un geste depuis votre écran d'accueil."
+
+#: templates\base.html
+msgid "Free. It opens like a normal app, from your home screen."
+msgstr ""
+"Gratuit. Elle s'ouvre comme une application normale, depuis votre écran "
+"d'accueil."
+
+#: templates\pages\home.html
+msgid "Fresh on the market"
+msgstr "Nouveau sur le marché"
+
+#: templates\properties\detail.html
+msgid "Furnished:"
+msgstr "Meublé :"
+
+#: templates\pages\get_app.html
+msgid "Get the %(name)s app"
+msgstr "Obtenez l'application %(name)s"
+
+#: templates\pages\get_app.html templates\pages\help.html
+#: templates\partials\navbar.html
+msgid "Get the app"
+msgstr "Obtenir l'appli"
+
+#: templates\403_csrf.html
+msgid "Go back"
+msgstr "Retour"
+
+#: templates\403_csrf.html
+msgid "Go back, refresh the page and send it again."
+msgstr "Revenez en arrière, actualisez la page et renvoyez-le."
+
+#: templates\pages\help.html templates\partials\my_messages.html
+#: templates\partials\navbar.html
+msgid "Help"
+msgstr "Aide"
+
+#: templates\pages\contact.html templates\partials\footer.html
+msgid "Help & safety tips"
+msgstr "Aide & conseils de sécurité"
+
+#: templates\pages\help.html
+msgid "Help topics"
+msgstr "Sujets d'aide"
+
+#: templates\partials\js_text.html
+msgid "Hide password"
+msgstr "Masquer le mot de passe"
+
+#: templates\403_csrf.html templates\partials\navbar.html
+#: templates\properties\detail.html
+msgid "Home"
+msgstr "Accueil"
+
+#: templates\partials\property_card.html templates\properties\detail.html
+msgid "Hot deal"
+msgstr "Bonne affaire"
+
+#: templates\pages\home.html templates\partials\navbar.html
+msgid "Hot deals"
+msgstr "Bonnes affaires"
+
+#: templates\pages\home.html
+msgid ""
+"Houses, apartments, land and commercial buildings across Rwanda, listed by "
+"verified owners and agents."
+msgstr ""
+"Maisons, appartements, terrains et immeubles commerciaux partout au Rwanda, "
+"publiés par des propriétaires et agents vérifiés."
+
+#: templates\pages\contact.html templates\pages\help.html
+msgid "How can we help?"
+msgstr "Comment pouvons-nous vous aider ?"
+
+#: templates\inquiries\conversations.html
+msgid "How it works"
+msgstr "Comment ça marche"
+
+#: templates\properties\submit.html
+msgid "How listing works"
+msgstr "Comment fonctionne la publication"
+
+#: templates\pages\help.html
+msgid ""
+"How to find a property, ask an agent, stay safe, list your property and "
+"install the %(name)s app."
+msgstr ""
+"Comment trouver un bien, interroger un agent, rester prudent, publier votre "
+"bien et installer l'application %(name)s."
+
+#: templates\pages\help.html
+msgid ""
+"If your phone asks, allow <strong>Install unknown apps</strong> for your "
+"browser (normal for apps outside the Play Store), then go back."
+msgstr ""
+"Si votre téléphone le demande, autorisez <strong>Installer des applis "
+"inconnues</strong> pour votre navigateur (normal hors Play Store), puis "
+"revenez."
+
+#: templates\base.html
+msgid ""
+"In Chrome or Edge, click the <strong>install</strong> icon at the right of "
+"the address bar (or the <strong>⋮ / …</strong> menu → <strong>Install "
+"%(name)s</strong>)."
+msgstr ""
+"Dans Chrome ou Edge, cliquez sur l'icône <strong>installer</strong> à droite"
+" de la barre d'adresse (ou le menu <strong>⋮ / …</strong> → "
+"<strong>Installer %(name)s</strong>)."
+
+#: templates\pages\help.html
+msgid ""
+"In Chrome or Edge, click the install icon at the right of the address bar "
+"(or the menu → <strong>Install %(name)s</strong>)."
+msgstr ""
+"Dans Chrome ou Edge, cliquez sur l'icône d'installation à droite de la barre"
+" d'adresse (ou le menu → <strong>Installer %(name)s</strong>)."
+
+#: templates\partials\navbar.html
+msgid ""
+"Install %(name)s on your phone or computer: free, opens like a normal app"
+msgstr ""
+"Installez %(name)s sur votre téléphone ou ordinateur : gratuit, s'ouvre "
+"comme une application normale"
+
+#: templates\base.html
+msgid "Install the %(name)s app"
+msgstr "Installer l'application %(name)s"
+
+#: templates\pages\get_app.html
+msgid "Installation steps"
+msgstr "Étapes d'installation"
+
+#: templates\pages\about.html
+msgid "Integrity"
+msgstr "Intégrité"
+
+#: templates\pages\help.html
+msgid "Interested clients contact the agent, who arranges visits with you."
+msgstr ""
+"Les clients intéressés contactent l'agent, qui organise les visites avec "
+"vous."
+
+#: templates\pages\home.html
+msgid "Just listed"
+msgstr "Nouvellement publiés"
+
+#: templates\properties\list.html
+msgid "Keyword or reference"
+msgstr "Mot-clé ou référence"
+
+#: templates\partials\language_menu.html
+msgid "Language"
+msgstr "Langue"
+
+#: templates\partials\js_text.html
+msgid "Link copied"
+msgstr "Lien copié"
+
+#: templates\properties\detail.html
+msgid "Listed:"
+msgstr "Publié :"
+
+#: templates\properties\status.html
+msgid "Listing status"
+msgstr "État de l'annonce"
+
+#: templates\properties\detail.html
+msgid "Listing type:"
+msgstr "Type d'annonce :"
+
+#: templates\pages\about.html
+msgid "Local agents who know each district."
+msgstr "Des agents locaux qui connaissent chaque district."
+
+#: templates\pages\home.html
+msgid "Local expertise"
+msgstr "Expertise locale"
+
+#: templates\pages\home.html
+msgid "Locations covered"
+msgstr "Lieux couverts"
+
+#: templates\properties\detail.html
+msgid "Lock"
+msgstr "Verrouiller"
+
+#: templates\properties\detail.html
+msgid "Lock this listing? It will be taken off the website."
+msgstr "Verrouiller cette annonce ? Elle sera retirée du site."
+
+#: templates\partials\footer.html
+msgid "Made in Kigali, Rwanda"
+msgstr "Fait à Kigali, Rwanda"
+
+#: templates\pages\about.html
+msgid ""
+"Make finding, renting and selling property in Rwanda simple, safe and fair."
+msgstr ""
+"Rendre la recherche, la location et la vente de biens au Rwanda simples, "
+"sûres et équitables."
+
+#: templates\properties\detail.html
+msgid "Manage listing"
+msgstr "Gérer l'annonce"
+
+#: templates\properties\list.html
+msgid "Max m²"
+msgstr "m² max."
+
+#: templates\pages\home.html
+msgid "Max price (RWF)"
+msgstr "Prix max. (RWF)"
+
+#: templates\pages\about.html
+msgid "Meet our agents"
+msgstr "Rencontrez nos agents"
+
+#: templates\partials\navbar.html
+msgid "Menu"
+msgstr "Menu"
+
+#: templates\properties\list.html
+msgid "Min m²"
+msgstr "m² min."
+
+#: templates\pages\about.html
+msgid "Mission"
+msgstr "Mission"
+
+#: templates\pages\contact.html
+msgid "Monday – Saturday, 8:00 – 18:00"
+msgstr "Lundi – samedi, 8 h 00 – 18 h 00"
+
+#: templates\pages\contact.html
+msgid "Mon–Sat, 8:00–18:00"
+msgstr "Lun–sam, 8 h–18 h"
+
+#: templates\properties\list.html
+msgid "More filters"
+msgstr "Plus de filtres"
+
+#: templates\pages\home.html
+msgid "Most popular this week"
+msgstr "Les plus populaires cette semaine"
+
+#: templates\partials\footer.html templates\partials\navbar.html
+msgid "My account"
+msgstr "Mon compte"
+
+#: templates\inquiries\conversations.html
+msgid "My conversations"
+msgstr "Mes conversations"
+
+#: templates\properties\submit.html
+msgid "Need help?"
+msgstr "Besoin d'aide ?"
+
+#: templates\partials\my_messages.html
+msgid "Needs an answer"
+msgstr "Réponse attendue"
+
+#: templates\partials\property_card.html templates\properties\detail.html
+msgid "New"
+msgstr "Nouveau"
+
+#: templates\partials\js_text.html
+msgid "New reply from the agent. Tap Agent replies to read it."
+msgstr ""
+"Nouvelle réponse de l'agent. Touchez Réponses de l'agent pour la lire."
+
+#: templates\properties\detail.html
+msgid "Next photo"
+msgstr "Photo suivante"
+
+#: templates\properties\detail.html
+msgid "No"
+msgstr "Non"
+
+#: templates\blog\list.html
+msgid "No articles yet."
+msgstr "Aucun article pour le moment."
+
+#: templates\partials\my_messages.html
+msgid "No client has asked about this listing yet."
+msgstr "Aucun client n'a encore posé de question sur cette annonce."
+
+#: templates\inquiries\conversations.html
+msgid "No conversations on this device"
+msgstr "Aucune conversation sur cet appareil"
+
+#: templates\offline.html
+msgid "No internet"
+msgstr "Pas d'internet"
+
+#: templates\blog\detail.html
+msgid "No other articles."
+msgstr "Aucun autre article."
+
+#: templates\pages\home.html
+msgid "No properties listed yet."
+msgstr "Aucun bien publié pour le moment."
+
+#: templates\properties\list.html
+msgid "No properties match your search"
+msgstr "Aucun bien ne correspond à votre recherche"
+
+#: templates\partials\js_text.html
+msgid ""
+"No properties match “{q}”. Try a place (e.g. Kicukiro) or a type (house, "
+"plot)."
+msgstr ""
+"Aucun bien ne correspond à « {q} ». Essayez un lieu (ex. Kicukiro) ou un "
+"type (maison, parcelle)."
+
+#: templates\favorites\list.html
+msgid "No saved properties yet"
+msgstr "Aucun bien enregistré pour le moment"
+
+#: templates\properties\status.html
+msgid "Note"
+msgstr "Remarque"
+
+#: templates\base.html
+msgid "OK"
+msgstr "OK"
+
+#: templates\pages\help.html
+msgid ""
+"On a property, under <strong>Ask the agent</strong>, choose a question (or "
+"write your own) and write your name. No phone number or email is needed."
+msgstr ""
+"Sur un bien, sous <strong>Demander à l'agent</strong>, choisissez une "
+"question (ou écrivez la vôtre) et écrivez votre nom. Aucun téléphone ni "
+"e-mail n'est nécessaire."
+
+#: templates\pages\help.html
+msgid ""
+"Once verified, it goes live on the website and is shared on our social "
+"media."
+msgstr ""
+"Une fois vérifié, il est mis en ligne sur le site et partagé sur nos réseaux"
+" sociaux."
+
+#: templates\pages\help.html
+msgid "Only download the app from <a href=\"%(app_url)s\">%(host)s/app/</a>."
+msgstr ""
+"Téléchargez l'application uniquement depuis <a "
+"href=\"%(app_url)s\">%(host)s/app/</a>."
+
+#: templates\partials\my_messages.html
+msgid ""
+"Open a property, then tap <strong>Agent replies</strong> to write to its "
+"agent."
+msgstr ""
+"Ouvrez un bien, puis touchez <strong>Réponses de l'agent</strong> pour "
+"écrire à son agent."
+
+#: templates\partials\my_messages.html
+msgid "Open all conversations"
+msgstr "Ouvrir toutes les conversations"
+
+#: templates\properties\detail.html
+msgid "Open in Google Maps"
+msgstr "Ouvrir dans Google Maps"
+
+#: templates\pages\help.html
+msgid "Open the downloaded file <strong>TheoProperty.apk</strong>."
+msgstr "Ouvrez le fichier téléchargé <strong>TheoProperty.apk</strong>."
+
+#: templates\pages\help.html
+msgid "Open the website in <strong>Safari</strong>."
+msgstr "Ouvrez le site dans <strong>Safari</strong>."
+
+#: templates\pages\contact.html
+msgid "Opening hours"
+msgstr "Heures d'ouverture"
+
+#: templates\pages\report_problem.html
+msgid ""
+"Our administrators read every report. You don't need an account, and you can"
+" stay anonymous."
+msgstr ""
+"Nos administrateurs lisent chaque signalement. Aucun compte n'est nécessaire"
+" et vous pouvez rester anonyme."
+
+#: templates\inquiries\conversations.html
+msgid "Our agent"
+msgstr "Notre agent"
+
+#: templates\pages\help.html
+msgid "Our agents never ask for your password or sign-in code."
+msgstr ""
+"Nos agents ne demandent jamais votre mot de passe ni votre code de "
+"connexion."
+
+#: templates\pages\about.html
+msgid "Our team"
+msgstr "Notre équipe"
+
+#: templates\properties\detail.html
+msgid "Our team has picked this property as one to see now."
+msgstr "Notre équipe a sélectionné ce bien comme un bien à voir maintenant."
+
+#: templates\pages\home.html
+msgid "Own a property?"
+msgstr "Vous êtes propriétaire ?"
+
+#: templates\pages\home.html
+msgid "Owners: submit your property"
+msgstr "Propriétaires : publiez votre bien"
+
+#: templates\404.html
+msgid "Page not found"
+msgstr "Page introuvable"
+
+#: templates\partials\pagination.html
+msgid "Pagination"
+msgstr "Pagination"
+
+#: properties\models.py templates\properties\detail.html
+msgid "Parking"
+msgstr "Parking"
+
+#: templates\partials\js_text.html
+msgid "Photo not available"
+msgstr "Photo non disponible"
+
+#: templates\properties\submit.html
+msgid "Photos"
+msgstr "Photos"
+
+#: templates\pages\home.html
+msgid "Picked by our team"
+msgstr "Sélectionnés par notre équipe"
+
+#: templates\partials\js_text.html
+msgid "Places"
+msgstr "Lieux"
+
+#: templates\properties\submit.html
+msgid "Please correct the highlighted fields below."
+msgstr "Veuillez corriger les champs signalés ci-dessous."
+
+#: templates\partials\js_text.html
+msgid "Please enter your username or email, and your password."
+msgstr ""
+"Veuillez saisir votre nom d'utilisateur ou e-mail, et votre mot de passe."
+
+#: templates\403_csrf.html
+msgid "Please try again"
+msgstr "Veuillez réessayer"
+
+#: templates\properties\detail.html
+msgid ""
+"Preview only. This listing is <strong>%(status)s</strong> and not visible to"
+" the public."
+msgstr ""
+"Aperçu uniquement. Cette annonce est <strong>%(status)s</strong> et n'est "
+"pas visible du public."
+
+#: templates\properties\detail.html
+msgid "Previous photo"
+msgstr "Photo précédente"
+
+#: templates\pages\help.html
+msgid "Privacy"
+msgstr "Confidentialité"
+
+#: templates\pages\home.html
+msgid "Professional agents"
+msgstr "Agents professionnels"
+
+#: templates\partials\footer.html templates\partials\js_text.html
+#: templates\properties\detail.html
+msgid "Properties"
+msgstr "Biens"
+
+#: templates\pages\home.html
+msgid "Properties our team recommends seeing now."
+msgstr "Les biens que notre équipe recommande de voir maintenant."
+
+#: templates\properties\detail.html
+msgid "Property details"
+msgstr "Détails du bien"
+
+#: templates\partials\navbar.html
+msgid "Property owner?"
+msgstr "Propriétaire ?"
+
+#: templates\pages\help.html
+msgid "Property owners"
+msgstr "Propriétaires"
+
+#: templates\pages\help.html
+msgid "Property owners: list your property"
+msgstr "Propriétaires : publiez votre bien"
+
+#: templates\properties\submit_done.html
+msgid "Property submitted"
+msgstr "Bien envoyé"
+
+#: templates\properties\detail.html
+msgid "Property type:"
+msgstr "Type de bien :"
+
+#: templates\properties\detail.html
+msgid "Publish"
+msgstr "Publier"
+
+#: templates\properties\detail.html
+msgid "Questions for the agent"
+msgstr "Questions pour l'agent"
+
+#: templates\properties\submit.html
+msgid "Questions? WhatsApp us"
+msgstr "Des questions ? Écrivez-nous sur WhatsApp"
+
+#: templates\partials\my_messages.html
+msgid "Quick questions"
+msgstr "Questions rapides"
+
+#: templates\pages\contact.html
+msgid "Quick questions on WhatsApp"
+msgstr "Questions rapides sur WhatsApp"
+
+#: templates\base.html
+msgid "Real Estate in Rwanda"
+msgstr "Immobilier au Rwanda"
+
+#: templates\properties\detail.html
+msgid "Real estate agent"
+msgstr "Agent immobilier"
+
+#: templates\blog\list.html
+msgid "Real estate news & advice"
+msgstr "Actualités & conseils immobiliers"
+
+#: templates\blog\detail.html
+msgid "Recent articles"
+msgstr "Articles récents"
+
+#: templates\properties\list.html
+msgid "Recommended (hot deals first)"
+msgstr "Recommandés (bonnes affaires d'abord)"
+
+#: templates\properties\detail.html
+msgid "Ref: %(ref)s · %(n)s view"
+msgid_plural "Ref: %(ref)s · %(n)s views"
+msgstr[0] "Réf. : %(ref)s · %(n)s vue"
+msgstr[1] "Réf. : %(ref)s · %(n)s vues"
+
+#: templates\partials\navbar.html
+msgid "Rent"
+msgstr "Louer"
+
+#: templates\pages\help.html templates\pages\report_problem.html
+#: templates\partials\footer.html
+msgid "Report a problem"
+msgstr "Signaler un problème"
+
+#: templates\pages\report_problem.html templates\properties\detail.html
+msgid "Report this listing"
+msgstr "Signaler cette annonce"
+
+#: templates\pages\home.html
+msgid "Request a viewing and get confirmation from the agent."
+msgstr "Demandez une visite et recevez la confirmation de l'agent."
+
+#: templates\pages\home.html
+msgid "Rwanda's property marketplace"
+msgstr "La plateforme immobilière du Rwanda"
+
+#: templates\partials\js_text.html templates\partials\property_card.html
+#: templates\properties\detail.html
+msgid "Save"
+msgstr "Enregistrer"
+
+#: templates\partials\property_card.html
+msgid "Save %(title)s"
+msgstr "Enregistrer %(title)s"
+
+#: templates\partials\js_text.html templates\properties\detail.html
+msgid "Saved"
+msgstr "Enregistré"
+
+#: templates\favorites\list.html templates\partials\navbar.html
+msgid "Saved properties"
+msgstr "Biens enregistrés"
+
+#: templates\pages\help.html
+msgid ""
+"Saved properties and conversations are linked to your phone or computer, not"
+" to an account."
+msgstr ""
+"Les biens enregistrés et les conversations sont liés à votre téléphone ou "
+"ordinateur, pas à un compte."
+
+#: templates\base.html
+msgid "Scroll down and tap <strong>Add to Home Screen</strong>."
+msgstr "Faites défiler et touchez <strong>Sur l'écran d'accueil</strong>."
+
+#: templates\pages\home.html templates\partials\navbar.html
+#: templates\properties\list.html
+msgid "Search"
+msgstr "Rechercher"
+
+#: templates\partials\navbar.html
+msgid "Search a house, apartment, plot or place, e.g. house Kimironko"
+msgstr ""
+"Cherchez une maison, un appartement, une parcelle ou un lieu, ex. maison "
+"Kimironko"
+
+#: templates\partials\navbar.html
+msgid "Search properties"
+msgstr "Rechercher des biens"
+
+#: templates\properties\detail.html
+msgid "Sector / area:"
+msgstr "Secteur / quartier :"
+
+#: templates\pages\home.html
+msgid "See all hot deals"
+msgstr "Voir toutes les bonnes affaires"
+
+#: templates\partials\js_text.html
+msgid "See all {n} results for “{q}”"
+msgstr "Voir les {n} résultats pour « {q} »"
+
+#: templates\pages\get_app.html
+msgid "See how to install"
+msgstr "Voir comment installer"
+
+#: templates\base.html
+msgid "See it"
+msgstr "Voir"
+
+#: templates\properties\detail.html
+msgid "See similar properties"
+msgstr "Voir des biens similaires"
+
+#: templates\partials\js_text.html
+msgid "See {n} result for “{q}”"
+msgstr "Voir {n} résultat pour « {q} »"
+
+#: templates\partials\navbar.html
+msgid "Sell or rent with us."
+msgstr "Vendez ou louez avec nous."
+
+#: templates\partials\navbar.html
+msgid ""
+"Sell or rent your house, apartment, plot, land or commercial property with "
+"us. No account needed."
+msgstr ""
+"Vendez ou louez votre maison, appartement, parcelle, terrain ou bien "
+"commercial avec nous. Aucun compte nécessaire."
+
+#: templates\inquiries\conversations.html templates\partials\my_messages.html
+msgid "Send"
+msgstr "Envoyer"
+
+#: templates\properties\submit.html
+msgid "Send my property for listing"
+msgstr "Envoyer mon bien pour publication"
+
+#: templates\pages\report_problem.html
+msgid "Send report"
+msgstr "Envoyer le signalement"
+
+#: templates\partials\js_text.html
+msgid "Sent. The agent will reply here. You can also use WhatsApp below."
+msgstr ""
+"Envoyé. L'agent répondra ici. Vous pouvez aussi utiliser WhatsApp ci-"
+"dessous."
+
+#: templates\partials\property_card.html
+msgid "Share"
+msgstr "Partager"
+
+#: templates\partials\property_card.html
+msgid "Share %(title)s"
+msgstr "Partager %(title)s"
+
+#: templates\partials\js_text.html
+msgid "Show password"
+msgstr "Afficher le mot de passe"
+
+#: templates\partials\footer.html
+msgid "Sign In"
+msgstr "Connexion"
+
+#: templates\partials\js_text.html
+msgid "Sign in failed. Please try again."
+msgstr "Échec de la connexion. Veuillez réessayer."
+
+#: templates\partials\js_text.html
+msgid "Signing in…"
+msgstr "Connexion…"
+
+#: templates\properties\detail.html
+msgid "Similar properties"
+msgstr "Biens similaires"
+
+#: templates\properties\detail.html
+msgid "Similar properties may still be available."
+msgstr "Des biens similaires sont peut-être encore disponibles."
+
+#: templates\properties\detail.html
+msgid "Size"
+msgstr "Surface"
+
+#: templates\400.html
+msgid "Something in this request was not valid. Please go back and try again."
+msgstr ""
+"Un élément de cette requête n'était pas valide. Revenez en arrière et "
+"réessayez."
+
+#: templates\pages\help.html
+msgid ""
+"Something looks wrong (a fake listing, a request for money, wrong "
+"information)? Use <strong>Report this listing</strong> on the property page,"
+" or <a href=\"%(report_url)s\">Report a problem</a>."
+msgstr ""
+"Quelque chose semble anormal (fausse annonce, demande d'argent, informations"
+" erronées) ? Utilisez <strong>Signaler cette annonce</strong> sur la page du"
+" bien, ou <a href=\"%(report_url)s\">Signaler un problème</a>."
+
+#: templates\partials\js_text.html
+msgid "Something went wrong. Please try again."
+msgstr "Une erreur s'est produite. Veuillez réessayer."
+
+#: templates\properties\detail.html
+msgid "Status:"
+msgstr "État :"
+
+#: templates\pages\help.html
+msgid "Staying safe"
+msgstr "Rester prudent"
+
+#: templates\properties\submit_done.html
+msgid "Submit another property"
+msgstr "Envoyer un autre bien"
+
+#: templates\pages\home.html
+msgid "Submit the first one."
+msgstr "Publiez le premier."
+
+#: templates\pages\home.html templates\partials\navbar.html
+msgid "Submit your property"
+msgstr "Publiez votre bien"
+
+#: templates\partials\footer.html templates\properties\submit.html
+#: templates\properties\submit_choose.html
+msgid "Submit your property (owners)"
+msgstr "Publiez votre bien (propriétaires)"
+
+#: templates\pages\home.html
+msgid ""
+"Submit your property in 5 minutes. Our agents verify it and advertise it for"
+" you."
+msgstr ""
+"Publiez votre bien en 5 minutes. Nos agents le vérifient et en font la "
+"publicité pour vous."
+
+#: templates\properties\status.html
+msgid "Submitted"
+msgstr "Envoyé le"
+
+#: templates\pages\contact.html
+msgid "Support"
+msgstr "Assistance"
+
+#: templates\base.html
+msgid "Tap <strong>Add</strong>. The app appears on your home screen."
+msgstr ""
+"Touchez <strong>Ajouter</strong>. L'application apparaît sur votre écran "
+"d'accueil."
+
+#: templates\pages\help.html
+msgid ""
+"Tap <strong>Get the app</strong> at the top of the website, then "
+"<strong>Download the app</strong>."
+msgstr ""
+"Touchez <strong>Obtenir l'appli</strong> en haut du site, puis "
+"<strong>Télécharger l'application</strong>."
+
+#: templates\pages\get_app.html
+msgid ""
+"Tap <strong>Install app</strong> (or <strong>Add to Home screen</strong>), "
+"then <strong>Install</strong>."
+msgstr ""
+"Touchez <strong>Installer l'appli</strong> (ou <strong>Ajouter à l'écran "
+"d'accueil</strong>), puis <strong>Installer</strong>."
+
+#: templates\base.html
+msgid ""
+"Tap <strong>Install app</strong> (or <strong>Add to Home screen</strong>)."
+msgstr ""
+"Touchez <strong>Installer l'appli</strong> (ou <strong>Ajouter à l'écran "
+"d'accueil</strong>)."
+
+#: templates\pages\help.html
+msgid "Tap <strong>Install</strong>, then <strong>Open</strong>."
+msgstr "Touchez <strong>Installer</strong>, puis <strong>Ouvrir</strong>."
+
+#: templates\base.html
+msgid "Tap <strong>Install</strong>. The app appears on your home screen."
+msgstr ""
+"Touchez <strong>Installer</strong>. L'application apparaît sur votre écran "
+"d'accueil."
+
+#: templates\pages\help.html
+msgid ""
+"Tap <strong>Share</strong>, then <strong>Add to Home Screen</strong>, then "
+"<strong>Add</strong>."
+msgstr ""
+"Touchez <strong>Partager</strong>, puis <strong>Sur l'écran "
+"d'accueil</strong>, puis <strong>Ajouter</strong>."
+
+#: templates\pages\help.html
+msgid ""
+"Tap <strong>Submit your property</strong>, choose the type and whether it is"
+" for sale or rent, then add the details and photos. No account needed."
+msgstr ""
+"Touchez <strong>Publiez votre bien</strong>, choisissez le type et s'il est "
+"à vendre ou à louer, puis ajoutez les détails et les photos. Aucun compte "
+"nécessaire."
+
+#: templates\base.html
+msgid "Tap the <strong>Share</strong> button at the bottom of Safari."
+msgstr "Touchez le bouton <strong>Partager</strong> en bas de Safari."
+
+#: templates\base.html templates\pages\get_app.html
+msgid "Tap the <strong>⋮</strong> menu at the top right of Chrome."
+msgstr "Touchez le menu <strong>⋮</strong> en haut à droite de Chrome."
+
+#: templates\favorites\list.html
+msgid "Tap the heart on any property to save it here."
+msgstr "Touchez le cœur d'un bien pour l'enregistrer ici."
+
+#: templates\pages\help.html
+msgid ""
+"Tap the heart to save a property. Saved properties stay on your phone or "
+"computer; no account needed."
+msgstr ""
+"Touchez le cœur pour enregistrer un bien. Les biens enregistrés restent sur "
+"votre téléphone ou ordinateur ; aucun compte nécessaire."
+
+#: templates\properties\submit.html
+msgid "Tell us about your property"
+msgstr "Parlez-nous de votre bien"
+
+#: templates\pages\report_problem.html
+msgid "Tell us what went wrong"
+msgstr "Dites-nous ce qui ne va pas"
+
+#: templates\properties\submit_done.html
+msgid "Thank you!"
+msgstr "Merci !"
+
+#: templates\pages\get_app.html
+msgid ""
+"The Android download will be available here very soon. Meanwhile you can "
+"install the app straight from Chrome:"
+msgstr ""
+"Le téléchargement Android sera bientôt disponible ici. En attendant, vous "
+"pouvez installer l'application directement depuis Chrome :"
+
+#: templates\pages\help.html
+msgid ""
+"The agent's reply appears in <strong>Agent replies</strong> (the round "
+"button at the bottom right). A red number shows when you have a new reply."
+msgstr ""
+"La réponse de l'agent apparaît dans <strong>Réponses de l'agent</strong> (le"
+" bouton rond en bas à droite). Un chiffre rouge s'affiche quand vous avez "
+"une nouvelle réponse."
+
+#: templates\404.html
+msgid ""
+"The page or property you're looking for doesn't exist or is no longer "
+"listed."
+msgstr ""
+"La page ou le bien que vous cherchez n'existe pas ou n'est plus publié."
+
+#: templates\inquiries\conversations.html
+msgid "This conversation is closed."
+msgstr "Cette conversation est fermée."
+
+#: templates\403_csrf.html
+msgid ""
+"This page was open too long or your browser blocked cookies, so the form "
+"could not be sent safely."
+msgstr ""
+"Cette page est restée ouverte trop longtemps ou votre navigateur a bloqué "
+"les cookies : le formulaire n'a pas pu être envoyé en sécurité."
+
+#: templates\properties\detail.html
+msgid "This property is no longer available"
+msgstr "Ce bien n'est plus disponible"
+
+#: templates\partials\property_card.html templates\properties\detail.html
+msgid "Trending"
+msgstr "Tendance"
+
+#: templates\pages\home.html
+msgid "Trending now"
+msgstr "Tendances du moment"
+
+#: templates\offline.html
+msgid "Try again"
+msgstr "Réessayer"
+
+#: templates\properties\list.html
+msgid "Try widening the price range or removing some filters."
+msgstr "Essayez d'élargir la fourchette de prix ou de retirer des filtres."
+
+#: templates\pages\home.html templates\properties\list.html
+msgid "Type"
+msgstr "Type"
+
+#: templates\pages\help.html
+msgid ""
+"Type a place or a kind of property in the search bar (for example <em>house "
+"Kimironko</em>), or use the filters: location, type, buy or rent, price and "
+"bedrooms."
+msgstr ""
+"Tapez un lieu ou un type de bien dans la barre de recherche (par exemple "
+"<em>maison Kimironko</em>), ou utilisez les filtres : emplacement, type, "
+"achat ou location, prix et chambres."
+
+#: templates\partials\my_messages.html
+msgid "Type your message…"
+msgstr "Tapez votre message…"
+
+#: templates\properties\status.html
+msgid "Under review"
+msgstr "En cours d'examen"
+
+#: templates\pages\about.html
+msgid "Verified"
+msgstr "Vérifié"
+
+#: templates\pages\home.html
+msgid "Verified listings"
+msgstr "Annonces vérifiées"
+
+#: templates\pages\home.html
+msgid "View all"
+msgstr "Tout voir"
+
+#: templates\inquiries\conversations.html
+msgid "View listing"
+msgstr "Voir l'annonce"
+
+#: templates\properties\detail.html
+msgid "View photos full screen"
+msgstr "Voir les photos en plein écran"
+
+#: templates\properties\status.html
+msgid "View your listing"
+msgstr "Voir votre annonce"
+
+#: templates\properties\status.html
+msgid "Views"
+msgstr "Vues"
+
+#: templates\pages\about.html
+msgid "Vision"
+msgstr "Vision"
+
+#: templates\inquiries\conversations.html
+msgid "Waiting for the agent's reply. They may also answer you on WhatsApp."
+msgstr ""
+"En attente de la réponse de l'agent. Il peut aussi vous répondre sur "
+"WhatsApp."
+
+#: templates\pages\about.html
+msgid ""
+"We bring property owners, professional agents and clients together on one "
+"platform, with verified listings, online viewing requests and transparent "
+"communication."
+msgstr ""
+"Nous réunissons propriétaires, agents professionnels et clients sur une "
+"seule plateforme, avec des annonces vérifiées, des demandes de visite en "
+"ligne et une communication transparente."
+
+#: templates\pages\help.html
+msgid "We list houses, apartments, plots, land and commercial properties."
+msgstr ""
+"Nous publions des maisons, appartements, parcelles, terrains et biens "
+"commerciaux."
+
+#: templates\pages\home.html
+msgid "What are you looking for?"
+msgstr "Que recherchez-vous ?"
+
+#: templates\properties\submit_choose.html
+msgid "What kind of property are you submitting?"
+msgstr "Quel type de bien proposez-vous ?"
+
+#: templates\pages\about.html
+msgid "Who we are"
+msgstr "Qui sommes-nous"
+
+#: templates\pages\home.html
+msgid "Why Theo Property"
+msgstr "Pourquoi Theo Property"
+
+#: templates\properties\detail.html
+msgid "Write my own question"
+msgstr "Écrire ma propre question"
+
+#: templates\partials\my_messages.html
+msgid "Write your name"
+msgstr "Écrivez votre nom"
+
+#: templates\partials\js_text.html
+msgid "Write your name, then press Send."
+msgstr "Écrivez votre nom, puis appuyez sur Envoyer."
+
+#: templates\properties\detail.html
+msgid "Year built:"
+msgstr "Année de construction :"
+
+#: templates\properties\detail.html
+msgid "Yes"
+msgstr "Oui"
+
+#: templates\offline.html
+msgid "You are offline"
+msgstr "Vous êtes hors ligne"
+
+#: templates\inquiries\conversations.html
+msgid "You are signed in as staff. Answer this client from the dashboard."
+msgstr ""
+"Vous êtes connecté en tant que membre de l'équipe. Répondez à ce client "
+"depuis le tableau de bord."
+
+#: templates\partials\my_messages.html
+msgid "You are signed in as staff. Tap a client to answer in the dashboard."
+msgstr ""
+"Vous êtes connecté en tant que membre de l'équipe. Touchez un client pour "
+"lui répondre dans le tableau de bord."
+
+#: templates\pages\help.html
+msgid ""
+"You can also <strong>call</strong> the agent or chat on "
+"<strong>WhatsApp</strong> with the buttons on the property page."
+msgstr ""
+"Vous pouvez aussi <strong>appeler</strong> l'agent ou discuter sur "
+"<strong>WhatsApp</strong> avec les boutons de la page du bien."
+
+#: templates\403.html
+msgid "You don't have permission to view this page."
+msgstr "Vous n'avez pas l'autorisation de voir cette page."
+
+#: templates\pages\help.html
+msgid ""
+"You get a <strong>reference number</strong>: keep it to <a "
+"href=\"%(status_url)s\">check your listing's status</a>."
+msgstr ""
+"Vous recevez un <strong>numéro de référence</strong> : gardez-le pour <a "
+"href=\"%(status_url)s\">vérifier l'état de votre annonce</a>."
+
+#: templates\properties\submit.html
+msgid "Your contact details"
+msgstr "Vos coordonnées"
+
+#: templates\inquiries\conversations.html
+msgid "Your conversations"
+msgstr "Vos conversations"
+
+#: templates\pages\help.html
+msgid ""
+"Your conversations open on the <strong>same phone or computer</strong> you "
+"used to send them. Use that device to read replies and continue."
+msgstr ""
+"Vos conversations s'ouvrent sur le <strong>même téléphone ou "
+"ordinateur</strong> que celui utilisé pour les envoyer. Utilisez cet "
+"appareil pour lire les réponses et continuer."
+
+#: templates\partials\my_messages.html
+msgid "Your conversations with our agents"
+msgstr "Vos conversations avec nos agents"
+
+#: templates\partials\my_messages.html
+msgid "Your message"
+msgstr "Votre message"
+
+#: templates\partials\js_text.html
+msgid "Your message was not sent. Please check the form."
+msgstr "Votre message n'a pas été envoyé. Veuillez vérifier le formulaire."
+
+#: templates\pages\help.html
+msgid ""
+"Your messages are private: only you and the agent (and our administrators) "
+"can read them."
+msgstr ""
+"Vos messages sont privés : seuls vous et l'agent (et nos administrateurs) "
+"pouvez les lire."
+
+#: templates\partials\my_messages.html
+msgid "Your name"
+msgstr "Votre nom"
+
+#: templates\pages\help.html
+msgid ""
+"Your name and phone number are only seen by our team. Clients contact the "
+"agent."
+msgstr ""
+"Votre nom et votre numéro ne sont vus que par notre équipe. Les clients "
+"contactent l'agent."
+
+#: templates\properties\submit_done.html
+msgid ""
+"Your property has been submitted. An agent will call you shortly to verify "
+"the details."
+msgstr ""
+"Votre bien a été envoyé. Un agent vous appellera bientôt pour vérifier les "
+"détails."
+
+#: templates\properties\submit_done.html
+msgid "Your reference number"
+msgstr "Votre numéro de référence"
+
+#: templates\inquiries\conversations.html
+msgid "Your reply"
+msgstr "Votre réponse"
+
+#: templates\pages\home.html
+msgid "e.g. Kicukiro, Kimihurura"
+msgstr "ex. Kicukiro, Kimihurura"
+
+#: templates\pages\get_app.html
+msgid "iPhone or computer?"
+msgstr "iPhone ou ordinateur ?"
+
+#: templates\dashboard\properties\_field.html
+msgid "optional"
+msgstr "facultatif"
+
+#: templates\partials\js_text.html
+msgid "{n} listing"
+msgstr "{n} annonce"
+
+#: templates\partials\js_text.html
+msgid "{n} listings"
+msgstr "{n} annonces"
+
+#: properties\models.py
+msgid "Air conditioning"
+msgstr "Climatisation"
+
+#: properties\models.py
+msgid "Apartments"
+msgstr "Appartements"
+
+#: properties\models.py
+msgid "Backup generator"
+msgstr "Groupe électrogène"
+
+#: properties\models.py
+msgid "Balcony"
+msgstr "Balcon"
+
+#: properties\models.py
+msgid "CCTV"
+msgstr "Vidéosurveillance"
+
+#: properties\models.py
+msgid "Electricity"
+msgstr "Électricité"
+
+#: properties\models.py
+msgid "Elevator"
+msgstr "Ascenseur"
+
+#: properties\models.py
+msgid "Ensure this value is greater than or equal to %(limit_value)s."
+msgstr ""
+"Assurez-vous que cette valeur est supérieure ou égale à %(limit_value)s."
+
+#: properties\models.py
+msgid "Ensure this value is less than or equal to %(limit_value)s."
+msgstr ""
+"Assurez-vous que cette valeur est inférieure ou égale à %(limit_value)s."
+
+#: properties\models.py
+msgid "Enter a number."
+msgstr "Saisissez un nombre."
+
+#: properties\models.py
+msgid "Enter a valid email address."
+msgstr "Saisissez une adresse e-mail valide."
+
+#: properties\models.py
+msgid "Enter a whole number."
+msgstr "Saisissez un nombre entier."
+
+#: properties\models.py
+msgid "Fence & gate"
+msgstr "Clôture & portail"
+
+#: properties\models.py
+msgid "Garden"
+msgstr "Jardin"
+
+#: properties\models.py
+msgid "Generator"
+msgstr "Groupe électrogène"
+
+#: properties\models.py
+msgid "Gym"
+msgstr "Salle de sport"
+
+#: properties\models.py
+msgid "Internet"
+msgstr "Internet"
+
+#: properties\models.py
+msgid "Land & Plots"
+msgstr "Terrains & parcelles"
+
+#: properties\models.py
+msgid "Luxury"
+msgstr "Luxe"
+
+#: properties\models.py
+msgid "No file was submitted. Check the encoding type on the form."
+msgstr "Aucun fichier n'a été envoyé."
+
+#: properties\models.py
+msgid "Offices"
+msgstr "Bureaux"
+
+#: properties\models.py
+msgid "Residential"
+msgstr "Résidentiel"
+
+#: properties\models.py
+msgid "Road access"
+msgstr "Accès routier"
+
+#: properties\models.py
+msgid "Rooftop terrace"
+msgstr "Toit-terrasse"
+
+#: properties\models.py
+msgid "Security"
+msgstr "Sécurité"
+
+#: properties\models.py
+msgid "Security guard"
+msgstr "Gardien"
+
+#: properties\models.py
+msgid ""
+"Select a valid choice. That choice is not one of the available choices."
+msgstr ""
+"Sélectionnez un choix valide. Ce choix ne fait pas partie de ceux "
+"disponibles."
+
+#: properties\models.py
+msgid "Servant quarter"
+msgstr "Logement du personnel"
+
+#: properties\models.py
+msgid "Servant quarters"
+msgstr "Logement du personnel"
+
+#: properties\models.py
+msgid "Solar power"
+msgstr "Énergie solaire"
+
+#: properties\models.py
+msgid "Solar water heater"
+msgstr "Chauffe-eau solaire"
+
+#: properties\models.py
+msgid "Staff quarters"
+msgstr "Logement du personnel"
+
+#: properties\models.py
+msgid "Swimming pool"
+msgstr "Piscine"
+
+#: properties\models.py
+msgid "The submitted file is empty."
+msgstr "Le fichier envoyé est vide."
+
+#: properties\models.py
+msgid "This field is required."
+msgstr "Ce champ est obligatoire."
+
+#: properties\models.py
+msgid "Title deed"
+msgstr "Titre de propriété"
+
+#: properties\models.py
+msgid ""
+"Upload a valid image. The file you uploaded was either not an image or a "
+"corrupted image."
+msgstr ""
+"Envoyez une image valide. Le fichier envoyé n'était pas une image ou était "
+"corrompu."
+
+#: properties\models.py
+msgid "Water"
+msgstr "Eau"
+
+#: properties\models.py
+msgid "Water connection"
+msgstr "Raccordement à l'eau"
+
+#: properties\models.py
+msgid "Water tank"
+msgstr "Citerne d'eau"
+
+#: properties\models.py
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: properties\models.py
+msgid "day"
+msgstr "jour"
+
+#: properties\models.py
+msgid "month"
+msgstr "mois"
+
+#: properties\models.py
+msgid "night"
+msgstr "nuit"
+
+#: properties\models.py
+msgid "week"
+msgstr "semaine"
+
+#: properties\models.py
+msgid "year"
+msgstr "an"
+
+#: templates\base.html
+msgid "Answer to your report"
+msgstr "Réponse à votre signalement"
+
+#: dashboard\insights.py
+msgid ""
+"Thank you. Your report was sent to our administrators. Their answer will "
+"appear at the bottom of the website on this device (and by email if you gave"
+" one)."
+msgstr ""
+"Merci. Votre signalement a été envoyé à nos administrateurs. Leur réponse "
+"apparaîtra en bas du site sur cet appareil (et par e-mail si vous en avez "
+"donné un)."
+
+#: templates\base.html
+msgid "What you reported"
+msgstr "Ce que vous avez signalé"
+
+#: dashboard\insights.py
+msgid "Your email (optional: to receive our answer by email)"
+msgstr "Votre e-mail (facultatif : pour recevoir notre réponse par e-mail)"
+
+#: templates\partials\navbar.html
+msgid "Get app"
+msgstr "Appli"
+
+#~ msgid "Phone or email (optional, if you want an answer)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Thank you. Your report was sent to our administrators, who will look into "
+#~ "it."
+#~ msgstr ""

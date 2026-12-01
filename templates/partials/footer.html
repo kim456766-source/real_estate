@@ -1,4 +1,4 @@
-{% load static %}<footer class="tp-footer pt-5 pb-4 mt-5">
+{% load static i18n %}<footer class="tp-footer pt-5 pb-4 mt-5">
   <div class="container">
     <div class="row g-4">
       <div class="col-lg-4">
@@ -14,30 +14,31 @@
           {% if site.x_twitter %}<a href="{{ site.x_twitter }}" target="_blank" rel="noopener" aria-label="X" title="X"><i class="fa-brands fa-x-twitter"></i></a>{% endif %}
           <a href="https://wa.me/{{ site.whatsapp }}" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
         </div>
+        <div class="mt-3">{% include "partials/language_menu.html" with button_class="btn-outline-light btn-sm" dropdown_class="dropdown-menu-start" %}</div>
       </div>
       <div class="col-6 col-lg-2">
-        <h6>Properties</h6>
+        <h6>{% translate "Properties" %}</h6>
         <ul class="list-unstyled small d-grid gap-2">
-          <li><a href="{% url 'properties:buy' %}">For sale</a></li>
-          <li><a href="{% url 'properties:rent' %}">For rent</a></li>
-          <li><a href="{% url 'properties:land' %}">Land</a></li>
-          <li><a href="{% url 'properties:commercial' %}">Commercial</a></li>
+          <li><a href="{% url 'properties:buy' %}">{% translate "For sale" %}</a></li>
+          <li><a href="{% url 'properties:rent' %}">{% translate "For rent" %}</a></li>
+          <li><a href="{% url 'properties:land' %}">{% translate "Land" %}</a></li>
+          <li><a href="{% url 'properties:commercial' %}">{% translate "Commercial" %}</a></li>
         </ul>
       </div>
       <div class="col-6 col-lg-2">
-        <h6>Company</h6>
+        <h6>{% translate "Company" %}</h6>
         <ul class="list-unstyled small d-grid gap-2">
-          <li><a href="{% url 'pages:about' %}">About us</a></li>
-          <li><a href="{% url 'blog:list' %}">Blog &amp; news</a></li>
-          <li><a href="{% url 'pages:contact' %}">Contact</a></li>
-          <li><a href="{% url 'properties:submit' %}">Submit your property (owners)</a></li>
-          <li><a href="{% url 'properties:status' %}">Check listing status</a></li>
-          <li><a href="{% url 'pages:help' %}"><i class="fa-regular fa-circle-question me-1"></i>Help &amp; safety tips</a></li>
-          <li><a href="{% url 'report_problem' %}"><i class="fa-regular fa-flag me-1"></i>Report a problem</a></li>
+          <li><a href="{% url 'pages:about' %}">{% translate "About us" %}</a></li>
+          <li><a href="{% url 'blog:list' %}">{% translate "Blog & news" %}</a></li>
+          <li><a href="{% url 'pages:contact' %}">{% translate "Contact" %}</a></li>
+          <li><a href="{% url 'properties:submit' %}">{% translate "Submit your property (owners)" %}</a></li>
+          <li><a href="{% url 'properties:status' %}">{% translate "Check listing status" %}</a></li>
+          <li><a href="{% url 'pages:help' %}"><i class="fa-regular fa-circle-question me-1"></i>{% translate "Help & safety tips" %}</a></li>
+          <li><a href="{% url 'report_problem' %}"><i class="fa-regular fa-flag me-1"></i>{% translate "Report a problem" %}</a></li>
         </ul>
       </div>
       <div class="col-lg-4">
-        <h6>Contact</h6>
+        <h6>{% translate "Contact" %}</h6>
         <ul class="list-unstyled small d-grid gap-2">
           <li><i class="fa-solid fa-location-dot text-yellow me-2"></i>{{ site.address }}</li>
           <li><i class="fa-solid fa-phone text-yellow me-2"></i><a href="tel:+{{ site.whatsapp }}">{{ site.phone }}</a></li>
@@ -47,8 +48,8 @@
     </div>
     <hr class="border-secondary my-4">
     <div class="d-flex flex-wrap justify-content-between small">
-      <span>&copy; {% now "Y" %} {{ site.site_name }}. All rights reserved.</span>
-      <span>Made in Kigali, Rwanda · {% if user.is_authenticated %}<a href="{% url 'accounts:after_login' %}">My account</a>{% else %}<a href="{% url 'accounts:login' %}" {% if request.resolver_match.view_name != "accounts:login" %}data-bs-toggle="modal" data-bs-target="#signInModal"{% endif %}>Sign In</a>{% endif %}</span>
+      <span>&copy; {% now "Y" %} {{ site.site_name }}. {% translate "All rights reserved." %}</span>
+      <span>{% translate "Made in Kigali, Rwanda" %} · {% if user.is_authenticated %}<a href="{% url 'accounts:after_login' %}">{% translate "My account" %}</a>{% else %}<a href="{% url 'accounts:login' %}" {% if request.resolver_match.view_name != "accounts:login" %}data-bs-toggle="modal" data-bs-target="#signInModal"{% endif %}>{% translate "Sign In" %}</a>{% endif %}</span>
     </div>
   </div>
 </footer>

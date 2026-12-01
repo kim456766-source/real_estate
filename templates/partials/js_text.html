@@ -1,0 +1,35 @@
+{% load i18n %}{% comment %}Text used by main.js, in the visitor's language. In the script: T("key", {n: 3}).
+{n}, {q} and {agent} are replaced by the script.{% endcomment %}
+<script>window.TP_TEXT = {
+  "photo_missing": "{% translate 'Photo not available' as t %}{{ t|escapejs }}",
+  "link_copied": "{% translate 'Link copied' as t %}{{ t|escapejs }}",
+  "copy_link": "{% translate 'Copy this link:' as t %}{{ t|escapejs }}",
+  "show_password": "{% translate 'Show password' as t %}{{ t|escapejs }}",
+  "hide_password": "{% translate 'Hide password' as t %}{{ t|escapejs }}",
+  "enter_login": "{% translate 'Please enter your username or email, and your password.' as t %}{{ t|escapejs }}",
+  "signing_in": "{% translate 'Signing in…' as t %}{{ t|escapejs }}",
+  "sign_in_failed": "{% translate 'Sign in failed. Please try again.' as t %}{{ t|escapejs }}",
+  "connection": "{% translate 'Connection problem. Please check your internet and try again.' as t %}{{ t|escapejs }}",
+  "places": "{% translate 'Places' as t %}{{ t|escapejs }}",
+  "properties": "{% translate 'Properties' as t %}{{ t|escapejs }}",
+  "listing_one": "{% translate '{n} listing' as t %}{{ t|escapejs }}",
+  "listing_many": "{% translate '{n} listings' as t %}{{ t|escapejs }}",
+  "see_all_one": "{% translate 'See {n} result for “{q}”' as t %}{{ t|escapejs }}",
+  "see_all_many": "{% translate 'See all {n} results for “{q}”' as t %}{{ t|escapejs }}",
+  "no_match": "{% translate 'No properties match “{q}”. Try a place (e.g. Kicukiro) or a type (house, plot).' as t %}{{ t|escapejs }}",
+  "saved": "{% translate 'Saved' as t %}{{ t|escapejs }}",
+  "save": "{% translate 'Save' as t %}{{ t|escapejs }}",
+  "sent_wait": "{% translate 'Sent. The agent will reply here. You can also use WhatsApp below.' as t %}{{ t|escapejs }}",
+  "name_first": "{% translate 'Write your name, then press Send.' as t %}{{ t|escapejs }}",
+  "name_needed": "{% translate 'Please write your name, so the agent knows who is asking.' as t %}{{ t|escapejs }}",
+  "write_message": "{% translate 'Please write a message.' as t %}{{ t|escapejs }}",
+  "went_wrong": "{% translate 'Something went wrong. Please try again.' as t %}{{ t|escapejs }}",
+  "not_sent": "{% translate 'Could not send. Please try again.' as t %}{{ t|escapejs }}",
+  "form_check": "{% translate 'Your message was not sent. Please check the form.' as t %}{{ t|escapejs }}",
+  "new_reply": "{% translate 'New reply from the agent. Tap Agent replies to read it.' as t %}{{ t|escapejs }}"
+};
+window.T = function (key, vars) {
+  let s = (window.TP_TEXT || {})[key] || key;
+  Object.keys(vars || {}).forEach(k => { s = s.split("{" + k + "}").join(vars[k]); });
+  return s;
+};</script>

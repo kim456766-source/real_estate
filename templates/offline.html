@@ -1,9 +1,9 @@
-{% load static %}<!doctype html>
-<html lang="en">
+{% load static i18n %}{% get_current_language as LANG %}<!doctype html>
+<html lang="{{ LANG }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>No internet | {{ site.site_name }}</title>
+  <title>{% translate "No internet" %} | {{ site.site_name }}</title>
   <meta name="theme-color" content="#146c43">
   <style>
     body { font-family: Inter, system-ui, sans-serif; margin: 0; min-height: 100vh; display: flex; align-items: center;
@@ -17,9 +17,9 @@
 <body>
   <div class="card">
     <img src="{% static 'img/app-icon-192.png' %}" alt="" width="80" height="80" style="border-radius:18px">
-    <h1>You are offline</h1>
-    <p>Check your mobile data or Wi-Fi, then try again. Your saved properties and conversations are still there.</p>
-    <button type="button" onclick="location.reload()">Try again</button>
+    <h1>{% translate "You are offline" %}</h1>
+    <p>{% translate "Check your mobile data or Wi-Fi, then try again. Your saved properties and conversations are still there." %}</p>
+    <button type="button" onclick="location.reload()">{% translate "Try again" %}</button>
   </div>
 </body>
 </html>

@@ -1,29 +1,30 @@
 {% extends "base.html" %}
-{% block title %}Contact us | {{ site.site_name }}{% endblock %}
+{% load i18n %}
+{% block title %}{% translate "Contact us" %} | {{ site.site_name }}{% endblock %}
 {% block content %}
 <div class="page-header"><div class="container">
-  <div class="eyebrow">Support</div>
-  <h1 class="mb-1">How can we help?</h1>
-  <p class="text-muted mb-0">Chat with us on WhatsApp or give us a call. Questions about using the site? See <a href="{% url 'pages:help' %}">Help</a>.</p>
+  <div class="eyebrow">{% translate "Support" %}</div>
+  <h1 class="mb-1">{% translate "How can we help?" %}</h1>
+  <p class="text-muted mb-0">{% translate "Chat with us on WhatsApp or give us a call." %} <a href="{% url 'pages:help' %}">{% translate "Help & safety tips" %}</a></p>
 </div></div>
 
 <div class="container py-5">
   <div class="row g-3 justify-content-center mb-5">
     <div class="col-md-6 col-lg-5">
       <a class="support-card support-whatsapp" target="_blank" rel="noopener"
-         href="https://wa.me/{{ site.whatsapp }}?text={{ 'Hello Theo Property, I need help with '|urlencode }}">
+         href="https://wa.me/{{ site.whatsapp }}?text={% translate 'Hello Theo Property, I need help with ' as wa_hello %}{{ wa_hello|urlencode }}">
         <i class="fa-brands fa-whatsapp"></i>
-        <span class="support-title">Chat on WhatsApp</span>
+        <span class="support-title">{% translate "Chat on WhatsApp" %}</span>
         <span class="support-detail">{{ site.whatsapp_display }}</span>
-        <span class="support-hint">Fastest reply · opens WhatsApp with a message ready to send</span>
+        <span class="support-hint">{% translate "Fastest reply · opens WhatsApp with a message ready to send" %}</span>
       </a>
     </div>
     <div class="col-md-6 col-lg-5">
       <a class="support-card support-call" href="tel:+{{ site.whatsapp }}">
         <i class="fa-solid fa-phone"></i>
-        <span class="support-title">Call us</span>
+        <span class="support-title">{% translate "Call us" %}</span>
         <span class="support-detail">{{ site.phone }}</span>
-        <span class="support-hint">Mon–Sat, 8:00–18:00</span>
+        <span class="support-hint">{% translate "Mon–Sat, 8:00–18:00" %}</span>
       </a>
     </div>
   </div>
@@ -31,7 +32,7 @@
   <div class="row g-4 justify-content-center">
     <div class="col-lg-10">
       <div class="side-card">
-        <h5 class="mb-3">Quick questions on WhatsApp</h5>
+        <h5 class="mb-3">{% translate "Quick questions on WhatsApp" %}</h5>
         <div class="d-flex flex-wrap gap-2">
           {% for topic in whatsapp_topics %}
             <a class="btn btn-outline-success" target="_blank" rel="noopener"
@@ -40,12 +41,12 @@
         </div>
         <hr>
         <div class="row g-3 small">
-          <div class="col-md-6 d-flex gap-3"><i class="fa-solid fa-location-dot fa-lg text-green mt-1"></i><div><strong>Office</strong><br>{{ site.address }}</div></div>
-          <div class="col-md-6 d-flex gap-3"><i class="fa-regular fa-clock fa-lg text-green mt-1"></i><div><strong>Opening hours</strong><br>Monday – Saturday, 8:00 – 18:00</div></div>
+          <div class="col-md-6 d-flex gap-3"><i class="fa-solid fa-location-dot fa-lg text-green mt-1"></i><div><strong>{% translate "Office" %}</strong><br>{{ site.address }}</div></div>
+          <div class="col-md-6 d-flex gap-3"><i class="fa-regular fa-clock fa-lg text-green mt-1"></i><div><strong>{% translate "Opening hours" %}</strong><br>{% translate "Monday – Saturday, 8:00 – 18:00" %}</div></div>
         </div>
         {% if site.facebook or site.instagram or site.tiktok or site.youtube or site.x_twitter %}
         <hr>
-        <div class="small fw-semibold mb-2">Follow us for new properties</div>
+        <div class="small fw-semibold mb-2">{% translate "Follow us for new properties" %}</div>
         <div class="d-flex flex-wrap gap-2">
           {% if site.facebook %}<a href="{{ site.facebook }}" target="_blank" rel="noopener" class="btn btn-outline-primary btn-sm"><i class="fa-brands fa-facebook me-1"></i>Facebook</a>{% endif %}
           {% if site.instagram %}<a href="{{ site.instagram }}" target="_blank" rel="noopener" class="btn btn-outline-primary btn-sm"><i class="fa-brands fa-instagram me-1"></i>Instagram</a>{% endif %}

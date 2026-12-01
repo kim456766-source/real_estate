@@ -1,0 +1,2520 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Theo Property\n"
+"Language: rw\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: config\settings.py
+msgid "English"
+msgstr "Icyongereza"
+
+#: config\settings.py
+msgid "French"
+msgstr "Igifaransa"
+
+#: config\settings.py
+msgid "Kinyarwanda"
+msgstr "Ikinyarwanda"
+
+#: config\settings.py
+msgid "Swahili"
+msgstr "Igiswahili"
+
+#: properties\forms.py
+msgid "Add 1 to 15 clear photos (JPG, PNG or WEBP, any size)."
+msgstr ""
+"Ongeramo amafoto 1 kugeza kuri 15 agaragara neza (JPG, PNG cyangwa WEBP, "
+"ingano iyo ari yo yose)."
+
+#: inquiries\views.py templates\properties\status.html
+msgid "Agent"
+msgstr "Umuhuza"
+
+#: properties\views.py
+msgid "All Properties"
+msgstr "Imitungo yose"
+
+#: dashboard\models.py
+msgid "Already sold or rented"
+msgstr "Byamaze kugurishwa cyangwa gukodeshwa"
+
+#: properties\forms.py templates\properties\detail.html
+msgid "Amenities"
+msgstr "Ibikoresho n'ibyiza byayo"
+
+#: properties\filters.py
+msgid "Any status"
+msgstr "Uko byaba bimeze kose"
+
+#: properties\filters.py
+msgid "Any type"
+msgstr "Ubwoko bwose"
+
+#: properties\forms.py properties\models.py
+msgid "Apartment"
+msgstr "Inzu yo mu igorofa"
+
+#: properties\models.py
+msgid "Approved"
+msgstr "Byemejwe"
+
+#: properties\views.py
+msgid "Are the documents ready?"
+msgstr "Ibyangombwa birateguye?"
+
+#: properties\models.py
+msgid "Available"
+msgstr "Kiraboneka"
+
+#: properties\forms.py templates\properties\detail.html
+msgid "Bathrooms"
+msgstr "Ubwiherero"
+
+#: properties\filters.py
+msgid "Bathrooms (min)"
+msgstr "Ubwiherero (nibura)"
+
+#: properties\forms.py templates\properties\detail.html
+msgid "Bedrooms"
+msgstr "Ibyumba byo kuraramo"
+
+#: properties\filters.py
+msgid "Bedrooms (min)"
+msgstr "Ibyumba byo kuraramo (nibura)"
+
+#: pages\views.py
+msgid "Book a visit"
+msgstr "Saba gusura"
+
+#: properties\forms.py
+msgid "Building plot for a house"
+msgstr "Ikibanza cyo kubakaho inzu"
+
+#: properties\filters.py templates\properties\list.html
+msgid "Buy or rent"
+msgstr "Kugura cyangwa gukodesha"
+
+#: properties\views.py
+msgid "Can we schedule a time to view it?"
+msgstr "Twashyiraho igihe cyo kuza kuyireba?"
+
+#: properties\forms.py properties\models.py templates\pages\home.html
+#: templates\partials\footer.html
+msgid "Commercial"
+msgstr "Iby'ubucuruzi"
+
+#: properties\models.py
+msgid "Commercial Building"
+msgstr "Inyubako y'ubucuruzi"
+
+#: properties\views.py
+msgid "Commercial Properties"
+msgstr "Imitungo y'ubucuruzi"
+
+#: properties\forms.py
+msgid "Currency"
+msgstr "Ifaranga"
+
+#: properties\models.py
+msgid "Deactivated"
+msgstr "Byahagaritswe"
+
+#: properties\forms.py
+msgid ""
+"Describe the property: rooms, condition, neighbourhood, documents "
+"available..."
+msgstr ""
+"Sobanura umutungo: ibyumba, uko bimeze, agace uherereyemo, ibyangombwa "
+"bihari..."
+
+#: properties\forms.py templates\properties\detail.html
+msgid "Description"
+msgstr "Ibisobanuro"
+
+#: inquiries\forms.py
+msgid "Enter a valid phone number, e.g. 0788 123 456 or +250 788 123 456."
+msgstr ""
+"Andika nimero ya telefone nyayo, urugero 0788 123 456 cyangwa +250 788 123 "
+"456."
+
+#: dashboard\models.py
+msgid "Fake listing / scam"
+msgstr "Itangazo ry'ikinyoma / ubwambuzi"
+
+#: properties\forms.py
+msgid "Family homes, bungalows, villas"
+msgstr "Amazu y'umuryango, amazu magufi, villa"
+
+#: properties\forms.py
+msgid "Farm land or large parcels"
+msgstr "Ubutaka bw'ubuhinzi cyangwa ibibanza binini"
+
+#: properties\forms.py
+msgid "Flats and apartments in a building"
+msgstr "Amazu yo mu igorofa"
+
+#: properties\models.py
+msgid "For Rent"
+msgstr "Ikodeshwa"
+
+#: properties\models.py
+msgid "For Sale"
+msgstr "Iragurishwa"
+
+#: properties\forms.py templates\pages\home.html
+#: templates\partials\footer.html
+msgid "For rent"
+msgstr "Ikodeshwa"
+
+#: properties\forms.py templates\pages\home.html
+#: templates\partials\footer.html
+msgid "For sale"
+msgstr "Iragurishwa"
+
+#: properties\forms.py properties\models.py
+msgid "Furnished"
+msgstr "Irimo ibikoresho"
+
+#: properties\views.py
+msgid ""
+"Good news: your property %(ref)s was accepted. %(agent)s, our agent, will "
+"call you to check the details and arrange photos."
+msgstr ""
+"Inkuru nziza: umutungo wawe %(ref)s wemewe. %(agent)s, umuhuza wacu, "
+"azaguhamagara kugira ngo agenzure amakuru kandi ategure amafoto."
+
+#: pages\views.py templates\base.html templates\pages\contact.html
+msgid "Hello Theo Property, I need help with "
+msgstr "Muraho Theo Property, nkeneye ubufasha kuri "
+
+#: pages\views.py
+msgid "Hello Theo Property, I want to buy a property. My budget is "
+msgstr ""
+"Muraho Theo Property, ndashaka kugura umutungo. Ingengo y'imari yanjye ni "
+
+#: pages\views.py
+msgid "Hello Theo Property, I'd like to visit a property. Reference: "
+msgstr "Muraho Theo Property, nifuza gusura umutungo. Nimero yawo: "
+
+#: pages\views.py
+msgid ""
+"Hello Theo Property, I'm a property owner and I want to sell / rent out my "
+"property."
+msgstr ""
+"Muraho Theo Property, ndi nyir'umutungo kandi ndashaka kuwugurisha / "
+"kuwukodesha."
+
+#: pages\views.py
+msgid "Hello Theo Property, I'm looking for a place to rent in "
+msgstr "Muraho Theo Property, ndashaka aho nkodesha i "
+
+#: properties\views.py
+msgid "Hello, I am interested in %(title)s (%(ref)s)."
+msgstr "Muraho, nshishikajwe na %(title)s (%(ref)s)."
+
+#: properties\views.py
+msgid "Hot Deals"
+msgstr "Amahirwe meza"
+
+#: properties\forms.py properties\models.py
+msgid "House"
+msgstr "Inzu"
+
+#: properties\forms.py
+msgid ""
+"I confirm I am the owner (or authorised to sell/rent) and the details are "
+"correct."
+msgstr ""
+"Nemeza ko ndi nyir'umutungo (cyangwa nemerewe kuwugurisha/kuwukodesha) kandi"
+" amakuru ari ukuri."
+
+#: pages\views.py
+msgid "I want to buy"
+msgstr "Ndashaka kugura"
+
+#: pages\views.py
+msgid "I want to rent"
+msgstr "Ndashaka gukodesha"
+
+#: pages\views.py
+msgid "I want to sell or rent out"
+msgstr "Ndashaka kugurisha cyangwa gukodesha umutungo wanjye"
+
+#: properties\views.py
+msgid "Is the price negotiable?"
+msgstr "Igiciro kiraganirwaho?"
+
+#: properties\views.py
+msgid "Is this property still available?"
+msgstr "Uyu mutungo uracyaboneka?"
+
+#: properties\filters.py
+msgid "Keyword"
+msgstr "Ijambo ry'ingenzi"
+
+#: properties\forms.py properties\models.py templates\pages\home.html
+#: templates\partials\footer.html
+msgid "Land"
+msgstr "Ubutaka"
+
+#: properties\filters.py templates\properties\list.html
+msgid "Largest first"
+msgstr "Binini mbere"
+
+#: properties\filters.py templates\pages\home.html
+#: templates\properties\detail.html templates\properties\list.html
+msgid "Location"
+msgstr "Aho biherereye"
+
+#: properties\filters.py templates\properties\list.html
+msgid "Max price"
+msgstr "Igiciro kinini"
+
+#: properties\filters.py
+msgid "Max size (m²)"
+msgstr "Ingano nini (m²)"
+
+#: inquiries\forms.py
+msgid "Message"
+msgstr "Ubutumwa"
+
+#: properties\filters.py templates\properties\list.html
+msgid "Min price"
+msgstr "Igiciro gito"
+
+#: properties\filters.py
+msgid "Min size (m²)"
+msgstr "Ingano nto (m²)"
+
+#: properties\filters.py templates\properties\list.html
+msgid "Most viewed"
+msgstr "Byarebwe cyane"
+
+#: inquiries\forms.py
+msgid "Name"
+msgstr "Izina"
+
+#: properties\filters.py templates\properties\list.html
+msgid "Newest first"
+msgstr "Bishya mbere"
+
+#: properties\views.py
+msgid "No property found with that reference and phone number."
+msgstr "Nta mutungo ubonetse ufite iyo nimero n'iyo telefone."
+
+#: dashboard\models.py
+msgid "Offensive or inappropriate content"
+msgstr "Ibintu bitukana cyangwa bidakwiye"
+
+#: properties\models.py templates\pages\contact.html
+msgid "Office"
+msgstr "Ibiro"
+
+#: pages\views.py
+msgid "Other question"
+msgstr "Ikindi kibazo"
+
+#: properties\forms.py
+msgid "Parking spaces"
+msgstr "Aho guparika"
+
+#: properties\models.py
+msgid "Pending Approval"
+msgstr "Bitegereje kwemezwa"
+
+#: properties\forms.py
+msgid "Phone number used when submitting"
+msgstr "Nimero ya telefone wakoresheje wohereza"
+
+#: properties\forms.py
+msgid "Please add at least one photo."
+msgstr "Ongeramo nibura ifoto imwe."
+
+#: properties\views.py
+msgid ""
+"Please choose one of the property types below and whether it is for sale or "
+"rent."
+msgstr ""
+"Hitamo ubwoko bw'umutungo hepfo, kandi uvuge niba ugurishwa cyangwa "
+"ukodeshwa."
+
+#: inquiries\forms.py
+msgid ""
+"Please confirm that your number is registered on WhatsApp: the agent will "
+"answer you there."
+msgstr "Emeza ko nimero yawe iri kuri WhatsApp: umuhuza azagusubiza aho."
+
+#: inquiries\views.py
+msgid "Please write a message before sending."
+msgstr "Andika ubutumwa mbere yo kohereza."
+
+#: inquiries\views.py templates\partials\js_text.html
+msgid "Please write a message."
+msgstr "Andika ubutumwa."
+
+#: inquiries\forms.py templates\partials\js_text.html
+msgid "Please write your name, so the agent knows who is asking."
+msgstr "Andika izina ryawe, kugira ngo umuhuza amenye ubaza."
+
+#: properties\forms.py properties\models.py
+msgid "Plot"
+msgstr "Ikibanza"
+
+#: properties\views.py templates\partials\navbar.html
+msgid "Plots & Land"
+msgstr "Ibibanza n'ubutaka"
+
+#: properties\forms.py
+msgid "Price"
+msgstr "Igiciro"
+
+#: properties\filters.py templates\properties\list.html
+msgid "Price: high to low"
+msgstr "Igiciro: kinini ujya ku gito"
+
+#: properties\filters.py templates\properties\list.html
+msgid "Price: low to high"
+msgstr "Igiciro: gito ujya ku kinini"
+
+#: dashboard\models.py
+msgid "Problem with an agent"
+msgstr "Ikibazo n'umuhuza"
+
+#: properties\views.py
+msgid "Properties for Rent"
+msgstr "Imitungo ikodeshwa"
+
+#: properties\views.py
+msgid "Properties for Sale"
+msgstr "Imitungo igurishwa"
+
+#: properties\views.py
+msgid "Properties our team has picked for you right now."
+msgstr "Imitungo itsinda ryacu ryaguhitiyemo ubu."
+
+#: properties\forms.py templates\properties\detail.html
+msgid "Property photos"
+msgstr "Amafoto y'umutungo"
+
+#: properties\views.py
+msgid "Reason: %(reason)s"
+msgstr "Impamvu: %(reason)s"
+
+#: properties\forms.py
+msgid "Reference number"
+msgstr "Nimero y'umutungo"
+
+#: properties\models.py
+msgid "Rejected"
+msgstr "Byanzwe"
+
+#: properties\forms.py
+msgid "Rent is paid"
+msgstr "Ubukode bwishyurwa"
+
+#: properties\forms.py
+msgid "Rent price"
+msgstr "Igiciro cy'ubukode"
+
+#: properties\models.py
+msgid "Rented"
+msgstr "Byakodeshejwe"
+
+#: properties\models.py
+msgid "Reserved"
+msgstr "Byafashwe"
+
+#: properties\similar.py
+msgid "Same area (%(place)s)"
+msgstr "Agace kamwe (%(place)s)"
+
+#: properties\similar.py
+msgid "Same area (%(place)s) · similar price"
+msgstr "Agace kamwe (%(place)s) · igiciro gisa"
+
+#: properties\forms.py
+msgid "Sector / area"
+msgstr "Umurenge / agace"
+
+#: properties\forms.py
+msgid "Select"
+msgstr "Hitamo"
+
+#: properties\forms.py
+msgid "Shops, offices, warehouses, buildings"
+msgstr "Amaduka, ibiro, ububiko, inyubako"
+
+#: properties\similar.py
+msgid "Similar price"
+msgstr "Igiciro gisa"
+
+#: properties\forms.py
+msgid "Size (m²)"
+msgstr "Ingano (m²)"
+
+#: properties\models.py
+msgid "Sold"
+msgstr "Byagurishijwe"
+
+#: dashboard\models.py
+msgid "Something else"
+msgstr "Ikindi"
+
+#: properties\filters.py
+msgid "Sort"
+msgstr "Gutondeka"
+
+#: properties\filters.py templates\properties\list.html
+msgid "Sort by"
+msgstr "Tondeka ukurikije"
+
+#: properties\forms.py
+msgid "Street / landmark"
+msgstr "Umuhanda / ikimenyetso"
+
+#: properties\forms.py
+msgid "Submission rejected."
+msgstr "Ibyoherejwe byanzwe."
+
+#: dashboard\insights.py
+msgid "Tell us more"
+msgstr "Tubwire byinshi"
+
+#: inquiries\forms.py
+msgid "This number is registered on WhatsApp"
+msgstr "Iyi nimero iri kuri WhatsApp"
+
+#: inquiries\views.py
+msgid "This property is no longer available."
+msgstr "Uyu mutungo ntukiboneka."
+
+#: inquiries\views.py
+msgid ""
+"This property is no longer available. Have a look at similar properties "
+"below."
+msgstr "Uyu mutungo ntukiboneka. Reba imitungo isa nawo hepfo."
+
+#: properties\forms.py
+msgid "Title"
+msgstr "Umutwe"
+
+#: properties\views.py
+msgid ""
+"Too many submissions from your connection. Please try again later or contact"
+" us directly."
+msgstr ""
+"Hoherejwe byinshi cyane kuri internet yawe. Ongera ugerageze nyuma cyangwa "
+"utwandikire."
+
+#: properties\models.py
+msgid "Villa"
+msgstr "Villa"
+
+#: properties\forms.py
+msgid "Village"
+msgstr "Umudugudu"
+
+#: dashboard\models.py
+msgid "Website not working"
+msgstr "Urubuga ntirukora"
+
+#: dashboard\insights.py
+msgid "What is the problem?"
+msgstr "Ikibazo ni ikihe?"
+
+#: properties\views.py
+msgid "Where exactly is it located?"
+msgstr "Iherereye he neza neza?"
+
+#: inquiries\forms.py templates\inquiries\conversations.html
+msgid "Write a reply…"
+msgstr "Andika igisubizo…"
+
+#: dashboard\models.py
+msgid "Wrong information (price, location, photos)"
+msgstr "Amakuru atari yo (igiciro, aho biherereye, amafoto)"
+
+#: inquiries\views.py templates\inquiries\conversations.html
+msgid "You"
+msgstr "Wowe"
+
+#: inquiries\views.py
+msgid ""
+"You are signed in as an agent or admin. Answer clients from Dashboard > "
+"Inquiries, where each client's conversation is listed (to ask as a client, "
+"sign out first)."
+msgstr ""
+"Winjiye nk'umuhuza cyangwa umuyobozi. Subiza abakiriya muri Dashboard > "
+"Inquiries (kugira ngo ubaze nk'umukiriya, banza usohoke)."
+
+#: properties\forms.py
+msgid "You can upload at most %(n)s images at once."
+msgstr "Ushobora kohereza amafoto %(n)s gusa icyarimwe."
+
+#: dashboard\insights.py
+msgid ""
+"You have sent several reports already. Please try again later or contact us "
+"on WhatsApp."
+msgstr ""
+"Wamaze kohereza raporo nyinshi. Ongera ugerageze nyuma cyangwa utwandikire "
+"kuri WhatsApp."
+
+#: inquiries\views.py
+msgid ""
+"You have sent too many messages in a short time. Please try again later or "
+"contact us on WhatsApp."
+msgstr ""
+"Wohereje ubutumwa bwinshi mu gihe gito. Ongera ugerageze nyuma cyangwa "
+"utwandikire kuri WhatsApp."
+
+#: inquiries\views.py
+msgid ""
+"You have sent too many messages in a short time. Please try again later."
+msgstr "Wohereje ubutumwa bwinshi mu gihe gito. Ongera ugerageze nyuma."
+
+#: inquiries\views.py
+msgid "You have sent too many messages. Please try again later."
+msgstr "Wohereje ubutumwa bwinshi cyane. Ongera ugerageze nyuma."
+
+#: inquiries\forms.py
+msgid "Your WhatsApp number"
+msgstr "Nimero yawe ya WhatsApp"
+
+#: properties\forms.py
+msgid "Your email (optional)"
+msgstr "Imeyili yawe (si ngombwa)"
+
+#: properties\forms.py
+msgid "Your full name"
+msgstr "Amazina yawe yose"
+
+#: inquiries\views.py
+msgid "Your message was not sent."
+msgstr "Ubutumwa bwawe ntibwoherejwe."
+
+#: inquiries\views.py
+msgid ""
+"Your message was sent to %(name)s. You will find the reply under \"Agent "
+"replies\"."
+msgstr ""
+"Ubutumwa bwawe bwoherejwe %(name)s. Igisubizo uzakibona muri \"Ibisubizo "
+"by'umuhuza\"."
+
+#: dashboard\insights.py
+msgid "Your name (optional)"
+msgstr "Izina ryawe (si ngombwa)"
+
+#: properties\forms.py
+msgid "Your phone number"
+msgstr "Nimero yawe ya telefone"
+
+#: properties\views.py
+msgid ""
+"Your property %(ref)s is now live on our website, handled by %(agent)s."
+msgstr ""
+"Umutungo wawe %(ref)s ubu uri ku rubuga rwacu, ukurikiranwa na %(agent)s."
+
+#: properties\views.py
+msgid "Your property %(ref)s is now live on our website."
+msgstr "Umutungo wawe %(ref)s ubu uri ku rubuga rwacu."
+
+#: properties\views.py
+msgid "Your property %(ref)s was not accepted."
+msgstr "Umutungo wawe %(ref)s ntiwemewe."
+
+#: inquiries\views.py
+msgid "Your reply has been sent to %(name)s."
+msgstr "Igisubizo cyawe cyoherejwe %(name)s."
+
+#: inquiries\views.py
+msgid "Your reply has been sent to our team."
+msgstr "Igisubizo cyawe cyoherejwe itsinda ryacu."
+
+#: properties\forms.py
+msgid "e.g. 2 hectares of farm land in Bugesera"
+msgstr "urugero: hegitari 2 z'ubutaka bw'ubuhinzi i Bugesera"
+
+#: properties\forms.py
+msgid "e.g. 2-bedroom apartment in Kimihurura"
+msgstr "urugero: inzu y'ibyumba 2 yo mu igorofa i Kimihurura"
+
+#: properties\forms.py
+msgid "e.g. 4-bedroom house in Kibagabaga"
+msgstr "urugero: inzu y'ibyumba 4 i Kibagabaga"
+
+#: properties\forms.py
+msgid "e.g. 600 m² plot in Rebero"
+msgstr "urugero: ikibanza cya m² 600 i Rebero"
+
+#: properties\forms.py
+msgid "e.g. Kimironko"
+msgstr "urugero: Kimironko"
+
+#: properties\forms.py
+msgid "e.g. Shop space on KN 4 Ave"
+msgstr "urugero: iduka ku muhanda KN 4 Ave"
+
+#: inquiries\views.py templates\inquiries\conversations.html
+msgid "our team"
+msgstr "itsinda ryacu"
+
+#: properties\forms.py
+msgid "per month"
+msgstr "buri kwezi"
+
+#: properties\forms.py
+msgid "per night"
+msgstr "buri joro"
+
+#: properties\forms.py
+msgid "per year"
+msgstr "buri mwaka"
+
+#: templates\partials\property_card.html
+msgid "%(n)s Bath"
+msgid_plural "%(n)s Baths"
+msgstr[0] "Ubwiherero %(n)s"
+msgstr[1] "Ubwiherero %(n)s"
+
+#: templates\partials\property_card.html
+msgid "%(n)s Bed"
+msgid_plural "%(n)s Beds"
+msgstr[0] "Icyumba %(n)s"
+msgstr[1] "Ibyumba %(n)s"
+
+#: templates\partials\property_card.html
+msgid "%(n)s Parking"
+msgid_plural "%(n)s Parking"
+msgstr[0] "Parikingi %(n)s"
+msgstr[1] "Parikingi %(n)s"
+
+#: templates\pages\home.html
+msgid "%(n)s listing"
+msgid_plural "%(n)s listings"
+msgstr[0] "Itangazo %(n)s"
+msgstr[1] "Amatangazo %(n)s"
+
+#: templates\properties\detail.html
+msgid "%(n)s photo"
+msgid_plural "%(n)s photos"
+msgstr[0] "Ifoto %(n)s"
+msgstr[1] "Amafoto %(n)s"
+
+#: templates\properties\list.html
+msgid "%(n)s property found"
+msgid_plural "%(n)s properties found"
+msgstr[0] "Umutungo %(n)s wabonetse"
+msgstr[1] "Imitungo %(n)s yabonetse"
+
+#: templates\partials\navbar.html
+msgid "%(name)s home"
+msgstr "Ahabanza ha %(name)s"
+
+#: templates\properties\detail.html
+msgid "%(status)s: no longer available"
+msgstr "%(status)s: ntikiboneka"
+
+#: templates\properties\submit_choose.html
+msgid "1. Type of property"
+msgstr "1. Ubwoko bw'umutungo"
+
+#: templates\properties\submit_choose.html
+msgid "2. Is it for sale or for rent?"
+msgstr "2. Uragurishwa cyangwa urakodeshwa?"
+
+#: templates\pages\help.html
+msgid ""
+"<strong>Hot deals</strong> are properties our team recommends seeing now. "
+"Prices are set by the owner and the agent."
+msgstr ""
+"<strong>Amahirwe meza</strong> ni imitungo itsinda ryacu rigusaba kureba "
+"ubu. Ibiciro bishyirwaho na nyir'umutungo n'umuhuza."
+
+#: templates\pages\help.html
+msgid ""
+"<strong>Never pay money before visiting the property</strong> and meeting "
+"the agent in person."
+msgstr ""
+"<strong>Ntuzigere wishyura amafaranga mbere yo gusura umutungo</strong> no "
+"guhura n'umuhuza imbonankubone."
+
+#: templates\pages\home.html
+msgid "A trusted way to buy, rent and sell property in Rwanda"
+msgstr "Uburyo bwizewe bwo kugura, gukodesha no kugurisha imitungo mu Rwanda"
+
+#: templates\partials\navbar.html
+msgid "About"
+msgstr "Abo turi bo"
+
+#: templates\properties\submit.html
+msgid "About the property"
+msgstr "Ibyerekeye umutungo"
+
+#: templates\pages\about.html templates\partials\footer.html
+msgid "About us"
+msgstr "Abo turi bo"
+
+#: templates\403.html
+msgid "Access denied"
+msgstr "Ntiwemerewe kwinjira"
+
+#: templates\pages\home.html
+msgid "Active listings"
+msgstr "Amatangazo ari ku isoko"
+
+#: templates\inquiries\conversations.html templates\partials\my_messages.html
+msgid "Agent replies"
+msgstr "Ibisubizo by'umuhuza"
+
+#: templates\partials\my_messages.html
+msgid "Agent replies: chat with the agent"
+msgstr "Ibisubizo by'umuhuza: vugana n'umuhuza"
+
+#: templates\inquiries\conversations.html
+msgid "Agent:"
+msgstr "Umuhuza:"
+
+#: templates\pages\home.html
+msgid "Agents who know Kigali and every province."
+msgstr "Abahuza bazi Kigali n'intara zose."
+
+#: templates\blog\list.html
+msgid "All"
+msgstr "Byose"
+
+#: templates\pages\home.html
+msgid "All new listings"
+msgstr "Amatangazo mashya yose"
+
+#: templates\partials\footer.html
+msgid "All rights reserved."
+msgstr "Uburenganzira bwose burabitswe."
+
+#: templates\pages\help.html
+msgid ""
+"An agent calls you to check the details and arrange photos. Your phone (or "
+"computer) shows a notice when an agent accepts your property."
+msgstr ""
+"Umuhuza aguhamagara kugira ngo agenzure amakuru kandi ategure amafoto. "
+"Telefone yawe (cyangwa mudasobwa) yerekana itangazo iyo umuhuza yemeye "
+"umutungo wawe."
+
+#: templates\pages\help.html
+msgid "Android (Android 7 or newer)"
+msgstr "Android (Android 7 cyangwa irenga)"
+
+#: templates\pages\get_app.html
+msgid "Android 7 or newer."
+msgstr "Android 7 cyangwa irenga."
+
+#: templates\pages\get_app.html
+msgid "Android phones"
+msgstr "Telefone za Android"
+
+#: templates\inquiries\conversations.html
+msgid "Answer in the dashboard"
+msgstr "Subiza muri dashboard"
+
+#: templates\partials\my_messages.html
+msgid "Answered"
+msgstr "Byasubijwe"
+
+#: templates\pages\home.html
+msgid "Any"
+msgstr "Uko ari ko kose"
+
+#: templates\partials\my_messages.html
+msgid "Ask about this property and get a reply right here."
+msgstr "Baza ibyerekeye uyu mutungo, igisubizo ukibone hano."
+
+#: templates\inquiries\conversations.html
+msgid "Ask an agent from any property page."
+msgstr "Baza umuhuza uhereye ku rupapuro rw'umutungo uwo ari wo wose."
+
+#: templates\partials\my_messages.html
+msgid "Ask any agent a question and get a reply right here."
+msgstr "Baza umuhuza uwo ari we wese, igisubizo ukibone hano."
+
+#: templates\properties\detail.html
+msgid "Ask the agent"
+msgstr "Baza umuhuza"
+
+#: templates\properties\detail.html
+msgid "Ask the agent a question"
+msgstr "Baza umuhuza ikibazo"
+
+#: templates\pages\help.html
+msgid "Ask to see the documents (title deed / UPI) before any agreement."
+msgstr ""
+"Saba kubona ibyangombwa (icyangombwa cy'ubutaka / UPI) mbere y'amasezerano "
+"ayo ari yo yose."
+
+#: templates\pages\help.html
+msgid "Asking an agent"
+msgstr "Kubaza umuhuza"
+
+#: templates\properties\list.html templates\properties\status.html
+msgid "Availability"
+msgstr "Uko biboneka"
+
+#: templates\base.html
+msgid "Back"
+msgstr "Subira inyuma"
+
+#: templates\400.html templates\403.html
+msgid "Back to home"
+msgstr "Subira ahabanza"
+
+#: templates\400.html
+msgid "Bad request"
+msgstr "Ibisabwa ntibyumvikana"
+
+#: templates\properties\list.html
+msgid "Baths (min)"
+msgstr "Ubwiherero (nibura)"
+
+#: templates\pages\about.html
+msgid "Become East Africa's most trusted real estate marketplace."
+msgstr ""
+"Kuba isoko ry'imitungo ryizewe kurusha ayandi muri Afurika y'Iburasirazuba."
+
+#: templates\pages\home.html templates\properties\list.html
+msgid "Beds"
+msgstr "Ibyumba"
+
+#: templates\properties\status.html
+msgid "Being assigned"
+msgstr "Ari gushyirwaho"
+
+#: templates\blog\list.html templates\partials\navbar.html
+msgid "Blog"
+msgstr "Inkuru"
+
+#: templates\blog\list.html templates\partials\footer.html
+msgid "Blog & news"
+msgstr "Inkuru n'amakuru"
+
+#: templates\pages\home.html
+msgid "Book visits online"
+msgstr "Saba gusura ukoresheje internet"
+
+#: templates\pages\home.html
+msgid "Browse by category"
+msgstr "Reba ukurikije icyiciro"
+
+#: templates\404.html templates\favorites\list.html
+#: templates\inquiries\conversations.html templates\pages\home.html
+msgid "Browse properties"
+msgstr "Reba imitungo"
+
+#: templates\partials\navbar.html
+msgid "Buy"
+msgstr "Kugura"
+
+#: templates\pages\home.html
+msgid "Buy / Rent"
+msgstr "Kugura / Gukodesha"
+
+#: templates\blog\detail.html
+msgid "By %(author)s"
+msgstr "Byanditswe na %(author)s"
+
+#: templates\pages\contact.html
+msgid "Call us"
+msgstr "Duhamagare"
+
+#: templates\properties\detail.html
+msgid "Category:"
+msgstr "Icyiciro:"
+
+#: templates\properties\submit.html
+msgid "Change"
+msgstr "Hindura"
+
+#: templates\pages\contact.html
+msgid "Chat on WhatsApp"
+msgstr "Vugana natwe kuri WhatsApp"
+
+#: templates\base.html
+msgid "Chat with support on WhatsApp"
+msgstr "Vugana n'abatanga ubufasha kuri WhatsApp"
+
+#: templates\partials\my_messages.html
+msgid "Chat with the agent"
+msgstr "Vugana n'umuhuza"
+
+#: templates\pages\contact.html
+msgid "Chat with us on WhatsApp or give us a call."
+msgstr "Twandikire kuri WhatsApp cyangwa uduhamagare."
+
+#: templates\properties\submit.html
+msgid "Check a submission's status"
+msgstr "Reba aho ibyo wohereje bigeze"
+
+#: templates\partials\footer.html templates\properties\status.html
+msgid "Check listing status"
+msgstr "Reba aho itangazo rigeze"
+
+#: templates\properties\status.html templates\properties\submit_done.html
+msgid "Check status"
+msgstr "Reba aho bigeze"
+
+#: templates\properties\status.html
+msgid "Check your listing status"
+msgstr "Reba aho itangazo ryawe rigeze"
+
+#: templates\offline.html
+msgid ""
+"Check your mobile data or Wi-Fi, then try again. Your saved properties and "
+"conversations are still there."
+msgstr ""
+"Reba interineti ya telefone cyangwa Wi-Fi, hanyuma wongere ugerageze. "
+"Imitungo wabitse n'ibiganiro byawe biracyahari."
+
+#: templates\properties\list.html
+msgid "Clear filters"
+msgstr "Kuraho ibyatoranyijwe"
+
+#: templates\partials\navbar.html
+msgid "Clear search"
+msgstr "Siba ibyo washakishije"
+
+#: templates\base.html
+msgid "Click <strong>Install</strong>. The app opens in its own window."
+msgstr ""
+"Kanda <strong>Install</strong>. Porogaramu ifunguka mu idirishya ryayo."
+
+#: templates\properties\detail.html
+msgid "Click to view all photos"
+msgstr "Kanda urebe amafoto yose"
+
+#: templates\pages\home.html
+msgid "Client inquiries"
+msgstr "Ibibazo by'abakiriya"
+
+#: templates\partials\messages.html templates\partials\my_messages.html
+#: templates\properties\detail.html
+msgid "Close"
+msgstr "Funga"
+
+#: templates\base.html
+msgid "Close this notice"
+msgstr "Funga iri tangazo"
+
+#: templates\pages\about.html
+msgid "Community"
+msgstr "Umuryango"
+
+#: templates\partials\footer.html
+msgid "Company"
+msgstr "Ikigo"
+
+#: templates\pages\help.html
+msgid "Computer"
+msgstr "Mudasobwa"
+
+#: templates\pages\about.html
+msgid "Connecting Rwanda to the right property"
+msgstr "Duhuza u Rwanda n'umutungo ukwiye"
+
+#: templates\partials\js_text.html
+msgid "Connection problem. Please check your internet and try again."
+msgstr ""
+"Ikibazo cya interineti. Reba interineti yawe hanyuma wongere ugerageze."
+
+#: templates\partials\footer.html templates\partials\navbar.html
+msgid "Contact"
+msgstr "Twandikire"
+
+#: templates\pages\help.html
+msgid "Contact & reports"
+msgstr "Twandikire na raporo"
+
+#: templates\pages\contact.html
+msgid "Contact us"
+msgstr "Twandikire"
+
+#: templates\pages\help.html
+msgid "Contact us & report a problem"
+msgstr "Twandikire kandi utumenyeshe ikibazo"
+
+#: templates\properties\submit_choose.html
+msgid "Continue"
+msgstr "Komeza"
+
+#: templates\pages\help.html
+msgid ""
+"Conversations are kept for a year after the last message, then deleted."
+msgstr ""
+"Ibiganiro bibikwa umwaka umwe nyuma y'ubutumwa bwa nyuma, hanyuma bigasibwa."
+
+#: templates\partials\js_text.html
+msgid "Copy this link:"
+msgstr "Koporora iyi link:"
+
+#: templates\partials\js_text.html
+msgid "Could not send. Please try again."
+msgstr "Ntibyoherejwe. Ongera ugerageze."
+
+#: templates\properties\detail.html
+msgid "Customer service"
+msgstr "Serivisi z'abakiriya"
+
+#: templates\properties\detail.html
+msgid "Delete"
+msgstr "Siba"
+
+#: templates\properties\detail.html
+msgid "Delete %(ref)s permanently? Its photos are deleted too."
+msgstr "Gusiba burundu %(ref)s? Amafoto yawo nayo arasibwa."
+
+#: templates\base.html
+msgid "Details"
+msgstr "Ibisobanuro"
+
+#: templates\properties\detail.html
+msgid "District:"
+msgstr "Akarere:"
+
+#: templates\pages\get_app.html
+msgid ""
+"Download the %(name)s app for Android: houses, apartments, plots and land "
+"across Rwanda."
+msgstr ""
+"Kuramo porogaramu ya %(name)s ya Android: amazu, amazu yo mu igorofa, "
+"ibibanza n'ubutaka mu Rwanda hose."
+
+#: templates\pages\get_app.html
+msgid "Download the app (APK)"
+msgstr "Kuramo porogaramu (APK)"
+
+#: templates\pages\help.html
+msgid ""
+"Each property page shows <strong>similar properties</strong>: the same type,"
+" in the same area or at a similar price."
+msgstr ""
+"Buri rupapuro rw'umutungo rwerekana <strong>imitungo isa nawo</strong>: "
+"ubwoko bumwe, mu gace kamwe cyangwa ku giciro gisa."
+
+#: templates\properties\detail.html
+msgid "Edit"
+msgstr "Hindura"
+
+#: templates\pages\about.html
+msgid "Every listing is reviewed before it is published."
+msgstr "Buri tangazo rigenzurwa mbere yo gutangazwa."
+
+#: templates\pages\home.html
+msgid "Every property is reviewed by our team before it goes live."
+msgstr "Buri mutungo ugenzurwa n'itsinda ryacu mbere yo gushyirwa ku rubuga."
+
+#: templates\pages\contact.html
+msgid "Fastest reply · opens WhatsApp with a message ready to send"
+msgstr ""
+"Igisubizo cyihuse · ifungura WhatsApp ifite ubutumwa bwiteguye koherezwa"
+
+#: templates\properties\detail.html
+msgid "Featured"
+msgstr "Byatoranyijwe"
+
+#: templates\properties\submit.html
+msgid "Features"
+msgstr "Ibiranga umutungo"
+
+#: templates\pages\home.html
+msgid ""
+"Find the right place to <span class=\"hero-accent\">live, work</span> and "
+"invest."
+msgstr ""
+"Bona ahantu heza ho <span class=\"hero-accent\">gutura, gukorera</span> no "
+"gushora imari."
+
+#: templates\pages\help.html
+msgid "Finding a property"
+msgstr "Gushaka umutungo"
+
+#: templates\pages\contact.html
+msgid "Follow us for new properties"
+msgstr "Dukurikire umenye imitungo mishya"
+
+#: templates\pages\help.html
+msgid ""
+"For land: 1 hectare = 10,000 m². Mention the UPI / title deed in the "
+"description if you have it."
+msgstr ""
+"Ku butaka: hegitari 1 = m² 10.000. Vuga UPI / icyangombwa cy'ubutaka mu "
+"bisobanuro niba ukifite."
+
+#: templates\properties\status.html
+msgid "For property owners"
+msgstr "Ku ba nyir'imitungo"
+
+#: templates\properties\submit_choose.html
+msgid "For property owners · Step 1 of 2"
+msgstr "Ku ba nyir'imitungo · Intambwe 1 kuri 2"
+
+#: templates\properties\submit.html
+msgid "For property owners · Step 2 of 2"
+msgstr "Ku ba nyir'imitungo · Intambwe 2 kuri 2"
+
+#: templates\pages\get_app.html
+msgid ""
+"Free. Every listing, hot deals and your conversations with agents, in one "
+"tap from your home screen."
+msgstr ""
+"Ni ubuntu. Amatangazo yose, amahirwe meza n'ibiganiro byawe n'abahuza, "
+"ukanze rimwe uhereye kuri ecran yawe."
+
+#: templates\base.html
+msgid "Free. It opens like a normal app, from your home screen."
+msgstr "Ni ubuntu. Ifunguka nk'izindi porogaramu, uhereye kuri ecran yawe."
+
+#: templates\pages\home.html
+msgid "Fresh on the market"
+msgstr "Bishya ku isoko"
+
+#: templates\properties\detail.html
+msgid "Furnished:"
+msgstr "Irimo ibikoresho:"
+
+#: templates\pages\get_app.html
+msgid "Get the %(name)s app"
+msgstr "Bona porogaramu ya %(name)s"
+
+#: templates\pages\get_app.html templates\pages\help.html
+#: templates\partials\navbar.html
+msgid "Get the app"
+msgstr "Bona porogaramu"
+
+#: templates\403_csrf.html
+msgid "Go back"
+msgstr "Subira inyuma"
+
+#: templates\403_csrf.html
+msgid "Go back, refresh the page and send it again."
+msgstr "Subira inyuma, ongera ufungure urupapuro hanyuma wongere wohereze."
+
+#: templates\pages\help.html templates\partials\my_messages.html
+#: templates\partials\navbar.html
+msgid "Help"
+msgstr "Ubufasha"
+
+#: templates\pages\contact.html templates\partials\footer.html
+msgid "Help & safety tips"
+msgstr "Ubufasha n'inama z'umutekano"
+
+#: templates\pages\help.html
+msgid "Help topics"
+msgstr "Ingingo z'ubufasha"
+
+#: templates\partials\js_text.html
+msgid "Hide password"
+msgstr "Hisha ijambo ry'ibanga"
+
+#: templates\403_csrf.html templates\partials\navbar.html
+#: templates\properties\detail.html
+msgid "Home"
+msgstr "Ahabanza"
+
+#: templates\partials\property_card.html templates\properties\detail.html
+msgid "Hot deal"
+msgstr "Amahirwe meza"
+
+#: templates\pages\home.html templates\partials\navbar.html
+msgid "Hot deals"
+msgstr "Amahirwe meza"
+
+#: templates\pages\home.html
+msgid ""
+"Houses, apartments, land and commercial buildings across Rwanda, listed by "
+"verified owners and agents."
+msgstr ""
+"Amazu, amazu yo mu igorofa, ubutaka n'inyubako z'ubucuruzi mu Rwanda hose, "
+"bishyizweho na ba nyirabyo n'abahuza bagenzuwe."
+
+#: templates\pages\contact.html templates\pages\help.html
+msgid "How can we help?"
+msgstr "Twagufasha iki?"
+
+#: templates\inquiries\conversations.html
+msgid "How it works"
+msgstr "Uko bikora"
+
+#: templates\properties\submit.html
+msgid "How listing works"
+msgstr "Uko gutangaza umutungo bikorwa"
+
+#: templates\pages\help.html
+msgid ""
+"How to find a property, ask an agent, stay safe, list your property and "
+"install the %(name)s app."
+msgstr ""
+"Uko washaka umutungo, ukabaza umuhuza, ukirinda, ugatangaza umutungo wawe "
+"kandi ugashyiraho porogaramu ya %(name)s."
+
+#: templates\pages\help.html
+msgid ""
+"If your phone asks, allow <strong>Install unknown apps</strong> for your "
+"browser (normal for apps outside the Play Store), then go back."
+msgstr ""
+"Niba telefone ibikubaza, emerera mushakisha yawe <strong>Install unknown "
+"apps</strong> (ni ibisanzwe ku porogaramu zitari muri Play Store), hanyuma "
+"usubire inyuma."
+
+#: templates\base.html
+msgid ""
+"In Chrome or Edge, click the <strong>install</strong> icon at the right of "
+"the address bar (or the <strong>⋮ / …</strong> menu → <strong>Install "
+"%(name)s</strong>)."
+msgstr ""
+"Muri Chrome cyangwa Edge, kanda ikimenyetso cya <strong>install</strong> "
+"iburyo bw'aho wandika aderesi (cyangwa menu <strong>⋮ / …</strong> → "
+"<strong>Install %(name)s</strong>)."
+
+#: templates\pages\help.html
+msgid ""
+"In Chrome or Edge, click the install icon at the right of the address bar "
+"(or the menu → <strong>Install %(name)s</strong>)."
+msgstr ""
+"Muri Chrome cyangwa Edge, kanda ikimenyetso cya install iburyo bw'aho "
+"wandika aderesi (cyangwa menu → <strong>Install %(name)s</strong>)."
+
+#: templates\partials\navbar.html
+msgid ""
+"Install %(name)s on your phone or computer: free, opens like a normal app"
+msgstr ""
+"Shyira %(name)s kuri telefone cyangwa mudasobwa yawe: ni ubuntu, ifunguka "
+"nk'izindi porogaramu"
+
+#: templates\base.html
+msgid "Install the %(name)s app"
+msgstr "Shyiraho porogaramu ya %(name)s"
+
+#: templates\pages\get_app.html
+msgid "Installation steps"
+msgstr "Intambwe zo kuyishyiraho"
+
+#: templates\pages\about.html
+msgid "Integrity"
+msgstr "Ubunyangamugayo"
+
+#: templates\pages\help.html
+msgid "Interested clients contact the agent, who arranges visits with you."
+msgstr "Abakiriya babishaka bavugana n'umuhuza, utegura gusura hamwe nawe."
+
+#: templates\pages\home.html
+msgid "Just listed"
+msgstr "Bishya byashyizweho"
+
+#: templates\properties\list.html
+msgid "Keyword or reference"
+msgstr "Ijambo cyangwa nimero"
+
+#: templates\partials\language_menu.html
+msgid "Language"
+msgstr "Ururimi"
+
+#: templates\partials\js_text.html
+msgid "Link copied"
+msgstr "Link yakopowe"
+
+#: templates\properties\detail.html
+msgid "Listed:"
+msgstr "Yashyizweho:"
+
+#: templates\properties\status.html
+msgid "Listing status"
+msgstr "Aho itangazo rigeze"
+
+#: templates\properties\detail.html
+msgid "Listing type:"
+msgstr "Ubwoko bw'itangazo:"
+
+#: templates\pages\about.html
+msgid "Local agents who know each district."
+msgstr "Abahuza bo mu karere bazi buri karere."
+
+#: templates\pages\home.html
+msgid "Local expertise"
+msgstr "Ubumenyi bw'aho"
+
+#: templates\pages\home.html
+msgid "Locations covered"
+msgstr "Ahantu tugeraho"
+
+#: templates\properties\detail.html
+msgid "Lock"
+msgstr "Funga"
+
+#: templates\properties\detail.html
+msgid "Lock this listing? It will be taken off the website."
+msgstr "Gufunga iri tangazo? Rizakurwa ku rubuga."
+
+#: templates\partials\footer.html
+msgid "Made in Kigali, Rwanda"
+msgstr "Byakorewe i Kigali, mu Rwanda"
+
+#: templates\pages\about.html
+msgid ""
+"Make finding, renting and selling property in Rwanda simple, safe and fair."
+msgstr ""
+"Koroshya gushaka, gukodesha no kugurisha imitungo mu Rwanda, mu mutekano no "
+"mu butabera."
+
+#: templates\properties\detail.html
+msgid "Manage listing"
+msgstr "Gucunga itangazo"
+
+#: templates\properties\list.html
+msgid "Max m²"
+msgstr "m² nyinshi"
+
+#: templates\pages\home.html
+msgid "Max price (RWF)"
+msgstr "Igiciro kinini (RWF)"
+
+#: templates\pages\about.html
+msgid "Meet our agents"
+msgstr "Menya abahuza bacu"
+
+#: templates\partials\navbar.html
+msgid "Menu"
+msgstr "Menu"
+
+#: templates\properties\list.html
+msgid "Min m²"
+msgstr "m² nkeya"
+
+#: templates\pages\about.html
+msgid "Mission"
+msgstr "Inshingano"
+
+#: templates\pages\contact.html
+msgid "Monday – Saturday, 8:00 – 18:00"
+msgstr "Kuwa mbere – Kuwa gatandatu, 8:00 – 18:00"
+
+#: templates\pages\contact.html
+msgid "Mon–Sat, 8:00–18:00"
+msgstr "Mbere–Gatandatu, 8:00–18:00"
+
+#: templates\properties\list.html
+msgid "More filters"
+msgstr "Ibindi byo gutoranya"
+
+#: templates\pages\home.html
+msgid "Most popular this week"
+msgstr "Byakunzwe cyane iki cyumweru"
+
+#: templates\partials\footer.html templates\partials\navbar.html
+msgid "My account"
+msgstr "Konti yanjye"
+
+#: templates\inquiries\conversations.html
+msgid "My conversations"
+msgstr "Ibiganiro byanjye"
+
+#: templates\properties\submit.html
+msgid "Need help?"
+msgstr "Ukeneye ubufasha?"
+
+#: templates\partials\my_messages.html
+msgid "Needs an answer"
+msgstr "Bikeneye igisubizo"
+
+#: templates\partials\property_card.html templates\properties\detail.html
+msgid "New"
+msgstr "Gishya"
+
+#: templates\partials\js_text.html
+msgid "New reply from the agent. Tap Agent replies to read it."
+msgstr "Igisubizo gishya cy'umuhuza. Kanda Ibisubizo by'umuhuza ugisome."
+
+#: templates\properties\detail.html
+msgid "Next photo"
+msgstr "Ifoto ikurikira"
+
+#: templates\properties\detail.html
+msgid "No"
+msgstr "Oya"
+
+#: templates\blog\list.html
+msgid "No articles yet."
+msgstr "Nta nkuru zirahari."
+
+#: templates\partials\my_messages.html
+msgid "No client has asked about this listing yet."
+msgstr "Nta mukiriya urabaza ibyerekeye iri tangazo."
+
+#: templates\inquiries\conversations.html
+msgid "No conversations on this device"
+msgstr "Nta biganiro biri kuri iki gikoresho"
+
+#: templates\offline.html
+msgid "No internet"
+msgstr "Nta interineti"
+
+#: templates\blog\detail.html
+msgid "No other articles."
+msgstr "Nta zindi nkuru."
+
+#: templates\pages\home.html
+msgid "No properties listed yet."
+msgstr "Nta mutungo urashyirwaho."
+
+#: templates\properties\list.html
+msgid "No properties match your search"
+msgstr "Nta mutungo uhuye n'ibyo ushaka"
+
+#: templates\partials\js_text.html
+msgid ""
+"No properties match “{q}”. Try a place (e.g. Kicukiro) or a type (house, "
+"plot)."
+msgstr ""
+"Nta mutungo uhuye na “{q}”. Gerageza ahantu (urugero Kicukiro) cyangwa "
+"ubwoko (inzu, ikibanza)."
+
+#: templates\favorites\list.html
+msgid "No saved properties yet"
+msgstr "Nta mutungo urabika"
+
+#: templates\properties\status.html
+msgid "Note"
+msgstr "Icyitonderwa"
+
+#: templates\base.html
+msgid "OK"
+msgstr "Sawa"
+
+#: templates\pages\help.html
+msgid ""
+"On a property, under <strong>Ask the agent</strong>, choose a question (or "
+"write your own) and write your name. No phone number or email is needed."
+msgstr ""
+"Ku mutungo, munsi ya <strong>Baza umuhuza</strong>, hitamo ikibazo (cyangwa "
+"wandike icyawe) kandi wandike izina ryawe. Nta telefone cyangwa imeyili "
+"bikenewe."
+
+#: templates\pages\help.html
+msgid ""
+"Once verified, it goes live on the website and is shared on our social "
+"media."
+msgstr ""
+"Umaze kugenzurwa, ushyirwa ku rubuga kandi ugasangizwa ku mbuga "
+"nkoranyambaga zacu."
+
+#: templates\pages\help.html
+msgid "Only download the app from <a href=\"%(app_url)s\">%(host)s/app/</a>."
+msgstr "Kuramo porogaramu gusa kuri <a href=\"%(app_url)s\">%(host)s/app/</a>."
+
+#: templates\partials\my_messages.html
+msgid ""
+"Open a property, then tap <strong>Agent replies</strong> to write to its "
+"agent."
+msgstr ""
+"Fungura umutungo, hanyuma ukande <strong>Ibisubizo by'umuhuza</strong> "
+"wandikire umuhuza wawo."
+
+#: templates\partials\my_messages.html
+msgid "Open all conversations"
+msgstr "Fungura ibiganiro byose"
+
+#: templates\properties\detail.html
+msgid "Open in Google Maps"
+msgstr "Fungura muri Google Maps"
+
+#: templates\pages\help.html
+msgid "Open the downloaded file <strong>TheoProperty.apk</strong>."
+msgstr "Fungura dosiye wakuruye <strong>TheoProperty.apk</strong>."
+
+#: templates\pages\help.html
+msgid "Open the website in <strong>Safari</strong>."
+msgstr "Fungura urubuga muri <strong>Safari</strong>."
+
+#: templates\pages\contact.html
+msgid "Opening hours"
+msgstr "Amasaha y'akazi"
+
+#: templates\pages\report_problem.html
+msgid ""
+"Our administrators read every report. You don't need an account, and you can"
+" stay anonymous."
+msgstr ""
+"Abayobozi bacu basoma buri raporo. Ntukeneye konti, kandi ushobora kutivuga "
+"izina."
+
+#: templates\inquiries\conversations.html
+msgid "Our agent"
+msgstr "Umuhuza wacu"
+
+#: templates\pages\help.html
+msgid "Our agents never ask for your password or sign-in code."
+msgstr ""
+"Abahuza bacu ntibazigera bagusaba ijambo ry'ibanga cyangwa kode yo kwinjira."
+
+#: templates\pages\about.html
+msgid "Our team"
+msgstr "Itsinda ryacu"
+
+#: templates\properties\detail.html
+msgid "Our team has picked this property as one to see now."
+msgstr "Itsinda ryacu ryahisemo uyu mutungo nk'uwo ukwiye kureba ubu."
+
+#: templates\pages\home.html
+msgid "Own a property?"
+msgstr "Ufite umutungo?"
+
+#: templates\pages\home.html
+msgid "Owners: submit your property"
+msgstr "Ba nyir'imitungo: ohereza umutungo wawe"
+
+#: templates\404.html
+msgid "Page not found"
+msgstr "Urupapuro ntirubonetse"
+
+#: templates\partials\pagination.html
+msgid "Pagination"
+msgstr "Impapuro"
+
+#: properties\models.py templates\properties\detail.html
+msgid "Parking"
+msgstr "Aho guparika"
+
+#: templates\partials\js_text.html
+msgid "Photo not available"
+msgstr "Ifoto ntiboneka"
+
+#: templates\properties\submit.html
+msgid "Photos"
+msgstr "Amafoto"
+
+#: templates\pages\home.html
+msgid "Picked by our team"
+msgstr "Byatoranyijwe n'itsinda ryacu"
+
+#: templates\partials\js_text.html
+msgid "Places"
+msgstr "Ahantu"
+
+#: templates\properties\submit.html
+msgid "Please correct the highlighted fields below."
+msgstr "Kosora ahagaragajwe hepfo."
+
+#: templates\partials\js_text.html
+msgid "Please enter your username or email, and your password."
+msgstr "Andika izina ukoresha cyangwa imeyili, n'ijambo ry'ibanga."
+
+#: templates\403_csrf.html
+msgid "Please try again"
+msgstr "Ongera ugerageze"
+
+#: templates\properties\detail.html
+msgid ""
+"Preview only. This listing is <strong>%(status)s</strong> and not visible to"
+" the public."
+msgstr ""
+"Ni ukureba gusa. Iri tangazo ni <strong>%(status)s</strong> kandi "
+"ntirigaragara ku bantu bose."
+
+#: templates\properties\detail.html
+msgid "Previous photo"
+msgstr "Ifoto ibanza"
+
+#: templates\pages\help.html
+msgid "Privacy"
+msgstr "Ibanga"
+
+#: templates\pages\home.html
+msgid "Professional agents"
+msgstr "Abahuza b'umwuga"
+
+#: templates\partials\footer.html templates\partials\js_text.html
+#: templates\properties\detail.html
+msgid "Properties"
+msgstr "Imitungo"
+
+#: templates\pages\home.html
+msgid "Properties our team recommends seeing now."
+msgstr "Imitungo itsinda ryacu rigusaba kureba ubu."
+
+#: templates\properties\detail.html
+msgid "Property details"
+msgstr "Amakuru y'umutungo"
+
+#: templates\partials\navbar.html
+msgid "Property owner?"
+msgstr "Uri nyir'umutungo?"
+
+#: templates\pages\help.html
+msgid "Property owners"
+msgstr "Ba nyir'imitungo"
+
+#: templates\pages\help.html
+msgid "Property owners: list your property"
+msgstr "Ba nyir'imitungo: tangaza umutungo wawe"
+
+#: templates\properties\submit_done.html
+msgid "Property submitted"
+msgstr "Umutungo woherejwe"
+
+#: templates\properties\detail.html
+msgid "Property type:"
+msgstr "Ubwoko bw'umutungo:"
+
+#: templates\properties\detail.html
+msgid "Publish"
+msgstr "Tangaza"
+
+#: templates\properties\detail.html
+msgid "Questions for the agent"
+msgstr "Ibibazo ku muhuza"
+
+#: templates\properties\submit.html
+msgid "Questions? WhatsApp us"
+msgstr "Ufite ibibazo? Twandikire kuri WhatsApp"
+
+#: templates\partials\my_messages.html
+msgid "Quick questions"
+msgstr "Ibibazo byihuse"
+
+#: templates\pages\contact.html
+msgid "Quick questions on WhatsApp"
+msgstr "Ibibazo byihuse kuri WhatsApp"
+
+#: templates\base.html
+msgid "Real Estate in Rwanda"
+msgstr "Imitungo itimukanwa mu Rwanda"
+
+#: templates\properties\detail.html
+msgid "Real estate agent"
+msgstr "Umuhuza mu mitungo"
+
+#: templates\blog\list.html
+msgid "Real estate news & advice"
+msgstr "Amakuru n'inama ku mitungo"
+
+#: templates\blog\detail.html
+msgid "Recent articles"
+msgstr "Inkuru ziheruka"
+
+#: templates\properties\list.html
+msgid "Recommended (hot deals first)"
+msgstr "Byatoranyijwe (amahirwe meza mbere)"
+
+#: templates\properties\detail.html
+msgid "Ref: %(ref)s · %(n)s view"
+msgid_plural "Ref: %(ref)s · %(n)s views"
+msgstr[0] "Nimero: %(ref)s · yarebwe %(n)s"
+msgstr[1] "Nimero: %(ref)s · yarebwe %(n)s"
+
+#: templates\partials\navbar.html
+msgid "Rent"
+msgstr "Gukodesha"
+
+#: templates\pages\help.html templates\pages\report_problem.html
+#: templates\partials\footer.html
+msgid "Report a problem"
+msgstr "Tumenyeshe ikibazo"
+
+#: templates\pages\report_problem.html templates\properties\detail.html
+msgid "Report this listing"
+msgstr "Tanga raporo kuri iri tangazo"
+
+#: templates\pages\home.html
+msgid "Request a viewing and get confirmation from the agent."
+msgstr "Saba gusura kandi wakire icyemezo cy'umuhuza."
+
+#: templates\pages\home.html
+msgid "Rwanda's property marketplace"
+msgstr "Isoko ry'imitungo mu Rwanda"
+
+#: templates\partials\js_text.html templates\partials\property_card.html
+#: templates\properties\detail.html
+msgid "Save"
+msgstr "Bika"
+
+#: templates\partials\property_card.html
+msgid "Save %(title)s"
+msgstr "Bika %(title)s"
+
+#: templates\partials\js_text.html templates\properties\detail.html
+msgid "Saved"
+msgstr "Byabitswe"
+
+#: templates\favorites\list.html templates\partials\navbar.html
+msgid "Saved properties"
+msgstr "Imitungo wabitse"
+
+#: templates\pages\help.html
+msgid ""
+"Saved properties and conversations are linked to your phone or computer, not"
+" to an account."
+msgstr ""
+"Imitungo wabitse n'ibiganiro bifitanye isano na telefone cyangwa mudasobwa "
+"yawe, si konti."
+
+#: templates\base.html
+msgid "Scroll down and tap <strong>Add to Home Screen</strong>."
+msgstr "Manuka hasi ukande <strong>Add to Home Screen</strong>."
+
+#: templates\pages\home.html templates\partials\navbar.html
+#: templates\properties\list.html
+msgid "Search"
+msgstr "Shakisha"
+
+#: templates\partials\navbar.html
+msgid "Search a house, apartment, plot or place, e.g. house Kimironko"
+msgstr ""
+"Shakisha inzu, inzu yo mu igorofa, ikibanza cyangwa ahantu, urugero: inzu "
+"Kimironko"
+
+#: templates\partials\navbar.html
+msgid "Search properties"
+msgstr "Shakisha imitungo"
+
+#: templates\properties\detail.html
+msgid "Sector / area:"
+msgstr "Umurenge / agace:"
+
+#: templates\pages\home.html
+msgid "See all hot deals"
+msgstr "Reba amahirwe meza yose"
+
+#: templates\partials\js_text.html
+msgid "See all {n} results for “{q}”"
+msgstr "Reba ibisubizo {n} byose bya “{q}”"
+
+#: templates\pages\get_app.html
+msgid "See how to install"
+msgstr "Reba uko wayishyiraho"
+
+#: templates\base.html
+msgid "See it"
+msgstr "Reba"
+
+#: templates\properties\detail.html
+msgid "See similar properties"
+msgstr "Reba imitungo isa nawo"
+
+#: templates\partials\js_text.html
+msgid "See {n} result for “{q}”"
+msgstr "Reba igisubizo {n} cya “{q}”"
+
+#: templates\partials\navbar.html
+msgid "Sell or rent with us."
+msgstr "Gurisha cyangwa ukodeshe natwe."
+
+#: templates\partials\navbar.html
+msgid ""
+"Sell or rent your house, apartment, plot, land or commercial property with "
+"us. No account needed."
+msgstr ""
+"Gurisha cyangwa ukodeshe inzu yawe, inzu yo mu igorofa, ikibanza, ubutaka "
+"cyangwa umutungo w'ubucuruzi natwe. Nta konti ikenewe."
+
+#: templates\inquiries\conversations.html templates\partials\my_messages.html
+msgid "Send"
+msgstr "Ohereza"
+
+#: templates\properties\submit.html
+msgid "Send my property for listing"
+msgstr "Ohereza umutungo wanjye ngo utangazwe"
+
+#: templates\pages\report_problem.html
+msgid "Send report"
+msgstr "Ohereza raporo"
+
+#: templates\partials\js_text.html
+msgid "Sent. The agent will reply here. You can also use WhatsApp below."
+msgstr ""
+"Byoherejwe. Umuhuza azagusubiriza hano. Ushobora no gukoresha WhatsApp "
+"hepfo."
+
+#: templates\partials\property_card.html
+msgid "Share"
+msgstr "Sangiza"
+
+#: templates\partials\property_card.html
+msgid "Share %(title)s"
+msgstr "Sangiza %(title)s"
+
+#: templates\partials\js_text.html
+msgid "Show password"
+msgstr "Erekana ijambo ry'ibanga"
+
+#: templates\partials\footer.html
+msgid "Sign In"
+msgstr "Injira"
+
+#: templates\partials\js_text.html
+msgid "Sign in failed. Please try again."
+msgstr "Kwinjira byanze. Ongera ugerageze."
+
+#: templates\partials\js_text.html
+msgid "Signing in…"
+msgstr "Kwinjira…"
+
+#: templates\properties\detail.html
+msgid "Similar properties"
+msgstr "Imitungo isa nawo"
+
+#: templates\properties\detail.html
+msgid "Similar properties may still be available."
+msgstr "Imitungo isa nawo ishobora kuba igihari."
+
+#: templates\properties\detail.html
+msgid "Size"
+msgstr "Ingano"
+
+#: templates\400.html
+msgid "Something in this request was not valid. Please go back and try again."
+msgstr "Hari ikitari cyo mu byo wasabye. Subira inyuma wongere ugerageze."
+
+#: templates\pages\help.html
+msgid ""
+"Something looks wrong (a fake listing, a request for money, wrong "
+"information)? Use <strong>Report this listing</strong> on the property page,"
+" or <a href=\"%(report_url)s\">Report a problem</a>."
+msgstr ""
+"Hari ikintu kidasanzwe (itangazo ry'ikinyoma, gusabwa amafaranga, amakuru "
+"atari yo)? Koresha <strong>Tanga raporo kuri iri tangazo</strong> ku "
+"rupapuro rw'umutungo, cyangwa <a href=\"%(report_url)s\">Tumenyeshe "
+"ikibazo</a>."
+
+#: templates\partials\js_text.html
+msgid "Something went wrong. Please try again."
+msgstr "Hari ikitagenze neza. Ongera ugerageze."
+
+#: templates\properties\detail.html
+msgid "Status:"
+msgstr "Uko bimeze:"
+
+#: templates\pages\help.html
+msgid "Staying safe"
+msgstr "Kwirinda"
+
+#: templates\properties\submit_done.html
+msgid "Submit another property"
+msgstr "Ohereza undi mutungo"
+
+#: templates\pages\home.html
+msgid "Submit the first one."
+msgstr "Ohereza uwa mbere."
+
+#: templates\pages\home.html templates\partials\navbar.html
+msgid "Submit your property"
+msgstr "Ohereza umutungo wawe"
+
+#: templates\partials\footer.html templates\properties\submit.html
+#: templates\properties\submit_choose.html
+msgid "Submit your property (owners)"
+msgstr "Ohereza umutungo wawe (ba nyirabyo)"
+
+#: templates\pages\home.html
+msgid ""
+"Submit your property in 5 minutes. Our agents verify it and advertise it for"
+" you."
+msgstr ""
+"Ohereza umutungo wawe mu minota 5. Abahuza bacu barawugenzura kandi "
+"bakawamamaza."
+
+#: templates\properties\status.html
+msgid "Submitted"
+msgstr "Byoherejwe"
+
+#: templates\pages\contact.html
+msgid "Support"
+msgstr "Ubufasha"
+
+#: templates\base.html
+msgid "Tap <strong>Add</strong>. The app appears on your home screen."
+msgstr "Kanda <strong>Add</strong>. Porogaramu igaragara kuri ecran yawe."
+
+#: templates\pages\help.html
+msgid ""
+"Tap <strong>Get the app</strong> at the top of the website, then "
+"<strong>Download the app</strong>."
+msgstr ""
+"Kanda <strong>Bona porogaramu</strong> hejuru ku rubuga, hanyuma "
+"<strong>Kuramo porogaramu</strong>."
+
+#: templates\pages\get_app.html
+msgid ""
+"Tap <strong>Install app</strong> (or <strong>Add to Home screen</strong>), "
+"then <strong>Install</strong>."
+msgstr ""
+"Kanda <strong>Install app</strong> (cyangwa <strong>Add to Home "
+"screen</strong>), hanyuma <strong>Install</strong>."
+
+#: templates\base.html
+msgid ""
+"Tap <strong>Install app</strong> (or <strong>Add to Home screen</strong>)."
+msgstr ""
+"Kanda <strong>Install app</strong> (cyangwa <strong>Add to Home "
+"screen</strong>)."
+
+#: templates\pages\help.html
+msgid "Tap <strong>Install</strong>, then <strong>Open</strong>."
+msgstr "Kanda <strong>Install</strong>, hanyuma <strong>Open</strong>."
+
+#: templates\base.html
+msgid "Tap <strong>Install</strong>. The app appears on your home screen."
+msgstr "Kanda <strong>Install</strong>. Porogaramu igaragara kuri ecran yawe."
+
+#: templates\pages\help.html
+msgid ""
+"Tap <strong>Share</strong>, then <strong>Add to Home Screen</strong>, then "
+"<strong>Add</strong>."
+msgstr ""
+"Kanda <strong>Share</strong>, hanyuma <strong>Add to Home Screen</strong>, "
+"hanyuma <strong>Add</strong>."
+
+#: templates\pages\help.html
+msgid ""
+"Tap <strong>Submit your property</strong>, choose the type and whether it is"
+" for sale or rent, then add the details and photos. No account needed."
+msgstr ""
+"Kanda <strong>Ohereza umutungo wawe</strong>, hitamo ubwoko kandi uvuge niba"
+" ugurishwa cyangwa ukodeshwa, hanyuma wongeremo amakuru n'amafoto. Nta konti"
+" ikenewe."
+
+#: templates\base.html
+msgid "Tap the <strong>Share</strong> button at the bottom of Safari."
+msgstr "Kanda akabuto <strong>Share</strong> hasi muri Safari."
+
+#: templates\base.html templates\pages\get_app.html
+msgid "Tap the <strong>⋮</strong> menu at the top right of Chrome."
+msgstr "Kanda menu <strong>⋮</strong> hejuru iburyo muri Chrome."
+
+#: templates\favorites\list.html
+msgid "Tap the heart on any property to save it here."
+msgstr "Kanda umutima ku mutungo uwo ari wo wose kugira ngo uwubike hano."
+
+#: templates\pages\help.html
+msgid ""
+"Tap the heart to save a property. Saved properties stay on your phone or "
+"computer; no account needed."
+msgstr ""
+"Kanda umutima kugira ngo ubike umutungo. Imitungo ubitse iguma kuri telefone"
+" cyangwa mudasobwa yawe; nta konti ikenewe."
+
+#: templates\properties\submit.html
+msgid "Tell us about your property"
+msgstr "Tubwire ibyerekeye umutungo wawe"
+
+#: templates\pages\report_problem.html
+msgid "Tell us what went wrong"
+msgstr "Tubwire ikitagenze neza"
+
+#: templates\properties\submit_done.html
+msgid "Thank you!"
+msgstr "Murakoze!"
+
+#: templates\pages\get_app.html
+msgid ""
+"The Android download will be available here very soon. Meanwhile you can "
+"install the app straight from Chrome:"
+msgstr ""
+"Kuramo ku Android bizaboneka hano vuba. Hagati aho ushobora gushyiraho "
+"porogaramu uhereye muri Chrome:"
+
+#: templates\pages\help.html
+msgid ""
+"The agent's reply appears in <strong>Agent replies</strong> (the round "
+"button at the bottom right). A red number shows when you have a new reply."
+msgstr ""
+"Igisubizo cy'umuhuza kigaragara muri <strong>Ibisubizo by'umuhuza</strong> "
+"(akabuto k'uruziga hasi iburyo). Umubare utukura ugaragara iyo ufite "
+"igisubizo gishya."
+
+#: templates\404.html
+msgid ""
+"The page or property you're looking for doesn't exist or is no longer "
+"listed."
+msgstr "Urupapuro cyangwa umutungo ushaka ntubaho cyangwa ntukiri ku rubuga."
+
+#: templates\inquiries\conversations.html
+msgid "This conversation is closed."
+msgstr "Iki kiganiro cyarafunzwe."
+
+#: templates\403_csrf.html
+msgid ""
+"This page was open too long or your browser blocked cookies, so the form "
+"could not be sent safely."
+msgstr ""
+"Uru rupapuro rwamaze igihe kirekire rufunguye cyangwa mushakisha yawe "
+"yahagaritse cookies, bityo ifishi ntiyashoboye koherezwa mu mutekano."
+
+#: templates\properties\detail.html
+msgid "This property is no longer available"
+msgstr "Uyu mutungo ntukiboneka"
+
+#: templates\partials\property_card.html templates\properties\detail.html
+msgid "Trending"
+msgstr "Bikunzwe"
+
+#: templates\pages\home.html
+msgid "Trending now"
+msgstr "Bikunzwe ubu"
+
+#: templates\offline.html
+msgid "Try again"
+msgstr "Ongera ugerageze"
+
+#: templates\properties\list.html
+msgid "Try widening the price range or removing some filters."
+msgstr ""
+"Gerageza kongera urwego rw'ibiciro cyangwa ukureho bimwe mu byo watoranyije."
+
+#: templates\pages\home.html templates\properties\list.html
+msgid "Type"
+msgstr "Ubwoko"
+
+#: templates\pages\help.html
+msgid ""
+"Type a place or a kind of property in the search bar (for example <em>house "
+"Kimironko</em>), or use the filters: location, type, buy or rent, price and "
+"bedrooms."
+msgstr ""
+"Andika ahantu cyangwa ubwoko bw'umutungo aho bashakishiriza (urugero "
+"<em>inzu Kimironko</em>), cyangwa ukoreshe ibyo gutoranya: aho biherereye, "
+"ubwoko, kugura cyangwa gukodesha, igiciro n'ibyumba."
+
+#: templates\partials\my_messages.html
+msgid "Type your message…"
+msgstr "Andika ubutumwa bwawe…"
+
+#: templates\properties\status.html
+msgid "Under review"
+msgstr "Biri gusuzumwa"
+
+#: templates\pages\about.html
+msgid "Verified"
+msgstr "Yagenzuwe"
+
+#: templates\pages\home.html
+msgid "Verified listings"
+msgstr "Amatangazo yagenzuwe"
+
+#: templates\pages\home.html
+msgid "View all"
+msgstr "Reba byose"
+
+#: templates\inquiries\conversations.html
+msgid "View listing"
+msgstr "Reba itangazo"
+
+#: templates\properties\detail.html
+msgid "View photos full screen"
+msgstr "Reba amafoto kuri ecran yose"
+
+#: templates\properties\status.html
+msgid "View your listing"
+msgstr "Reba itangazo ryawe"
+
+#: templates\properties\status.html
+msgid "Views"
+msgstr "Abayirebye"
+
+#: templates\pages\about.html
+msgid "Vision"
+msgstr "Icyerekezo"
+
+#: templates\inquiries\conversations.html
+msgid "Waiting for the agent's reply. They may also answer you on WhatsApp."
+msgstr ""
+"Turategereje igisubizo cy'umuhuza. Ashobora no kugusubiza kuri WhatsApp."
+
+#: templates\pages\about.html
+msgid ""
+"We bring property owners, professional agents and clients together on one "
+"platform, with verified listings, online viewing requests and transparent "
+"communication."
+msgstr ""
+"Duhuza ba nyir'imitungo, abahuza b'umwuga n'abakiriya ku rubuga rumwe, "
+"dufite amatangazo yagenzuwe, gusaba gusura ukoresheje internet n'itumanaho "
+"rinyuze mu mucyo."
+
+#: templates\pages\help.html
+msgid "We list houses, apartments, plots, land and commercial properties."
+msgstr ""
+"Dutangaza amazu, amazu yo mu igorofa, ibibanza, ubutaka n'imitungo "
+"y'ubucuruzi."
+
+#: templates\pages\home.html
+msgid "What are you looking for?"
+msgstr "Urashaka iki?"
+
+#: templates\properties\submit_choose.html
+msgid "What kind of property are you submitting?"
+msgstr "Ni ubuhe bwoko bw'umutungo wohereza?"
+
+#: templates\pages\about.html
+msgid "Who we are"
+msgstr "Abo turi bo"
+
+#: templates\pages\home.html
+msgid "Why Theo Property"
+msgstr "Kuki Theo Property"
+
+#: templates\properties\detail.html
+msgid "Write my own question"
+msgstr "Andika ikibazo cyanjye"
+
+#: templates\partials\my_messages.html
+msgid "Write your name"
+msgstr "Andika izina ryawe"
+
+#: templates\partials\js_text.html
+msgid "Write your name, then press Send."
+msgstr "Andika izina ryawe, hanyuma ukande Ohereza."
+
+#: templates\properties\detail.html
+msgid "Year built:"
+msgstr "Umwaka yubatswemo:"
+
+#: templates\properties\detail.html
+msgid "Yes"
+msgstr "Yego"
+
+#: templates\offline.html
+msgid "You are offline"
+msgstr "Nta interineti ufite"
+
+#: templates\inquiries\conversations.html
+msgid "You are signed in as staff. Answer this client from the dashboard."
+msgstr "Winjiye nk'umukozi. Subiza uyu mukiriya muri dashboard."
+
+#: templates\partials\my_messages.html
+msgid "You are signed in as staff. Tap a client to answer in the dashboard."
+msgstr "Winjiye nk'umukozi. Kanda ku mukiriya umusubirize muri dashboard."
+
+#: templates\pages\help.html
+msgid ""
+"You can also <strong>call</strong> the agent or chat on "
+"<strong>WhatsApp</strong> with the buttons on the property page."
+msgstr ""
+"Ushobora kandi <strong>guhamagara</strong> umuhuza cyangwa kumwandikira kuri"
+" <strong>WhatsApp</strong> ukoresheje utubuto two ku rupapuro rw'umutungo."
+
+#: templates\403.html
+msgid "You don't have permission to view this page."
+msgstr "Ntiwemerewe kureba uru rupapuro."
+
+#: templates\pages\help.html
+msgid ""
+"You get a <strong>reference number</strong>: keep it to <a "
+"href=\"%(status_url)s\">check your listing's status</a>."
+msgstr ""
+"Uhabwa <strong>nimero y'umutungo</strong>: yibike kugira ngo <a "
+"href=\"%(status_url)s\">urebe aho itangazo ryawe rigeze</a>."
+
+#: templates\properties\submit.html
+msgid "Your contact details"
+msgstr "Amakuru yo kukubona"
+
+#: templates\inquiries\conversations.html
+msgid "Your conversations"
+msgstr "Ibiganiro byawe"
+
+#: templates\pages\help.html
+msgid ""
+"Your conversations open on the <strong>same phone or computer</strong> you "
+"used to send them. Use that device to read replies and continue."
+msgstr ""
+"Ibiganiro byawe bifunguka kuri <strong>telefone cyangwa mudasobwa "
+"imwe</strong> wakoresheje ubyohereza. Koresha icyo gikoresho usome ibisubizo"
+" kandi ukomeze."
+
+#: templates\partials\my_messages.html
+msgid "Your conversations with our agents"
+msgstr "Ibiganiro byawe n'abahuza bacu"
+
+#: templates\partials\my_messages.html
+msgid "Your message"
+msgstr "Ubutumwa bwawe"
+
+#: templates\partials\js_text.html
+msgid "Your message was not sent. Please check the form."
+msgstr "Ubutumwa bwawe ntibwoherejwe. Reba neza ifishi."
+
+#: templates\pages\help.html
+msgid ""
+"Your messages are private: only you and the agent (and our administrators) "
+"can read them."
+msgstr ""
+"Ubutumwa bwawe ni ibanga: wowe n'umuhuza (n'abayobozi bacu) ni mwe gusa "
+"mushobora kubusoma."
+
+#: templates\partials\my_messages.html
+msgid "Your name"
+msgstr "Izina ryawe"
+
+#: templates\pages\help.html
+msgid ""
+"Your name and phone number are only seen by our team. Clients contact the "
+"agent."
+msgstr ""
+"Izina ryawe na nimero ya telefone bibonwa n'itsinda ryacu gusa. Abakiriya "
+"bavugana n'umuhuza."
+
+#: templates\properties\submit_done.html
+msgid ""
+"Your property has been submitted. An agent will call you shortly to verify "
+"the details."
+msgstr ""
+"Umutungo wawe woherejwe. Umuhuza azaguhamagara vuba kugira ngo agenzure "
+"amakuru."
+
+#: templates\properties\submit_done.html
+msgid "Your reference number"
+msgstr "Nimero y'umutungo wawe"
+
+#: templates\inquiries\conversations.html
+msgid "Your reply"
+msgstr "Igisubizo cyawe"
+
+#: templates\pages\home.html
+msgid "e.g. Kicukiro, Kimihurura"
+msgstr "urugero: Kicukiro, Kimihurura"
+
+#: templates\pages\get_app.html
+msgid "iPhone or computer?"
+msgstr "iPhone cyangwa mudasobwa?"
+
+#: templates\dashboard\properties\_field.html
+msgid "optional"
+msgstr "si ngombwa"
+
+#: templates\partials\js_text.html
+msgid "{n} listing"
+msgstr "Itangazo {n}"
+
+#: templates\partials\js_text.html
+msgid "{n} listings"
+msgstr "Amatangazo {n}"
+
+#: properties\models.py
+msgid "Air conditioning"
+msgstr "Icyuma gikonjesha"
+
+#: properties\models.py
+msgid "Apartments"
+msgstr "Amazu yo mu igorofa"
+
+#: properties\models.py
+msgid "Backup generator"
+msgstr "Moteri y'umuriro"
+
+#: properties\models.py
+msgid "Balcony"
+msgstr "Balikoni"
+
+#: properties\models.py
+msgid "CCTV"
+msgstr "Camera z'umutekano"
+
+#: properties\models.py
+msgid "Electricity"
+msgstr "Amashanyarazi"
+
+#: properties\models.py
+msgid "Elevator"
+msgstr "Asanseri"
+
+#: properties\models.py
+msgid "Ensure this value is greater than or equal to %(limit_value)s."
+msgstr "Menya neza ko uyu mubare ungana cyangwa urenze %(limit_value)s."
+
+#: properties\models.py
+msgid "Ensure this value is less than or equal to %(limit_value)s."
+msgstr "Menya neza ko uyu mubare ungana cyangwa uri munsi ya %(limit_value)s."
+
+#: properties\models.py
+msgid "Enter a number."
+msgstr "Andika umubare."
+
+#: properties\models.py
+msgid "Enter a valid email address."
+msgstr "Andika imeyili nyayo."
+
+#: properties\models.py
+msgid "Enter a whole number."
+msgstr "Andika umubare wuzuye."
+
+#: properties\models.py
+msgid "Fence & gate"
+msgstr "Uruzitiro n'igipangu"
+
+#: properties\models.py
+msgid "Garden"
+msgstr "Ubusitani"
+
+#: properties\models.py
+msgid "Generator"
+msgstr "Moteri y'umuriro"
+
+#: properties\models.py
+msgid "Gym"
+msgstr "Aho gukorera siporo"
+
+#: properties\models.py
+msgid "Internet"
+msgstr "Interineti"
+
+#: properties\models.py
+msgid "Land & Plots"
+msgstr "Ubutaka n'ibibanza"
+
+#: properties\models.py
+msgid "Luxury"
+msgstr "Iby'akataraboneka"
+
+#: properties\models.py
+msgid "No file was submitted. Check the encoding type on the form."
+msgstr "Nta dosiye yoherejwe."
+
+#: properties\models.py
+msgid "Offices"
+msgstr "Ibiro"
+
+#: properties\models.py
+msgid "Residential"
+msgstr "Amacumbi"
+
+#: properties\models.py
+msgid "Road access"
+msgstr "Umuhanda ugerayo"
+
+#: properties\models.py
+msgid "Rooftop terrace"
+msgstr "Terasi yo hejuru"
+
+#: properties\models.py
+msgid "Security"
+msgstr "Umutekano"
+
+#: properties\models.py
+msgid "Security guard"
+msgstr "Umuzamu"
+
+#: properties\models.py
+msgid ""
+"Select a valid choice. That choice is not one of the available choices."
+msgstr "Hitamo igikwiye. Icyo wahisemo ntikiri mu byo guhitamo."
+
+#: properties\models.py
+msgid "Servant quarter"
+msgstr "Inzu y'abakozi"
+
+#: properties\models.py
+msgid "Servant quarters"
+msgstr "Inzu y'abakozi"
+
+#: properties\models.py
+msgid "Solar power"
+msgstr "Imirasire y'izuba"
+
+#: properties\models.py
+msgid "Solar water heater"
+msgstr "Icyuma gishyushya amazi cy'izuba"
+
+#: properties\models.py
+msgid "Staff quarters"
+msgstr "Inzu y'abakozi"
+
+#: properties\models.py
+msgid "Swimming pool"
+msgstr "Pisine"
+
+#: properties\models.py
+msgid "The submitted file is empty."
+msgstr "Dosiye yoherejwe irimo ubusa."
+
+#: properties\models.py
+msgid "This field is required."
+msgstr "Aha hagomba kuzuzwa."
+
+#: properties\models.py
+msgid "Title deed"
+msgstr "Icyangombwa cy'ubutaka"
+
+#: properties\models.py
+msgid ""
+"Upload a valid image. The file you uploaded was either not an image or a "
+"corrupted image."
+msgstr "Ohereza ifoto nyayo. Dosiye wohereje si ifoto cyangwa yangiritse."
+
+#: properties\models.py
+msgid "Water"
+msgstr "Amazi"
+
+#: properties\models.py
+msgid "Water connection"
+msgstr "Amazi"
+
+#: properties\models.py
+msgid "Water tank"
+msgstr "Ikigega cy'amazi"
+
+#: properties\models.py
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: properties\models.py
+msgid "day"
+msgstr "umunsi"
+
+#: properties\models.py
+msgid "month"
+msgstr "ukwezi"
+
+#: properties\models.py
+msgid "night"
+msgstr "ijoro"
+
+#: properties\models.py
+msgid "week"
+msgstr "icyumweru"
+
+#: properties\models.py
+msgid "year"
+msgstr "umwaka"
+
+#: templates\base.html
+msgid "Answer to your report"
+msgstr "Igisubizo kuri raporo yawe"
+
+#: dashboard\insights.py
+msgid ""
+"Thank you. Your report was sent to our administrators. Their answer will "
+"appear at the bottom of the website on this device (and by email if you gave"
+" one)."
+msgstr ""
+"Murakoze. Raporo yanyu yoherejwe abayobozi bacu. Igisubizo cyabo "
+"kizagaragara hasi ku rubuga kuri iki gikoresho (no kuri imeyili niba "
+"mwayitanze)."
+
+#: templates\base.html
+msgid "What you reported"
+msgstr "Ibyo watangarije raporo"
+
+#: dashboard\insights.py
+msgid "Your email (optional: to receive our answer by email)"
+msgstr ""
+"Imeyili yawe (si ngombwa: kugira ngo wakire igisubizo cyacu kuri imeyili)"
+
+#: templates\partials\navbar.html
+msgid "Get app"
+msgstr "Porogaramu"
+
+#~ msgid "Phone or email (optional, if you want an answer)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Thank you. Your report was sent to our administrators, who will look into "
+#~ "it."
+#~ msgstr ""

@@ -1,14 +1,15 @@
 {% extends "base.html" %}
-{% block title %}Check listing status | {{ site.site_name }}{% endblock %}
+{% load i18n %}
+{% block title %}{% translate "Check listing status" %} | {{ site.site_name }}{% endblock %}
 {% block content %}
-<div class="page-header"><div class="container"><div class="eyebrow">For property owners</div><h1 class="mb-0">Check your listing status</h1></div></div>
+<div class="page-header"><div class="container"><div class="eyebrow">{% translate "For property owners" %}</div><h1 class="mb-0">{% translate "Check your listing status" %}</h1></div></div>
 <div class="container py-5">
   <div class="row justify-content-center g-4">
     <div class="col-lg-5">
       <div class="side-card">
         <form method="get">
           {% include "partials/form_fields.html" with col="col-12" %}
-          <button class="btn btn-primary w-100 mt-3">Check status</button>
+          <button class="btn btn-primary w-100 mt-3">{% translate "Check status" %}</button>
         </form>
       </div>
     </div>
@@ -18,14 +19,14 @@
         <div class="small text-muted">{{ property.reference }}</div>
         <h5>{{ property.title }}</h5>
         <dl class="row small mb-3">
-          <dt class="col-5">Listing status</dt><dd class="col-7"><span class="status-pill st-{{ property.approval_status }}">{% if property.approval_status == 'pending' %}Under review{% else %}{{ property.get_approval_status_display }}{% endif %}</span></dd>
-          <dt class="col-5">Availability</dt><dd class="col-7">{{ property.get_availability_display }}</dd>
-          <dt class="col-5">Agent</dt><dd class="col-7">{% if property.agent %}{{ property.agent }}{% if property.agent.phone %} · {{ property.agent.phone }}{% endif %}{% else %}Being assigned{% endif %}</dd>
-          <dt class="col-5">Submitted</dt><dd class="col-7">{{ property.created_at|date:"d M Y" }}</dd>
-          {% if property.is_public %}<dt class="col-5">Views</dt><dd class="col-7">{{ property.views }}</dd>{% endif %}
-          {% if property.rejection_reason %}<dt class="col-5">Note</dt><dd class="col-7">{{ property.rejection_reason }}</dd>{% endif %}
+          <dt class="col-5">{% translate "Listing status" %}</dt><dd class="col-7"><span class="status-pill st-{{ property.approval_status }}">{% if property.approval_status == 'pending' %}{% translate "Under review" %}{% else %}{{ property.get_approval_status_display }}{% endif %}</span></dd>
+          <dt class="col-5">{% translate "Availability" %}</dt><dd class="col-7">{{ property.get_availability_display }}</dd>
+          <dt class="col-5">{% translate "Agent" %}</dt><dd class="col-7">{% if property.agent %}{{ property.agent }}{% if property.agent.phone %} · {{ property.agent.phone }}{% endif %}{% else %}{% translate "Being assigned" %}{% endif %}</dd>
+          <dt class="col-5">{% translate "Submitted" %}</dt><dd class="col-7">{{ property.created_at|date:"d M Y" }}</dd>
+          {% if property.is_public %}<dt class="col-5">{% translate "Views" %}</dt><dd class="col-7">{{ property.views }}</dd>{% endif %}
+          {% if property.rejection_reason %}<dt class="col-5">{% translate "Note" %}</dt><dd class="col-7">{{ property.rejection_reason }}</dd>{% endif %}
         </dl>
-        {% if property.is_public %}<a href="{{ property.get_absolute_url }}" class="btn btn-outline-primary w-100">View your listing</a>{% endif %}
+        {% if property.is_public %}<a href="{{ property.get_absolute_url }}" class="btn btn-outline-primary w-100">{% translate "View your listing" %}</a>{% endif %}
       </div>
     </div>
     {% endif %}

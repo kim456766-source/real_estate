@@ -1,4 +1,4 @@
-{% load humanize %}
+{% load humanize i18n %}
 <article class="pcard{% if p.is_hot_deal %} is-hot{% endif %}">
   <div class="pcard-media">
     {% with img=p.cover_image %}
@@ -7,20 +7,20 @@
     {% endwith %}
 
     <div class="pcard-tags">
-      {% if p.is_hot_deal %}<span class="ptag ptag-hot"><i class="fa-solid fa-fire"></i> Hot deal</span>{% endif %}
-      {% if p.is_new %}<span class="ptag ptag-new">New</span>{% endif %}
-      {% if p.is_trending and not p.is_hot_deal %}<span class="ptag ptag-trend"><i class="fa-solid fa-arrow-trend-up"></i> Trending</span>{% endif %}
+      {% if p.is_hot_deal %}<span class="ptag ptag-hot"><i class="fa-solid fa-fire"></i> {% translate "Hot deal" %}</span>{% endif %}
+      {% if p.is_new %}<span class="ptag ptag-new">{% translate "New" %}</span>{% endif %}
+      {% if p.is_trending and not p.is_hot_deal %}<span class="ptag ptag-trend"><i class="fa-solid fa-arrow-trend-up"></i> {% translate "Trending" %}</span>{% endif %}
       {% if p.availability != 'available' %}<span class="ptag ptag-status">{{ p.get_availability_display }}</span>{% endif %}
     </div>
 
     <div class="pcard-actions">
       <form method="post" action="{% url 'favorites:toggle' p.pk %}" class="js-fav">{% csrf_token %}
         <input type="hidden" name="next" value="{{ request.get_full_path }}">
-        <button class="pcard-btn{% if p.pk in fav_ids %} active{% endif %}" title="Save" aria-label="Save {{ p.title }}">
+        <button class="pcard-btn{% if p.pk in fav_ids %} active{% endif %}" title="{% translate 'Save' %}" aria-label="{% blocktranslate with title=p.title %}Save {{ title }}{% endblocktranslate %}">
           <i class="{% if p.pk in fav_ids %}fa-solid{% else %}fa-regular{% endif %} fa-heart"></i>
         </button>
       </form>
-      <button type="button" class="pcard-btn js-share" title="Share" aria-label="Share {{ p.title }}"
+      <button type="button" class="pcard-btn js-share" title="{% translate 'Share' %}" aria-label="{% blocktranslate with title=p.title %}Share {{ title }}{% endblocktranslate %}"
               data-url="{{ request.scheme }}://{{ request.get_host }}{{ p.get_absolute_url }}" data-title="{{ p.title }}">
         <i class="fa-solid fa-arrow-up-from-bracket"></i>
       </button>
@@ -30,11 +30,11 @@
   </div>
 
   <div class="pcard-body">
-    <div class="pcard-price">{{ p.price|floatformat:0|intcomma }} {{ p.currency }}{% if p.purpose == 'rent' and p.rent_period %}<span class="pcard-period"> / {{ p.rent_period }}</span>{% endif %}</div>
+    <div class="pcard-price">{{ p.price|floatformat:0|intcomma }} {{ p.currency }}{% if p.purpose == 'rent' and p.rent_period %}<span class="pcard-period"> / {% translate p.rent_period %}</span>{% endif %}</div>
     <div class="pcard-specs">
       {% if p.is_land %}{{ p.get_property_type_display }}{% if p.size_sqm %} · {{ p.size_sqm|intcomma }} m²{% endif %}
-      {% elif p.property_type == 'commercial' %}Commercial{% if p.size_sqm %} · {{ p.size_sqm|intcomma }} m²{% endif %}{% if p.parking_spaces %} · {{ p.parking_spaces }} Parking{% endif %}
-      {% else %}{{ p.bedrooms }} Bed{{ p.bedrooms|pluralize }} · {{ p.bathrooms }} Bath{{ p.bathrooms|pluralize }}{% if p.size_sqm %} · {{ p.size_sqm|intcomma }} m²{% endif %}{% endif %}
+      {% elif p.property_type == 'commercial' %}{% translate "Commercial" %}{% if p.size_sqm %} · {{ p.size_sqm|intcomma }} m²{% endif %}{% if p.parking_spaces %} · {% blocktranslate count n=p.parking_spaces %}{{ n }} Parking{% plural %}{{ n }} Parking{% endblocktranslate %}{% endif %}
+      {% else %}{% blocktranslate count n=p.bedrooms %}{{ n }} Bed{% plural %}{{ n }} Beds{% endblocktranslate %} · {% blocktranslate count n=p.bathrooms %}{{ n }} Bath{% plural %}{{ n }} Baths{% endblocktranslate %}{% if p.size_sqm %} · {{ p.size_sqm|intcomma }} m²{% endif %}{% endif %}
     </div>
     <div class="pcard-loc"><i class="fa-solid fa-location-dot"></i>{{ p.sector|default:p.district|default:"Rwanda" }}</div>
     <a href="{{ p.get_absolute_url }}" class="stretched-link pcard-link"><span class="visually-hidden">{{ p.title }}</span></a>

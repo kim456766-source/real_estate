@@ -1,31 +1,31 @@
 {% extends "base.html" %}
-{% load static %}
-{% block title %}Get the app | {{ site.site_name }}{% endblock %}
-{% block meta_description %}Download the {{ site.site_name }} app for Android: houses, apartments, plots and land across Rwanda.{% endblock %}
+{% load static i18n %}
+{% block title %}{% translate "Get the app" %} | {{ site.site_name }}{% endblock %}
+{% block meta_description %}{% blocktranslate with name=site.site_name %}Download the {{ name }} app for Android: houses, apartments, plots and land across Rwanda.{% endblocktranslate %}{% endblock %}
 {% block content %}
 <div class="container py-4" style="max-width:720px">
   <div class="text-center mb-4">
     <img src="{% static 'img/app-icon-192.png' %}" alt="" width="96" height="96" class="rounded-4 border shadow-sm mb-3">
-    <h1 class="section-title mb-1">Get the {{ site.site_name }} app</h1>
-    <p class="text-muted mb-0">Free. Every listing, hot deals and your conversations with agents, in one tap from your home screen.</p>
+    <h1 class="section-title mb-1">{% blocktranslate with name=site.site_name %}Get the {{ name }} app{% endblocktranslate %}</h1>
+    <p class="text-muted mb-0">{% translate "Free. Every listing, hot deals and your conversations with agents, in one tap from your home screen." %}</p>
   </div>
 
   {# Android: the APK #}
   <div class="side-card mb-3" id="android">
-    <h2 class="h5 fw-bold"><i class="fa-brands fa-android me-2 text-success"></i>Android phones</h2>
+    <h2 class="h5 fw-bold"><i class="fa-brands fa-android me-2 text-success"></i>{% translate "Android phones" %}</h2>
     {% if apk_url %}
     <a href="{{ apk_url }}" download="TheoProperty.apk" class="btn btn-get-app btn-lg w-100 justify-content-center my-2" id="apkDownload">
-      <i class="fa-solid fa-download"></i><span>Download the app (APK)</span></a>
-    <p class="small text-muted mb-0">Android 7 or newer. <a href="{% url 'pages:help' %}#app">Installation steps</a></p>
+      <i class="fa-solid fa-download"></i><span>{% translate "Download the app (APK)" %}</span></a>
+    <p class="small text-muted mb-0">{% translate "Android 7 or newer." %} <a href="{% url 'pages:help' %}#app">{% translate "Installation steps" %}</a></p>
     {% else %}
-    <p class="small mb-2">The Android download will be available here very soon. Meanwhile you can install the app straight from Chrome:</p>
+    <p class="small mb-2">{% translate "The Android download will be available here very soon. Meanwhile you can install the app straight from Chrome:" %}</p>
     <ol class="small mb-0">
-      <li>Tap the <strong>⋮</strong> menu at the top right of Chrome.</li>
-      <li>Tap <strong>Install app</strong> (or <strong>Add to Home screen</strong>), then <strong>Install</strong>.</li>
+      <li>{% blocktranslate trimmed %}Tap the <strong>⋮</strong> menu at the top right of Chrome.{% endblocktranslate %}</li>
+      <li>{% blocktranslate trimmed %}Tap <strong>Install app</strong> (or <strong>Add to Home screen</strong>), then <strong>Install</strong>.{% endblocktranslate %}</li>
     </ol>
     {% endif %}
   </div>
 
-  <p class="text-center small mb-0"><i class="fa-brands fa-apple me-1"></i>iPhone or computer? <a href="{% url 'pages:help' %}#app">See how to install</a></p>
+  <p class="text-center small mb-0"><i class="fa-brands fa-apple me-1"></i>{% translate "iPhone or computer?" %} <a href="{% url 'pages:help' %}#app">{% translate "See how to install" %}</a></p>
 </div>
 {% endblock %}

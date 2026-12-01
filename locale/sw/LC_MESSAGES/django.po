@@ -1,0 +1,2502 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Theo Property\n"
+"Language: sw\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: config\settings.py
+msgid "English"
+msgstr "Kiingereza"
+
+#: config\settings.py
+msgid "French"
+msgstr "Kifaransa"
+
+#: config\settings.py
+msgid "Kinyarwanda"
+msgstr "Kinyarwanda"
+
+#: config\settings.py
+msgid "Swahili"
+msgstr "Kiswahili"
+
+#: properties\forms.py
+msgid "Add 1 to 15 clear photos (JPG, PNG or WEBP, any size)."
+msgstr "Ongeza picha 1 hadi 15 zilizo wazi (JPG, PNG au WEBP, ukubwa wowote)."
+
+#: inquiries\views.py templates\properties\status.html
+msgid "Agent"
+msgstr "Wakala"
+
+#: properties\views.py
+msgid "All Properties"
+msgstr "Mali zote"
+
+#: dashboard\models.py
+msgid "Already sold or rented"
+msgstr "Tayari imeuzwa au kukodishwa"
+
+#: properties\forms.py templates\properties\detail.html
+msgid "Amenities"
+msgstr "Huduma"
+
+#: properties\filters.py
+msgid "Any status"
+msgstr "Hali yoyote"
+
+#: properties\filters.py
+msgid "Any type"
+msgstr "Aina yoyote"
+
+#: properties\forms.py properties\models.py
+msgid "Apartment"
+msgstr "Fleti"
+
+#: properties\models.py
+msgid "Approved"
+msgstr "Imeidhinishwa"
+
+#: properties\views.py
+msgid "Are the documents ready?"
+msgstr "Hati ziko tayari?"
+
+#: properties\models.py
+msgid "Available"
+msgstr "Inapatikana"
+
+#: properties\forms.py templates\properties\detail.html
+msgid "Bathrooms"
+msgstr "Bafu"
+
+#: properties\filters.py
+msgid "Bathrooms (min)"
+msgstr "Bafu (angalau)"
+
+#: properties\forms.py templates\properties\detail.html
+msgid "Bedrooms"
+msgstr "Vyumba vya kulala"
+
+#: properties\filters.py
+msgid "Bedrooms (min)"
+msgstr "Vyumba vya kulala (angalau)"
+
+#: pages\views.py
+msgid "Book a visit"
+msgstr "Panga ziara"
+
+#: properties\forms.py
+msgid "Building plot for a house"
+msgstr "Kiwanja cha kujenga nyumba"
+
+#: properties\filters.py templates\properties\list.html
+msgid "Buy or rent"
+msgstr "Kununua au kukodisha"
+
+#: properties\views.py
+msgid "Can we schedule a time to view it?"
+msgstr "Tunaweza kupanga muda wa kuiona?"
+
+#: properties\forms.py properties\models.py templates\pages\home.html
+#: templates\partials\footer.html
+msgid "Commercial"
+msgstr "Biashara"
+
+#: properties\models.py
+msgid "Commercial Building"
+msgstr "Jengo la biashara"
+
+#: properties\views.py
+msgid "Commercial Properties"
+msgstr "Mali za biashara"
+
+#: properties\forms.py
+msgid "Currency"
+msgstr "Sarafu"
+
+#: properties\models.py
+msgid "Deactivated"
+msgstr "Imezimwa"
+
+#: properties\forms.py
+msgid ""
+"Describe the property: rooms, condition, neighbourhood, documents "
+"available..."
+msgstr "Eleza mali: vyumba, hali yake, mtaa, hati zilizopo..."
+
+#: properties\forms.py templates\properties\detail.html
+msgid "Description"
+msgstr "Maelezo"
+
+#: inquiries\forms.py
+msgid "Enter a valid phone number, e.g. 0788 123 456 or +250 788 123 456."
+msgstr "Weka namba sahihi ya simu, mfano 0788 123 456 au +250 788 123 456."
+
+#: dashboard\models.py
+msgid "Fake listing / scam"
+msgstr "Tangazo bandia / utapeli"
+
+#: properties\forms.py
+msgid "Family homes, bungalows, villas"
+msgstr "Nyumba za familia, bangalo, villa"
+
+#: properties\forms.py
+msgid "Farm land or large parcels"
+msgstr "Ardhi ya kilimo au viwanja vikubwa"
+
+#: properties\forms.py
+msgid "Flats and apartments in a building"
+msgstr "Fleti katika jengo"
+
+#: properties\models.py
+msgid "For Rent"
+msgstr "Inakodishwa"
+
+#: properties\models.py
+msgid "For Sale"
+msgstr "Inauzwa"
+
+#: properties\forms.py templates\pages\home.html
+#: templates\partials\footer.html
+msgid "For rent"
+msgstr "Inakodishwa"
+
+#: properties\forms.py templates\pages\home.html
+#: templates\partials\footer.html
+msgid "For sale"
+msgstr "Inauzwa"
+
+#: properties\forms.py properties\models.py
+msgid "Furnished"
+msgstr "Ina samani"
+
+#: properties\views.py
+msgid ""
+"Good news: your property %(ref)s was accepted. %(agent)s, our agent, will "
+"call you to check the details and arrange photos."
+msgstr ""
+"Habari njema: mali yako %(ref)s imekubaliwa. %(agent)s, wakala wetu, "
+"atakupigia ili kuthibitisha taarifa na kupanga picha."
+
+#: pages\views.py templates\base.html templates\pages\contact.html
+msgid "Hello Theo Property, I need help with "
+msgstr "Habari Theo Property, nahitaji msaada kuhusu "
+
+#: pages\views.py
+msgid "Hello Theo Property, I want to buy a property. My budget is "
+msgstr "Habari Theo Property, nataka kununua mali. Bajeti yangu ni "
+
+#: pages\views.py
+msgid "Hello Theo Property, I'd like to visit a property. Reference: "
+msgstr ""
+"Habari Theo Property, ningependa kutembelea mali. Namba ya kumbukumbu: "
+
+#: pages\views.py
+msgid ""
+"Hello Theo Property, I'm a property owner and I want to sell / rent out my "
+"property."
+msgstr ""
+"Habari Theo Property, mimi ni mmiliki wa mali na ninataka kuiuza / "
+"kuikodisha."
+
+#: pages\views.py
+msgid "Hello Theo Property, I'm looking for a place to rent in "
+msgstr "Habari Theo Property, natafuta mahali pa kukodisha huko "
+
+#: properties\views.py
+msgid "Hello, I am interested in %(title)s (%(ref)s)."
+msgstr "Habari, ninavutiwa na %(title)s (%(ref)s)."
+
+#: properties\views.py
+msgid "Hot Deals"
+msgstr "Ofa motomoto"
+
+#: properties\forms.py properties\models.py
+msgid "House"
+msgstr "Nyumba"
+
+#: properties\forms.py
+msgid ""
+"I confirm I am the owner (or authorised to sell/rent) and the details are "
+"correct."
+msgstr ""
+"Nathibitisha kuwa mimi ni mmiliki (au nimeruhusiwa kuuza/kukodisha) na "
+"taarifa ni sahihi."
+
+#: pages\views.py
+msgid "I want to buy"
+msgstr "Nataka kununua"
+
+#: pages\views.py
+msgid "I want to rent"
+msgstr "Nataka kukodisha"
+
+#: pages\views.py
+msgid "I want to sell or rent out"
+msgstr "Nataka kuuza au kukodisha mali yangu"
+
+#: properties\views.py
+msgid "Is the price negotiable?"
+msgstr "Bei inajadilika?"
+
+#: properties\views.py
+msgid "Is this property still available?"
+msgstr "Mali hii bado inapatikana?"
+
+#: properties\filters.py
+msgid "Keyword"
+msgstr "Neno kuu"
+
+#: properties\forms.py properties\models.py templates\pages\home.html
+#: templates\partials\footer.html
+msgid "Land"
+msgstr "Ardhi"
+
+#: properties\filters.py templates\properties\list.html
+msgid "Largest first"
+msgstr "Kubwa kwanza"
+
+#: properties\filters.py templates\pages\home.html
+#: templates\properties\detail.html templates\properties\list.html
+msgid "Location"
+msgstr "Mahali"
+
+#: properties\filters.py templates\properties\list.html
+msgid "Max price"
+msgstr "Bei ya juu"
+
+#: properties\filters.py
+msgid "Max size (m²)"
+msgstr "Ukubwa wa juu (m²)"
+
+#: inquiries\forms.py
+msgid "Message"
+msgstr "Ujumbe"
+
+#: properties\filters.py templates\properties\list.html
+msgid "Min price"
+msgstr "Bei ya chini"
+
+#: properties\filters.py
+msgid "Min size (m²)"
+msgstr "Ukubwa wa chini (m²)"
+
+#: properties\filters.py templates\properties\list.html
+msgid "Most viewed"
+msgstr "Zilizotazamwa zaidi"
+
+#: inquiries\forms.py
+msgid "Name"
+msgstr "Jina"
+
+#: properties\filters.py templates\properties\list.html
+msgid "Newest first"
+msgstr "Mpya kwanza"
+
+#: properties\views.py
+msgid "No property found with that reference and phone number."
+msgstr ""
+"Hakuna mali iliyopatikana yenye namba hiyo ya kumbukumbu na simu hiyo."
+
+#: dashboard\models.py
+msgid "Offensive or inappropriate content"
+msgstr "Maudhui ya kuudhi au yasiyofaa"
+
+#: properties\models.py templates\pages\contact.html
+msgid "Office"
+msgstr "Ofisi"
+
+#: pages\views.py
+msgid "Other question"
+msgstr "Swali jingine"
+
+#: properties\forms.py
+msgid "Parking spaces"
+msgstr "Nafasi za maegesho"
+
+#: properties\models.py
+msgid "Pending Approval"
+msgstr "Inasubiri idhini"
+
+#: properties\forms.py
+msgid "Phone number used when submitting"
+msgstr "Namba ya simu uliyotumia kutuma"
+
+#: properties\forms.py
+msgid "Please add at least one photo."
+msgstr "Tafadhali ongeza angalau picha moja."
+
+#: properties\views.py
+msgid ""
+"Please choose one of the property types below and whether it is for sale or "
+"rent."
+msgstr ""
+"Tafadhali chagua aina ya mali hapa chini na kama inauzwa au inakodishwa."
+
+#: inquiries\forms.py
+msgid ""
+"Please confirm that your number is registered on WhatsApp: the agent will "
+"answer you there."
+msgstr ""
+"Tafadhali thibitisha kuwa namba yako imesajiliwa WhatsApp: wakala atakujibu "
+"huko."
+
+#: inquiries\views.py
+msgid "Please write a message before sending."
+msgstr "Tafadhali andika ujumbe kabla ya kutuma."
+
+#: inquiries\views.py templates\partials\js_text.html
+msgid "Please write a message."
+msgstr "Tafadhali andika ujumbe."
+
+#: inquiries\forms.py templates\partials\js_text.html
+msgid "Please write your name, so the agent knows who is asking."
+msgstr "Tafadhali andika jina lako, ili wakala ajue anayeuliza."
+
+#: properties\forms.py properties\models.py
+msgid "Plot"
+msgstr "Kiwanja"
+
+#: properties\views.py templates\partials\navbar.html
+msgid "Plots & Land"
+msgstr "Viwanja na ardhi"
+
+#: properties\forms.py
+msgid "Price"
+msgstr "Bei"
+
+#: properties\filters.py templates\properties\list.html
+msgid "Price: high to low"
+msgstr "Bei: juu hadi chini"
+
+#: properties\filters.py templates\properties\list.html
+msgid "Price: low to high"
+msgstr "Bei: chini hadi juu"
+
+#: dashboard\models.py
+msgid "Problem with an agent"
+msgstr "Tatizo na wakala"
+
+#: properties\views.py
+msgid "Properties for Rent"
+msgstr "Mali za kukodisha"
+
+#: properties\views.py
+msgid "Properties for Sale"
+msgstr "Mali zinazouzwa"
+
+#: properties\views.py
+msgid "Properties our team has picked for you right now."
+msgstr "Mali ambazo timu yetu imekuchagulia sasa."
+
+#: properties\forms.py templates\properties\detail.html
+msgid "Property photos"
+msgstr "Picha za mali"
+
+#: properties\views.py
+msgid "Reason: %(reason)s"
+msgstr "Sababu: %(reason)s"
+
+#: properties\forms.py
+msgid "Reference number"
+msgstr "Namba ya kumbukumbu"
+
+#: properties\models.py
+msgid "Rejected"
+msgstr "Imekataliwa"
+
+#: properties\forms.py
+msgid "Rent is paid"
+msgstr "Kodi inalipwa"
+
+#: properties\forms.py
+msgid "Rent price"
+msgstr "Bei ya kodi"
+
+#: properties\models.py
+msgid "Rented"
+msgstr "Imekodishwa"
+
+#: properties\models.py
+msgid "Reserved"
+msgstr "Imehifadhiwa"
+
+#: properties\similar.py
+msgid "Same area (%(place)s)"
+msgstr "Eneo moja (%(place)s)"
+
+#: properties\similar.py
+msgid "Same area (%(place)s) · similar price"
+msgstr "Eneo moja (%(place)s) · bei inayofanana"
+
+#: properties\forms.py
+msgid "Sector / area"
+msgstr "Sekta / eneo"
+
+#: properties\forms.py
+msgid "Select"
+msgstr "Chagua"
+
+#: properties\forms.py
+msgid "Shops, offices, warehouses, buildings"
+msgstr "Maduka, ofisi, maghala, majengo"
+
+#: properties\similar.py
+msgid "Similar price"
+msgstr "Bei inayofanana"
+
+#: properties\forms.py
+msgid "Size (m²)"
+msgstr "Ukubwa (m²)"
+
+#: properties\models.py
+msgid "Sold"
+msgstr "Imeuzwa"
+
+#: dashboard\models.py
+msgid "Something else"
+msgstr "Kitu kingine"
+
+#: properties\filters.py
+msgid "Sort"
+msgstr "Panga"
+
+#: properties\filters.py templates\properties\list.html
+msgid "Sort by"
+msgstr "Panga kwa"
+
+#: properties\forms.py
+msgid "Street / landmark"
+msgstr "Mtaa / alama"
+
+#: properties\forms.py
+msgid "Submission rejected."
+msgstr "Ombi limekataliwa."
+
+#: dashboard\insights.py
+msgid "Tell us more"
+msgstr "Tueleze zaidi"
+
+#: inquiries\forms.py
+msgid "This number is registered on WhatsApp"
+msgstr "Namba hii imesajiliwa WhatsApp"
+
+#: inquiries\views.py
+msgid "This property is no longer available."
+msgstr "Mali hii haipatikani tena."
+
+#: inquiries\views.py
+msgid ""
+"This property is no longer available. Have a look at similar properties "
+"below."
+msgstr "Mali hii haipatikani tena. Angalia mali zinazofanana hapa chini."
+
+#: properties\forms.py
+msgid "Title"
+msgstr "Kichwa"
+
+#: properties\views.py
+msgid ""
+"Too many submissions from your connection. Please try again later or contact"
+" us directly."
+msgstr ""
+"Maombi mengi mno kutoka kwenye muunganisho wako. Tafadhali jaribu tena "
+"baadaye au wasiliana nasi moja kwa moja."
+
+#: properties\models.py
+msgid "Villa"
+msgstr "Villa"
+
+#: properties\forms.py
+msgid "Village"
+msgstr "Kijiji"
+
+#: dashboard\models.py
+msgid "Website not working"
+msgstr "Tovuti haifanyi kazi"
+
+#: dashboard\insights.py
+msgid "What is the problem?"
+msgstr "Tatizo ni nini?"
+
+#: properties\views.py
+msgid "Where exactly is it located?"
+msgstr "Iko wapi hasa?"
+
+#: inquiries\forms.py templates\inquiries\conversations.html
+msgid "Write a reply…"
+msgstr "Andika jibu…"
+
+#: dashboard\models.py
+msgid "Wrong information (price, location, photos)"
+msgstr "Taarifa zisizo sahihi (bei, mahali, picha)"
+
+#: inquiries\views.py templates\inquiries\conversations.html
+msgid "You"
+msgstr "Wewe"
+
+#: inquiries\views.py
+msgid ""
+"You are signed in as an agent or admin. Answer clients from Dashboard > "
+"Inquiries, where each client's conversation is listed (to ask as a client, "
+"sign out first)."
+msgstr ""
+"Umeingia kama wakala au msimamizi. Jibu wateja kupitia Dashibodi > Maswali "
+"(ili uulize kama mteja, toka kwanza)."
+
+#: properties\forms.py
+msgid "You can upload at most %(n)s images at once."
+msgstr "Unaweza kupakia picha %(n)s tu kwa wakati mmoja."
+
+#: dashboard\insights.py
+msgid ""
+"You have sent several reports already. Please try again later or contact us "
+"on WhatsApp."
+msgstr ""
+"Umeshatuma ripoti kadhaa. Tafadhali jaribu tena baadaye au wasiliana nasi "
+"kwa WhatsApp."
+
+#: inquiries\views.py
+msgid ""
+"You have sent too many messages in a short time. Please try again later or "
+"contact us on WhatsApp."
+msgstr ""
+"Umetuma jumbe nyingi kwa muda mfupi. Tafadhali jaribu tena baadaye au "
+"wasiliana nasi kwa WhatsApp."
+
+#: inquiries\views.py
+msgid ""
+"You have sent too many messages in a short time. Please try again later."
+msgstr "Umetuma jumbe nyingi kwa muda mfupi. Tafadhali jaribu tena baadaye."
+
+#: inquiries\views.py
+msgid "You have sent too many messages. Please try again later."
+msgstr "Umetuma jumbe nyingi mno. Tafadhali jaribu tena baadaye."
+
+#: inquiries\forms.py
+msgid "Your WhatsApp number"
+msgstr "Namba yako ya WhatsApp"
+
+#: properties\forms.py
+msgid "Your email (optional)"
+msgstr "Barua pepe yako (si lazima)"
+
+#: properties\forms.py
+msgid "Your full name"
+msgstr "Jina lako kamili"
+
+#: inquiries\views.py
+msgid "Your message was not sent."
+msgstr "Ujumbe wako haukutumwa."
+
+#: inquiries\views.py
+msgid ""
+"Your message was sent to %(name)s. You will find the reply under \"Agent "
+"replies\"."
+msgstr ""
+"Ujumbe wako umetumwa kwa %(name)s. Utapata jibu katika \"Majibu ya wakala\"."
+
+#: dashboard\insights.py
+msgid "Your name (optional)"
+msgstr "Jina lako (si lazima)"
+
+#: properties\forms.py
+msgid "Your phone number"
+msgstr "Namba yako ya simu"
+
+#: properties\views.py
+msgid ""
+"Your property %(ref)s is now live on our website, handled by %(agent)s."
+msgstr ""
+"Mali yako %(ref)s sasa iko kwenye tovuti yetu, inashughulikiwa na %(agent)s."
+
+#: properties\views.py
+msgid "Your property %(ref)s is now live on our website."
+msgstr "Mali yako %(ref)s sasa iko kwenye tovuti yetu."
+
+#: properties\views.py
+msgid "Your property %(ref)s was not accepted."
+msgstr "Mali yako %(ref)s haikukubaliwa."
+
+#: inquiries\views.py
+msgid "Your reply has been sent to %(name)s."
+msgstr "Jibu lako limetumwa kwa %(name)s."
+
+#: inquiries\views.py
+msgid "Your reply has been sent to our team."
+msgstr "Jibu lako limetumwa kwa timu yetu."
+
+#: properties\forms.py
+msgid "e.g. 2 hectares of farm land in Bugesera"
+msgstr "mf. hekta 2 za ardhi ya kilimo Bugesera"
+
+#: properties\forms.py
+msgid "e.g. 2-bedroom apartment in Kimihurura"
+msgstr "mf. fleti ya vyumba 2 Kimihurura"
+
+#: properties\forms.py
+msgid "e.g. 4-bedroom house in Kibagabaga"
+msgstr "mf. nyumba ya vyumba 4 Kibagabaga"
+
+#: properties\forms.py
+msgid "e.g. 600 m² plot in Rebero"
+msgstr "mf. kiwanja cha m² 600 Rebero"
+
+#: properties\forms.py
+msgid "e.g. Kimironko"
+msgstr "mf. Kimironko"
+
+#: properties\forms.py
+msgid "e.g. Shop space on KN 4 Ave"
+msgstr "mf. nafasi ya duka KN 4 Ave"
+
+#: inquiries\views.py templates\inquiries\conversations.html
+msgid "our team"
+msgstr "timu yetu"
+
+#: properties\forms.py
+msgid "per month"
+msgstr "kwa mwezi"
+
+#: properties\forms.py
+msgid "per night"
+msgstr "kwa usiku"
+
+#: properties\forms.py
+msgid "per year"
+msgstr "kwa mwaka"
+
+#: templates\partials\property_card.html
+msgid "%(n)s Bath"
+msgid_plural "%(n)s Baths"
+msgstr[0] "Bafu %(n)s"
+msgstr[1] "Bafu %(n)s"
+
+#: templates\partials\property_card.html
+msgid "%(n)s Bed"
+msgid_plural "%(n)s Beds"
+msgstr[0] "Chumba %(n)s"
+msgstr[1] "Vyumba %(n)s"
+
+#: templates\partials\property_card.html
+msgid "%(n)s Parking"
+msgid_plural "%(n)s Parking"
+msgstr[0] "Maegesho %(n)s"
+msgstr[1] "Maegesho %(n)s"
+
+#: templates\pages\home.html
+msgid "%(n)s listing"
+msgid_plural "%(n)s listings"
+msgstr[0] "Tangazo %(n)s"
+msgstr[1] "Matangazo %(n)s"
+
+#: templates\properties\detail.html
+msgid "%(n)s photo"
+msgid_plural "%(n)s photos"
+msgstr[0] "Picha %(n)s"
+msgstr[1] "Picha %(n)s"
+
+#: templates\properties\list.html
+msgid "%(n)s property found"
+msgid_plural "%(n)s properties found"
+msgstr[0] "Mali %(n)s imepatikana"
+msgstr[1] "Mali %(n)s zimepatikana"
+
+#: templates\partials\navbar.html
+msgid "%(name)s home"
+msgstr "Nyumbani %(name)s"
+
+#: templates\properties\detail.html
+msgid "%(status)s: no longer available"
+msgstr "%(status)s: haipatikani tena"
+
+#: templates\properties\submit_choose.html
+msgid "1. Type of property"
+msgstr "1. Aina ya mali"
+
+#: templates\properties\submit_choose.html
+msgid "2. Is it for sale or for rent?"
+msgstr "2. Inauzwa au inakodishwa?"
+
+#: templates\pages\help.html
+msgid ""
+"<strong>Hot deals</strong> are properties our team recommends seeing now. "
+"Prices are set by the owner and the agent."
+msgstr ""
+"<strong>Ofa motomoto</strong> ni mali ambazo timu yetu inapendekeza uzione "
+"sasa. Bei zinawekwa na mmiliki na wakala."
+
+#: templates\pages\help.html
+msgid ""
+"<strong>Never pay money before visiting the property</strong> and meeting "
+"the agent in person."
+msgstr ""
+"<strong>Usilipe pesa kamwe kabla ya kutembelea mali</strong> na kukutana na "
+"wakala ana kwa ana."
+
+#: templates\pages\home.html
+msgid "A trusted way to buy, rent and sell property in Rwanda"
+msgstr "Njia ya kuaminika ya kununua, kukodisha na kuuza mali nchini Rwanda"
+
+#: templates\partials\navbar.html
+msgid "About"
+msgstr "Kuhusu"
+
+#: templates\properties\submit.html
+msgid "About the property"
+msgstr "Kuhusu mali"
+
+#: templates\pages\about.html templates\partials\footer.html
+msgid "About us"
+msgstr "Kuhusu sisi"
+
+#: templates\403.html
+msgid "Access denied"
+msgstr "Ufikiaji umekataliwa"
+
+#: templates\pages\home.html
+msgid "Active listings"
+msgstr "Matangazo yaliyopo"
+
+#: templates\inquiries\conversations.html templates\partials\my_messages.html
+msgid "Agent replies"
+msgstr "Majibu ya wakala"
+
+#: templates\partials\my_messages.html
+msgid "Agent replies: chat with the agent"
+msgstr "Majibu ya wakala: zungumza na wakala"
+
+#: templates\inquiries\conversations.html
+msgid "Agent:"
+msgstr "Wakala:"
+
+#: templates\pages\home.html
+msgid "Agents who know Kigali and every province."
+msgstr "Mawakala wanaojua Kigali na kila mkoa."
+
+#: templates\blog\list.html
+msgid "All"
+msgstr "Zote"
+
+#: templates\pages\home.html
+msgid "All new listings"
+msgstr "Matangazo mapya yote"
+
+#: templates\partials\footer.html
+msgid "All rights reserved."
+msgstr "Haki zote zimehifadhiwa."
+
+#: templates\pages\help.html
+msgid ""
+"An agent calls you to check the details and arrange photos. Your phone (or "
+"computer) shows a notice when an agent accepts your property."
+msgstr ""
+"Wakala anakupigia kuthibitisha taarifa na kupanga picha. Simu yako (au "
+"kompyuta) inaonyesha taarifa wakala anapokubali mali yako."
+
+#: templates\pages\help.html
+msgid "Android (Android 7 or newer)"
+msgstr "Android (Android 7 au mpya zaidi)"
+
+#: templates\pages\get_app.html
+msgid "Android 7 or newer."
+msgstr "Android 7 au mpya zaidi."
+
+#: templates\pages\get_app.html
+msgid "Android phones"
+msgstr "Simu za Android"
+
+#: templates\inquiries\conversations.html
+msgid "Answer in the dashboard"
+msgstr "Jibu kwenye dashibodi"
+
+#: templates\partials\my_messages.html
+msgid "Answered"
+msgstr "Imejibiwa"
+
+#: templates\pages\home.html
+msgid "Any"
+msgstr "Yoyote"
+
+#: templates\partials\my_messages.html
+msgid "Ask about this property and get a reply right here."
+msgstr "Uliza kuhusu mali hii na upate jibu hapa hapa."
+
+#: templates\inquiries\conversations.html
+msgid "Ask an agent from any property page."
+msgstr "Muulize wakala kutoka ukurasa wowote wa mali."
+
+#: templates\partials\my_messages.html
+msgid "Ask any agent a question and get a reply right here."
+msgstr "Muulize wakala yeyote swali na upate jibu hapa hapa."
+
+#: templates\properties\detail.html
+msgid "Ask the agent"
+msgstr "Muulize wakala"
+
+#: templates\properties\detail.html
+msgid "Ask the agent a question"
+msgstr "Muulize wakala swali"
+
+#: templates\pages\help.html
+msgid "Ask to see the documents (title deed / UPI) before any agreement."
+msgstr "Omba kuona hati (hati ya umiliki / UPI) kabla ya makubaliano yoyote."
+
+#: templates\pages\help.html
+msgid "Asking an agent"
+msgstr "Kumuuliza wakala"
+
+#: templates\properties\list.html templates\properties\status.html
+msgid "Availability"
+msgstr "Upatikanaji"
+
+#: templates\base.html
+msgid "Back"
+msgstr "Rudi"
+
+#: templates\400.html templates\403.html
+msgid "Back to home"
+msgstr "Rudi nyumbani"
+
+#: templates\400.html
+msgid "Bad request"
+msgstr "Ombi batili"
+
+#: templates\properties\list.html
+msgid "Baths (min)"
+msgstr "Bafu (angalau)"
+
+#: templates\pages\about.html
+msgid "Become East Africa's most trusted real estate marketplace."
+msgstr "Kuwa soko la mali linaloaminika zaidi Afrika Mashariki."
+
+#: templates\pages\home.html templates\properties\list.html
+msgid "Beds"
+msgstr "Vyumba"
+
+#: templates\properties\status.html
+msgid "Being assigned"
+msgstr "Anapangiwa"
+
+#: templates\blog\list.html templates\partials\navbar.html
+msgid "Blog"
+msgstr "Blogu"
+
+#: templates\blog\list.html templates\partials\footer.html
+msgid "Blog & news"
+msgstr "Blogu na habari"
+
+#: templates\pages\home.html
+msgid "Book visits online"
+msgstr "Panga ziara mtandaoni"
+
+#: templates\pages\home.html
+msgid "Browse by category"
+msgstr "Vinjari kwa kategoria"
+
+#: templates\404.html templates\favorites\list.html
+#: templates\inquiries\conversations.html templates\pages\home.html
+msgid "Browse properties"
+msgstr "Tazama mali"
+
+#: templates\partials\navbar.html
+msgid "Buy"
+msgstr "Nunua"
+
+#: templates\pages\home.html
+msgid "Buy / Rent"
+msgstr "Nunua / Kodisha"
+
+#: templates\blog\detail.html
+msgid "By %(author)s"
+msgstr "Na %(author)s"
+
+#: templates\pages\contact.html
+msgid "Call us"
+msgstr "Tupigie"
+
+#: templates\properties\detail.html
+msgid "Category:"
+msgstr "Kategoria:"
+
+#: templates\properties\submit.html
+msgid "Change"
+msgstr "Badilisha"
+
+#: templates\pages\contact.html
+msgid "Chat on WhatsApp"
+msgstr "Zungumza kwa WhatsApp"
+
+#: templates\base.html
+msgid "Chat with support on WhatsApp"
+msgstr "Zungumza na huduma kwa wateja kwa WhatsApp"
+
+#: templates\partials\my_messages.html
+msgid "Chat with the agent"
+msgstr "Zungumza na wakala"
+
+#: templates\pages\contact.html
+msgid "Chat with us on WhatsApp or give us a call."
+msgstr "Tuandikie kwa WhatsApp au utupigie simu."
+
+#: templates\properties\submit.html
+msgid "Check a submission's status"
+msgstr "Angalia hali ya ombi"
+
+#: templates\partials\footer.html templates\properties\status.html
+msgid "Check listing status"
+msgstr "Angalia hali ya tangazo"
+
+#: templates\properties\status.html templates\properties\submit_done.html
+msgid "Check status"
+msgstr "Angalia hali"
+
+#: templates\properties\status.html
+msgid "Check your listing status"
+msgstr "Angalia hali ya tangazo lako"
+
+#: templates\offline.html
+msgid ""
+"Check your mobile data or Wi-Fi, then try again. Your saved properties and "
+"conversations are still there."
+msgstr ""
+"Angalia data ya simu au Wi-Fi, kisha jaribu tena. Mali ulizohifadhi na "
+"mazungumzo yako bado yapo."
+
+#: templates\properties\list.html
+msgid "Clear filters"
+msgstr "Futa vichujio"
+
+#: templates\partials\navbar.html
+msgid "Clear search"
+msgstr "Futa utafutaji"
+
+#: templates\base.html
+msgid "Click <strong>Install</strong>. The app opens in its own window."
+msgstr ""
+"Bofya <strong>Install</strong>. Programu inafunguka katika dirisha lake."
+
+#: templates\properties\detail.html
+msgid "Click to view all photos"
+msgstr "Bofya kuona picha zote"
+
+#: templates\pages\home.html
+msgid "Client inquiries"
+msgstr "Maswali ya wateja"
+
+#: templates\partials\messages.html templates\partials\my_messages.html
+#: templates\properties\detail.html
+msgid "Close"
+msgstr "Funga"
+
+#: templates\base.html
+msgid "Close this notice"
+msgstr "Funga taarifa hii"
+
+#: templates\pages\about.html
+msgid "Community"
+msgstr "Jamii"
+
+#: templates\partials\footer.html
+msgid "Company"
+msgstr "Kampuni"
+
+#: templates\pages\help.html
+msgid "Computer"
+msgstr "Kompyuta"
+
+#: templates\pages\about.html
+msgid "Connecting Rwanda to the right property"
+msgstr "Tunaunganisha Rwanda na mali sahihi"
+
+#: templates\partials\js_text.html
+msgid "Connection problem. Please check your internet and try again."
+msgstr ""
+"Tatizo la muunganisho. Tafadhali angalia intaneti yako kisha ujaribu tena."
+
+#: templates\partials\footer.html templates\partials\navbar.html
+msgid "Contact"
+msgstr "Mawasiliano"
+
+#: templates\pages\help.html
+msgid "Contact & reports"
+msgstr "Mawasiliano na ripoti"
+
+#: templates\pages\contact.html
+msgid "Contact us"
+msgstr "Wasiliana nasi"
+
+#: templates\pages\help.html
+msgid "Contact us & report a problem"
+msgstr "Wasiliana nasi na ripoti tatizo"
+
+#: templates\properties\submit_choose.html
+msgid "Continue"
+msgstr "Endelea"
+
+#: templates\pages\help.html
+msgid ""
+"Conversations are kept for a year after the last message, then deleted."
+msgstr ""
+"Mazungumzo yanahifadhiwa mwaka mmoja baada ya ujumbe wa mwisho, kisha "
+"yanafutwa."
+
+#: templates\partials\js_text.html
+msgid "Copy this link:"
+msgstr "Nakili kiungo hiki:"
+
+#: templates\partials\js_text.html
+msgid "Could not send. Please try again."
+msgstr "Imeshindikana kutuma. Tafadhali jaribu tena."
+
+#: templates\properties\detail.html
+msgid "Customer service"
+msgstr "Huduma kwa wateja"
+
+#: templates\properties\detail.html
+msgid "Delete"
+msgstr "Futa"
+
+#: templates\properties\detail.html
+msgid "Delete %(ref)s permanently? Its photos are deleted too."
+msgstr "Futa %(ref)s kabisa? Picha zake pia zitafutwa."
+
+#: templates\base.html
+msgid "Details"
+msgstr "Maelezo"
+
+#: templates\properties\detail.html
+msgid "District:"
+msgstr "Wilaya:"
+
+#: templates\pages\get_app.html
+msgid ""
+"Download the %(name)s app for Android: houses, apartments, plots and land "
+"across Rwanda."
+msgstr ""
+"Pakua programu ya %(name)s kwa Android: nyumba, fleti, viwanja na ardhi kote"
+" Rwanda."
+
+#: templates\pages\get_app.html
+msgid "Download the app (APK)"
+msgstr "Pakua programu (APK)"
+
+#: templates\pages\help.html
+msgid ""
+"Each property page shows <strong>similar properties</strong>: the same type,"
+" in the same area or at a similar price."
+msgstr ""
+"Kila ukurasa wa mali unaonyesha <strong>mali zinazofanana</strong>: aina "
+"moja, eneo moja au bei inayofanana."
+
+#: templates\properties\detail.html
+msgid "Edit"
+msgstr "Hariri"
+
+#: templates\pages\about.html
+msgid "Every listing is reviewed before it is published."
+msgstr "Kila tangazo linakaguliwa kabla ya kuchapishwa."
+
+#: templates\pages\home.html
+msgid "Every property is reviewed by our team before it goes live."
+msgstr "Kila mali inakaguliwa na timu yetu kabla ya kuwekwa mtandaoni."
+
+#: templates\pages\contact.html
+msgid "Fastest reply · opens WhatsApp with a message ready to send"
+msgstr ""
+"Jibu la haraka zaidi · inafungua WhatsApp ikiwa na ujumbe tayari kutumwa"
+
+#: templates\properties\detail.html
+msgid "Featured"
+msgstr "Iliyoangaziwa"
+
+#: templates\properties\submit.html
+msgid "Features"
+msgstr "Sifa"
+
+#: templates\pages\home.html
+msgid ""
+"Find the right place to <span class=\"hero-accent\">live, work</span> and "
+"invest."
+msgstr ""
+"Pata mahali sahihi pa <span class=\"hero-accent\">kuishi, kufanya "
+"kazi</span> na kuwekeza."
+
+#: templates\pages\help.html
+msgid "Finding a property"
+msgstr "Kupata mali"
+
+#: templates\pages\contact.html
+msgid "Follow us for new properties"
+msgstr "Tufuate kwa mali mpya"
+
+#: templates\pages\help.html
+msgid ""
+"For land: 1 hectare = 10,000 m². Mention the UPI / title deed in the "
+"description if you have it."
+msgstr ""
+"Kwa ardhi: hekta 1 = m² 10,000. Taja UPI / hati ya umiliki katika maelezo "
+"kama unayo."
+
+#: templates\properties\status.html
+msgid "For property owners"
+msgstr "Kwa wamiliki wa mali"
+
+#: templates\properties\submit_choose.html
+msgid "For property owners · Step 1 of 2"
+msgstr "Kwa wamiliki wa mali · Hatua 1 kati ya 2"
+
+#: templates\properties\submit.html
+msgid "For property owners · Step 2 of 2"
+msgstr "Kwa wamiliki wa mali · Hatua 2 kati ya 2"
+
+#: templates\pages\get_app.html
+msgid ""
+"Free. Every listing, hot deals and your conversations with agents, in one "
+"tap from your home screen."
+msgstr ""
+"Bure. Matangazo yote, ofa motomoto na mazungumzo yako na mawakala, kwa mguso"
+" mmoja kutoka skrini yako ya mwanzo."
+
+#: templates\base.html
+msgid "Free. It opens like a normal app, from your home screen."
+msgstr ""
+"Bure. Inafunguka kama programu ya kawaida, kutoka skrini yako ya mwanzo."
+
+#: templates\pages\home.html
+msgid "Fresh on the market"
+msgstr "Mpya sokoni"
+
+#: templates\properties\detail.html
+msgid "Furnished:"
+msgstr "Ina samani:"
+
+#: templates\pages\get_app.html
+msgid "Get the %(name)s app"
+msgstr "Pata programu ya %(name)s"
+
+#: templates\pages\get_app.html templates\pages\help.html
+#: templates\partials\navbar.html
+msgid "Get the app"
+msgstr "Pata programu"
+
+#: templates\403_csrf.html
+msgid "Go back"
+msgstr "Rudi nyuma"
+
+#: templates\403_csrf.html
+msgid "Go back, refresh the page and send it again."
+msgstr "Rudi nyuma, onyesha upya ukurasa na utume tena."
+
+#: templates\pages\help.html templates\partials\my_messages.html
+#: templates\partials\navbar.html
+msgid "Help"
+msgstr "Msaada"
+
+#: templates\pages\contact.html templates\partials\footer.html
+msgid "Help & safety tips"
+msgstr "Msaada na vidokezo vya usalama"
+
+#: templates\pages\help.html
+msgid "Help topics"
+msgstr "Mada za msaada"
+
+#: templates\partials\js_text.html
+msgid "Hide password"
+msgstr "Ficha nenosiri"
+
+#: templates\403_csrf.html templates\partials\navbar.html
+#: templates\properties\detail.html
+msgid "Home"
+msgstr "Nyumbani"
+
+#: templates\partials\property_card.html templates\properties\detail.html
+msgid "Hot deal"
+msgstr "Ofa motomoto"
+
+#: templates\pages\home.html templates\partials\navbar.html
+msgid "Hot deals"
+msgstr "Ofa motomoto"
+
+#: templates\pages\home.html
+msgid ""
+"Houses, apartments, land and commercial buildings across Rwanda, listed by "
+"verified owners and agents."
+msgstr ""
+"Nyumba, fleti, ardhi na majengo ya biashara kote Rwanda, yaliyowekwa na "
+"wamiliki na mawakala waliothibitishwa."
+
+#: templates\pages\contact.html templates\pages\help.html
+msgid "How can we help?"
+msgstr "Tunawezaje kukusaidia?"
+
+#: templates\inquiries\conversations.html
+msgid "How it works"
+msgstr "Jinsi inavyofanya kazi"
+
+#: templates\properties\submit.html
+msgid "How listing works"
+msgstr "Jinsi kutangaza mali kunavyofanya kazi"
+
+#: templates\pages\help.html
+msgid ""
+"How to find a property, ask an agent, stay safe, list your property and "
+"install the %(name)s app."
+msgstr ""
+"Jinsi ya kupata mali, kumuuliza wakala, kuwa salama, kutangaza mali yako na "
+"kusakinisha programu ya %(name)s."
+
+#: templates\pages\help.html
+msgid ""
+"If your phone asks, allow <strong>Install unknown apps</strong> for your "
+"browser (normal for apps outside the Play Store), then go back."
+msgstr ""
+"Simu ikiuliza, ruhusu <strong>Install unknown apps</strong> kwa kivinjari "
+"chako (ni kawaida kwa programu nje ya Play Store), kisha rudi."
+
+#: templates\base.html
+msgid ""
+"In Chrome or Edge, click the <strong>install</strong> icon at the right of "
+"the address bar (or the <strong>⋮ / …</strong> menu → <strong>Install "
+"%(name)s</strong>)."
+msgstr ""
+"Katika Chrome au Edge, bofya alama ya <strong>install</strong> upande wa "
+"kulia wa sehemu ya anwani (au menyu <strong>⋮ / …</strong> → <strong>Install"
+" %(name)s</strong>)."
+
+#: templates\pages\help.html
+msgid ""
+"In Chrome or Edge, click the install icon at the right of the address bar "
+"(or the menu → <strong>Install %(name)s</strong>)."
+msgstr ""
+"Katika Chrome au Edge, bofya alama ya kusakinisha upande wa kulia wa sehemu "
+"ya anwani (au menyu → <strong>Install %(name)s</strong>)."
+
+#: templates\partials\navbar.html
+msgid ""
+"Install %(name)s on your phone or computer: free, opens like a normal app"
+msgstr ""
+"Sakinisha %(name)s kwenye simu au kompyuta yako: bure, inafunguka kama "
+"programu ya kawaida"
+
+#: templates\base.html
+msgid "Install the %(name)s app"
+msgstr "Sakinisha programu ya %(name)s"
+
+#: templates\pages\get_app.html
+msgid "Installation steps"
+msgstr "Hatua za usakinishaji"
+
+#: templates\pages\about.html
+msgid "Integrity"
+msgstr "Uadilifu"
+
+#: templates\pages\help.html
+msgid "Interested clients contact the agent, who arranges visits with you."
+msgstr ""
+"Wateja wanaovutiwa huwasiliana na wakala, anayepanga ziara pamoja nawe."
+
+#: templates\pages\home.html
+msgid "Just listed"
+msgstr "Yaliyowekwa karibuni"
+
+#: templates\properties\list.html
+msgid "Keyword or reference"
+msgstr "Neno au namba ya kumbukumbu"
+
+#: templates\partials\language_menu.html
+msgid "Language"
+msgstr "Lugha"
+
+#: templates\partials\js_text.html
+msgid "Link copied"
+msgstr "Kiungo kimenakiliwa"
+
+#: templates\properties\detail.html
+msgid "Listed:"
+msgstr "Imewekwa:"
+
+#: templates\properties\status.html
+msgid "Listing status"
+msgstr "Hali ya tangazo"
+
+#: templates\properties\detail.html
+msgid "Listing type:"
+msgstr "Aina ya tangazo:"
+
+#: templates\pages\about.html
+msgid "Local agents who know each district."
+msgstr "Mawakala wa ndani wanaojua kila wilaya."
+
+#: templates\pages\home.html
+msgid "Local expertise"
+msgstr "Utaalamu wa ndani"
+
+#: templates\pages\home.html
+msgid "Locations covered"
+msgstr "Maeneo yanayohudumiwa"
+
+#: templates\properties\detail.html
+msgid "Lock"
+msgstr "Funga"
+
+#: templates\properties\detail.html
+msgid "Lock this listing? It will be taken off the website."
+msgstr "Funga tangazo hili? Litaondolewa kwenye tovuti."
+
+#: templates\partials\footer.html
+msgid "Made in Kigali, Rwanda"
+msgstr "Imetengenezwa Kigali, Rwanda"
+
+#: templates\pages\about.html
+msgid ""
+"Make finding, renting and selling property in Rwanda simple, safe and fair."
+msgstr ""
+"Kufanya kutafuta, kukodisha na kuuza mali nchini Rwanda kuwa rahisi, salama "
+"na haki."
+
+#: templates\properties\detail.html
+msgid "Manage listing"
+msgstr "Simamia tangazo"
+
+#: templates\properties\list.html
+msgid "Max m²"
+msgstr "m² za juu"
+
+#: templates\pages\home.html
+msgid "Max price (RWF)"
+msgstr "Bei ya juu (RWF)"
+
+#: templates\pages\about.html
+msgid "Meet our agents"
+msgstr "Kutana na mawakala wetu"
+
+#: templates\partials\navbar.html
+msgid "Menu"
+msgstr "Menyu"
+
+#: templates\properties\list.html
+msgid "Min m²"
+msgstr "m² za chini"
+
+#: templates\pages\about.html
+msgid "Mission"
+msgstr "Dhamira"
+
+#: templates\pages\contact.html
+msgid "Monday – Saturday, 8:00 – 18:00"
+msgstr "Jumatatu – Jumamosi, 8:00 – 18:00"
+
+#: templates\pages\contact.html
+msgid "Mon–Sat, 8:00–18:00"
+msgstr "Jtatu–Jmosi, 8:00–18:00"
+
+#: templates\properties\list.html
+msgid "More filters"
+msgstr "Vichujio zaidi"
+
+#: templates\pages\home.html
+msgid "Most popular this week"
+msgstr "Maarufu zaidi wiki hii"
+
+#: templates\partials\footer.html templates\partials\navbar.html
+msgid "My account"
+msgstr "Akaunti yangu"
+
+#: templates\inquiries\conversations.html
+msgid "My conversations"
+msgstr "Mazungumzo yangu"
+
+#: templates\properties\submit.html
+msgid "Need help?"
+msgstr "Unahitaji msaada?"
+
+#: templates\partials\my_messages.html
+msgid "Needs an answer"
+msgstr "Inahitaji jibu"
+
+#: templates\partials\property_card.html templates\properties\detail.html
+msgid "New"
+msgstr "Mpya"
+
+#: templates\partials\js_text.html
+msgid "New reply from the agent. Tap Agent replies to read it."
+msgstr "Jibu jipya kutoka kwa wakala. Gusa Majibu ya wakala kulisoma."
+
+#: templates\properties\detail.html
+msgid "Next photo"
+msgstr "Picha inayofuata"
+
+#: templates\properties\detail.html
+msgid "No"
+msgstr "Hapana"
+
+#: templates\blog\list.html
+msgid "No articles yet."
+msgstr "Hakuna makala bado."
+
+#: templates\partials\my_messages.html
+msgid "No client has asked about this listing yet."
+msgstr "Hakuna mteja aliyeuliza kuhusu tangazo hili bado."
+
+#: templates\inquiries\conversations.html
+msgid "No conversations on this device"
+msgstr "Hakuna mazungumzo kwenye kifaa hiki"
+
+#: templates\offline.html
+msgid "No internet"
+msgstr "Hakuna intaneti"
+
+#: templates\blog\detail.html
+msgid "No other articles."
+msgstr "Hakuna makala nyingine."
+
+#: templates\pages\home.html
+msgid "No properties listed yet."
+msgstr "Hakuna mali iliyowekwa bado."
+
+#: templates\properties\list.html
+msgid "No properties match your search"
+msgstr "Hakuna mali inayolingana na utafutaji wako"
+
+#: templates\partials\js_text.html
+msgid ""
+"No properties match “{q}”. Try a place (e.g. Kicukiro) or a type (house, "
+"plot)."
+msgstr ""
+"Hakuna mali inayolingana na “{q}”. Jaribu mahali (mf. Kicukiro) au aina "
+"(nyumba, kiwanja)."
+
+#: templates\favorites\list.html
+msgid "No saved properties yet"
+msgstr "Hakuna mali iliyohifadhiwa bado"
+
+#: templates\properties\status.html
+msgid "Note"
+msgstr "Kumbuka"
+
+#: templates\base.html
+msgid "OK"
+msgstr "Sawa"
+
+#: templates\pages\help.html
+msgid ""
+"On a property, under <strong>Ask the agent</strong>, choose a question (or "
+"write your own) and write your name. No phone number or email is needed."
+msgstr ""
+"Kwenye mali, chini ya <strong>Muulize wakala</strong>, chagua swali (au "
+"andika lako) na uandike jina lako. Hakuna simu wala barua pepe "
+"inayohitajika."
+
+#: templates\pages\help.html
+msgid ""
+"Once verified, it goes live on the website and is shared on our social "
+"media."
+msgstr ""
+"Baada ya kuthibitishwa, inawekwa kwenye tovuti na kushirikiwa kwenye "
+"mitandao yetu ya kijamii."
+
+#: templates\pages\help.html
+msgid "Only download the app from <a href=\"%(app_url)s\">%(host)s/app/</a>."
+msgstr "Pakua programu kutoka <a href=\"%(app_url)s\">%(host)s/app/</a> pekee."
+
+#: templates\partials\my_messages.html
+msgid ""
+"Open a property, then tap <strong>Agent replies</strong> to write to its "
+"agent."
+msgstr ""
+"Fungua mali, kisha gusa <strong>Majibu ya wakala</strong> kumwandikia wakala"
+" wake."
+
+#: templates\partials\my_messages.html
+msgid "Open all conversations"
+msgstr "Fungua mazungumzo yote"
+
+#: templates\properties\detail.html
+msgid "Open in Google Maps"
+msgstr "Fungua katika Google Maps"
+
+#: templates\pages\help.html
+msgid "Open the downloaded file <strong>TheoProperty.apk</strong>."
+msgstr "Fungua faili uliyopakua <strong>TheoProperty.apk</strong>."
+
+#: templates\pages\help.html
+msgid "Open the website in <strong>Safari</strong>."
+msgstr "Fungua tovuti katika <strong>Safari</strong>."
+
+#: templates\pages\contact.html
+msgid "Opening hours"
+msgstr "Saa za kazi"
+
+#: templates\pages\report_problem.html
+msgid ""
+"Our administrators read every report. You don't need an account, and you can"
+" stay anonymous."
+msgstr ""
+"Wasimamizi wetu wanasoma kila ripoti. Huhitaji akaunti, na unaweza kubaki "
+"bila kujulikana."
+
+#: templates\inquiries\conversations.html
+msgid "Our agent"
+msgstr "Wakala wetu"
+
+#: templates\pages\help.html
+msgid "Our agents never ask for your password or sign-in code."
+msgstr "Mawakala wetu hawaombi kamwe nenosiri lako wala msimbo wa kuingia."
+
+#: templates\pages\about.html
+msgid "Our team"
+msgstr "Timu yetu"
+
+#: templates\properties\detail.html
+msgid "Our team has picked this property as one to see now."
+msgstr "Timu yetu imechagua mali hii kama ya kuona sasa."
+
+#: templates\pages\home.html
+msgid "Own a property?"
+msgstr "Unamiliki mali?"
+
+#: templates\pages\home.html
+msgid "Owners: submit your property"
+msgstr "Wamiliki: tuma mali yako"
+
+#: templates\404.html
+msgid "Page not found"
+msgstr "Ukurasa haupatikani"
+
+#: templates\partials\pagination.html
+msgid "Pagination"
+msgstr "Kurasa"
+
+#: properties\models.py templates\properties\detail.html
+msgid "Parking"
+msgstr "Maegesho"
+
+#: templates\partials\js_text.html
+msgid "Photo not available"
+msgstr "Picha haipatikani"
+
+#: templates\properties\submit.html
+msgid "Photos"
+msgstr "Picha"
+
+#: templates\pages\home.html
+msgid "Picked by our team"
+msgstr "Imechaguliwa na timu yetu"
+
+#: templates\partials\js_text.html
+msgid "Places"
+msgstr "Maeneo"
+
+#: templates\properties\submit.html
+msgid "Please correct the highlighted fields below."
+msgstr "Tafadhali sahihisha sehemu zilizoangaziwa hapa chini."
+
+#: templates\partials\js_text.html
+msgid "Please enter your username or email, and your password."
+msgstr "Tafadhali weka jina la mtumiaji au barua pepe, na nenosiri lako."
+
+#: templates\403_csrf.html
+msgid "Please try again"
+msgstr "Tafadhali jaribu tena"
+
+#: templates\properties\detail.html
+msgid ""
+"Preview only. This listing is <strong>%(status)s</strong> and not visible to"
+" the public."
+msgstr ""
+"Hakikisho tu. Tangazo hili ni <strong>%(status)s</strong> na halionekani kwa"
+" umma."
+
+#: templates\properties\detail.html
+msgid "Previous photo"
+msgstr "Picha iliyotangulia"
+
+#: templates\pages\help.html
+msgid "Privacy"
+msgstr "Faragha"
+
+#: templates\pages\home.html
+msgid "Professional agents"
+msgstr "Mawakala wa kitaalamu"
+
+#: templates\partials\footer.html templates\partials\js_text.html
+#: templates\properties\detail.html
+msgid "Properties"
+msgstr "Mali"
+
+#: templates\pages\home.html
+msgid "Properties our team recommends seeing now."
+msgstr "Mali ambazo timu yetu inapendekeza uzione sasa."
+
+#: templates\properties\detail.html
+msgid "Property details"
+msgstr "Maelezo ya mali"
+
+#: templates\partials\navbar.html
+msgid "Property owner?"
+msgstr "Wewe ni mmiliki wa mali?"
+
+#: templates\pages\help.html
+msgid "Property owners"
+msgstr "Wamiliki wa mali"
+
+#: templates\pages\help.html
+msgid "Property owners: list your property"
+msgstr "Wamiliki wa mali: tangaza mali yako"
+
+#: templates\properties\submit_done.html
+msgid "Property submitted"
+msgstr "Mali imetumwa"
+
+#: templates\properties\detail.html
+msgid "Property type:"
+msgstr "Aina ya mali:"
+
+#: templates\properties\detail.html
+msgid "Publish"
+msgstr "Chapisha"
+
+#: templates\properties\detail.html
+msgid "Questions for the agent"
+msgstr "Maswali kwa wakala"
+
+#: templates\properties\submit.html
+msgid "Questions? WhatsApp us"
+msgstr "Maswali? Tuandikie kwa WhatsApp"
+
+#: templates\partials\my_messages.html
+msgid "Quick questions"
+msgstr "Maswali ya haraka"
+
+#: templates\pages\contact.html
+msgid "Quick questions on WhatsApp"
+msgstr "Maswali ya haraka kwa WhatsApp"
+
+#: templates\base.html
+msgid "Real Estate in Rwanda"
+msgstr "Mali isiyohamishika nchini Rwanda"
+
+#: templates\properties\detail.html
+msgid "Real estate agent"
+msgstr "Wakala wa mali"
+
+#: templates\blog\list.html
+msgid "Real estate news & advice"
+msgstr "Habari na ushauri wa mali"
+
+#: templates\blog\detail.html
+msgid "Recent articles"
+msgstr "Makala za karibuni"
+
+#: templates\properties\list.html
+msgid "Recommended (hot deals first)"
+msgstr "Zinazopendekezwa (ofa motomoto kwanza)"
+
+#: templates\properties\detail.html
+msgid "Ref: %(ref)s · %(n)s view"
+msgid_plural "Ref: %(ref)s · %(n)s views"
+msgstr[0] "Namba: %(ref)s · imetazamwa mara %(n)s"
+msgstr[1] "Namba: %(ref)s · imetazamwa mara %(n)s"
+
+#: templates\partials\navbar.html
+msgid "Rent"
+msgstr "Kodisha"
+
+#: templates\pages\help.html templates\pages\report_problem.html
+#: templates\partials\footer.html
+msgid "Report a problem"
+msgstr "Ripoti tatizo"
+
+#: templates\pages\report_problem.html templates\properties\detail.html
+msgid "Report this listing"
+msgstr "Ripoti tangazo hili"
+
+#: templates\pages\home.html
+msgid "Request a viewing and get confirmation from the agent."
+msgstr "Omba kutembelea na upate uthibitisho kutoka kwa wakala."
+
+#: templates\pages\home.html
+msgid "Rwanda's property marketplace"
+msgstr "Soko la mali la Rwanda"
+
+#: templates\partials\js_text.html templates\partials\property_card.html
+#: templates\properties\detail.html
+msgid "Save"
+msgstr "Hifadhi"
+
+#: templates\partials\property_card.html
+msgid "Save %(title)s"
+msgstr "Hifadhi %(title)s"
+
+#: templates\partials\js_text.html templates\properties\detail.html
+msgid "Saved"
+msgstr "Imehifadhiwa"
+
+#: templates\favorites\list.html templates\partials\navbar.html
+msgid "Saved properties"
+msgstr "Mali zilizohifadhiwa"
+
+#: templates\pages\help.html
+msgid ""
+"Saved properties and conversations are linked to your phone or computer, not"
+" to an account."
+msgstr ""
+"Mali zilizohifadhiwa na mazungumzo yanahusishwa na simu au kompyuta yako, si"
+" akaunti."
+
+#: templates\base.html
+msgid "Scroll down and tap <strong>Add to Home Screen</strong>."
+msgstr "Shuka chini na gusa <strong>Add to Home Screen</strong>."
+
+#: templates\pages\home.html templates\partials\navbar.html
+#: templates\properties\list.html
+msgid "Search"
+msgstr "Tafuta"
+
+#: templates\partials\navbar.html
+msgid "Search a house, apartment, plot or place, e.g. house Kimironko"
+msgstr "Tafuta nyumba, fleti, kiwanja au mahali, mf. nyumba Kimironko"
+
+#: templates\partials\navbar.html
+msgid "Search properties"
+msgstr "Tafuta mali"
+
+#: templates\properties\detail.html
+msgid "Sector / area:"
+msgstr "Sekta / eneo:"
+
+#: templates\pages\home.html
+msgid "See all hot deals"
+msgstr "Tazama ofa zote motomoto"
+
+#: templates\partials\js_text.html
+msgid "See all {n} results for “{q}”"
+msgstr "Tazama matokeo yote {n} ya “{q}”"
+
+#: templates\pages\get_app.html
+msgid "See how to install"
+msgstr "Tazama jinsi ya kusakinisha"
+
+#: templates\base.html
+msgid "See it"
+msgstr "Tazama"
+
+#: templates\properties\detail.html
+msgid "See similar properties"
+msgstr "Tazama mali zinazofanana"
+
+#: templates\partials\js_text.html
+msgid "See {n} result for “{q}”"
+msgstr "Tazama tokeo {n} la “{q}”"
+
+#: templates\partials\navbar.html
+msgid "Sell or rent with us."
+msgstr "Uza au kodisha nasi."
+
+#: templates\partials\navbar.html
+msgid ""
+"Sell or rent your house, apartment, plot, land or commercial property with "
+"us. No account needed."
+msgstr ""
+"Uza au kodisha nyumba yako, fleti, kiwanja, ardhi au mali ya biashara nasi. "
+"Hakuna akaunti inayohitajika."
+
+#: templates\inquiries\conversations.html templates\partials\my_messages.html
+msgid "Send"
+msgstr "Tuma"
+
+#: templates\properties\submit.html
+msgid "Send my property for listing"
+msgstr "Tuma mali yangu itangazwe"
+
+#: templates\pages\report_problem.html
+msgid "Send report"
+msgstr "Tuma ripoti"
+
+#: templates\partials\js_text.html
+msgid "Sent. The agent will reply here. You can also use WhatsApp below."
+msgstr ""
+"Imetumwa. Wakala atajibu hapa. Unaweza pia kutumia WhatsApp hapa chini."
+
+#: templates\partials\property_card.html
+msgid "Share"
+msgstr "Shiriki"
+
+#: templates\partials\property_card.html
+msgid "Share %(title)s"
+msgstr "Shiriki %(title)s"
+
+#: templates\partials\js_text.html
+msgid "Show password"
+msgstr "Onyesha nenosiri"
+
+#: templates\partials\footer.html
+msgid "Sign In"
+msgstr "Ingia"
+
+#: templates\partials\js_text.html
+msgid "Sign in failed. Please try again."
+msgstr "Kuingia kumeshindikana. Tafadhali jaribu tena."
+
+#: templates\partials\js_text.html
+msgid "Signing in…"
+msgstr "Inaingia…"
+
+#: templates\properties\detail.html
+msgid "Similar properties"
+msgstr "Mali zinazofanana"
+
+#: templates\properties\detail.html
+msgid "Similar properties may still be available."
+msgstr "Mali zinazofanana huenda bado zinapatikana."
+
+#: templates\properties\detail.html
+msgid "Size"
+msgstr "Ukubwa"
+
+#: templates\400.html
+msgid "Something in this request was not valid. Please go back and try again."
+msgstr ""
+"Kitu fulani katika ombi hili hakikuwa sahihi. Tafadhali rudi nyuma na "
+"ujaribu tena."
+
+#: templates\pages\help.html
+msgid ""
+"Something looks wrong (a fake listing, a request for money, wrong "
+"information)? Use <strong>Report this listing</strong> on the property page,"
+" or <a href=\"%(report_url)s\">Report a problem</a>."
+msgstr ""
+"Kuna kitu kinachoonekana si sawa (tangazo bandia, kuombwa pesa, taarifa "
+"zisizo sahihi)? Tumia <strong>Ripoti tangazo hili</strong> kwenye ukurasa wa"
+" mali, au <a href=\"%(report_url)s\">Ripoti tatizo</a>."
+
+#: templates\partials\js_text.html
+msgid "Something went wrong. Please try again."
+msgstr "Kuna hitilafu. Tafadhali jaribu tena."
+
+#: templates\properties\detail.html
+msgid "Status:"
+msgstr "Hali:"
+
+#: templates\pages\help.html
+msgid "Staying safe"
+msgstr "Kuwa salama"
+
+#: templates\properties\submit_done.html
+msgid "Submit another property"
+msgstr "Tuma mali nyingine"
+
+#: templates\pages\home.html
+msgid "Submit the first one."
+msgstr "Tuma ya kwanza."
+
+#: templates\pages\home.html templates\partials\navbar.html
+msgid "Submit your property"
+msgstr "Tuma mali yako"
+
+#: templates\partials\footer.html templates\properties\submit.html
+#: templates\properties\submit_choose.html
+msgid "Submit your property (owners)"
+msgstr "Tuma mali yako (wamiliki)"
+
+#: templates\pages\home.html
+msgid ""
+"Submit your property in 5 minutes. Our agents verify it and advertise it for"
+" you."
+msgstr ""
+"Tuma mali yako kwa dakika 5. Mawakala wetu wanaithibitisha na kuitangaza kwa"
+" ajili yako."
+
+#: templates\properties\status.html
+msgid "Submitted"
+msgstr "Imetumwa"
+
+#: templates\pages\contact.html
+msgid "Support"
+msgstr "Msaada"
+
+#: templates\base.html
+msgid "Tap <strong>Add</strong>. The app appears on your home screen."
+msgstr ""
+"Gusa <strong>Add</strong>. Programu inaonekana kwenye skrini yako ya mwanzo."
+
+#: templates\pages\help.html
+msgid ""
+"Tap <strong>Get the app</strong> at the top of the website, then "
+"<strong>Download the app</strong>."
+msgstr ""
+"Gusa <strong>Pata programu</strong> juu ya tovuti, kisha <strong>Pakua "
+"programu</strong>."
+
+#: templates\pages\get_app.html
+msgid ""
+"Tap <strong>Install app</strong> (or <strong>Add to Home screen</strong>), "
+"then <strong>Install</strong>."
+msgstr ""
+"Gusa <strong>Install app</strong> (au <strong>Add to Home screen</strong>), "
+"kisha <strong>Install</strong>."
+
+#: templates\base.html
+msgid ""
+"Tap <strong>Install app</strong> (or <strong>Add to Home screen</strong>)."
+msgstr ""
+"Gusa <strong>Install app</strong> (au <strong>Add to Home screen</strong>)."
+
+#: templates\pages\help.html
+msgid "Tap <strong>Install</strong>, then <strong>Open</strong>."
+msgstr "Gusa <strong>Install</strong>, kisha <strong>Open</strong>."
+
+#: templates\base.html
+msgid "Tap <strong>Install</strong>. The app appears on your home screen."
+msgstr ""
+"Gusa <strong>Install</strong>. Programu inaonekana kwenye skrini yako ya "
+"mwanzo."
+
+#: templates\pages\help.html
+msgid ""
+"Tap <strong>Share</strong>, then <strong>Add to Home Screen</strong>, then "
+"<strong>Add</strong>."
+msgstr ""
+"Gusa <strong>Share</strong>, kisha <strong>Add to Home Screen</strong>, "
+"kisha <strong>Add</strong>."
+
+#: templates\pages\help.html
+msgid ""
+"Tap <strong>Submit your property</strong>, choose the type and whether it is"
+" for sale or rent, then add the details and photos. No account needed."
+msgstr ""
+"Gusa <strong>Tuma mali yako</strong>, chagua aina na kama inauzwa au "
+"inakodishwa, kisha ongeza maelezo na picha. Hakuna akaunti inayohitajika."
+
+#: templates\base.html
+msgid "Tap the <strong>Share</strong> button at the bottom of Safari."
+msgstr "Gusa kitufe cha <strong>Share</strong> chini ya Safari."
+
+#: templates\base.html templates\pages\get_app.html
+msgid "Tap the <strong>⋮</strong> menu at the top right of Chrome."
+msgstr "Gusa menyu ya <strong>⋮</strong> juu kulia ya Chrome."
+
+#: templates\favorites\list.html
+msgid "Tap the heart on any property to save it here."
+msgstr "Gusa moyo kwenye mali yoyote ili kuihifadhi hapa."
+
+#: templates\pages\help.html
+msgid ""
+"Tap the heart to save a property. Saved properties stay on your phone or "
+"computer; no account needed."
+msgstr ""
+"Gusa moyo ili kuhifadhi mali. Mali zilizohifadhiwa zinabaki kwenye simu au "
+"kompyuta yako; hakuna akaunti inayohitajika."
+
+#: templates\properties\submit.html
+msgid "Tell us about your property"
+msgstr "Tueleze kuhusu mali yako"
+
+#: templates\pages\report_problem.html
+msgid "Tell us what went wrong"
+msgstr "Tuambie kilichoenda vibaya"
+
+#: templates\properties\submit_done.html
+msgid "Thank you!"
+msgstr "Asante!"
+
+#: templates\pages\get_app.html
+msgid ""
+"The Android download will be available here very soon. Meanwhile you can "
+"install the app straight from Chrome:"
+msgstr ""
+"Upakuaji wa Android utapatikana hapa hivi karibuni. Kwa sasa unaweza "
+"kusakinisha programu moja kwa moja kutoka Chrome:"
+
+#: templates\pages\help.html
+msgid ""
+"The agent's reply appears in <strong>Agent replies</strong> (the round "
+"button at the bottom right). A red number shows when you have a new reply."
+msgstr ""
+"Jibu la wakala linaonekana katika <strong>Majibu ya wakala</strong> (kitufe "
+"cha duara chini kulia). Namba nyekundu inaonyesha ukiwa na jibu jipya."
+
+#: templates\404.html
+msgid ""
+"The page or property you're looking for doesn't exist or is no longer "
+"listed."
+msgstr "Ukurasa au mali unayotafuta haipo au haipo tena kwenye orodha."
+
+#: templates\inquiries\conversations.html
+msgid "This conversation is closed."
+msgstr "Mazungumzo haya yamefungwa."
+
+#: templates\403_csrf.html
+msgid ""
+"This page was open too long or your browser blocked cookies, so the form "
+"could not be sent safely."
+msgstr ""
+"Ukurasa huu ulikaa wazi muda mrefu au kivinjari chako kilizuia vidakuzi, kwa"
+" hivyo fomu haikuweza kutumwa kwa usalama."
+
+#: templates\properties\detail.html
+msgid "This property is no longer available"
+msgstr "Mali hii haipatikani tena"
+
+#: templates\partials\property_card.html templates\properties\detail.html
+msgid "Trending"
+msgstr "Inavuma"
+
+#: templates\pages\home.html
+msgid "Trending now"
+msgstr "Zinazovuma sasa"
+
+#: templates\offline.html
+msgid "Try again"
+msgstr "Jaribu tena"
+
+#: templates\properties\list.html
+msgid "Try widening the price range or removing some filters."
+msgstr "Jaribu kupanua kiwango cha bei au kuondoa baadhi ya vichujio."
+
+#: templates\pages\home.html templates\properties\list.html
+msgid "Type"
+msgstr "Aina"
+
+#: templates\pages\help.html
+msgid ""
+"Type a place or a kind of property in the search bar (for example <em>house "
+"Kimironko</em>), or use the filters: location, type, buy or rent, price and "
+"bedrooms."
+msgstr ""
+"Andika mahali au aina ya mali kwenye sehemu ya kutafuta (kwa mfano "
+"<em>nyumba Kimironko</em>), au tumia vichujio: mahali, aina, kununua au "
+"kukodisha, bei na vyumba."
+
+#: templates\partials\my_messages.html
+msgid "Type your message…"
+msgstr "Andika ujumbe wako…"
+
+#: templates\properties\status.html
+msgid "Under review"
+msgstr "Inakaguliwa"
+
+#: templates\pages\about.html
+msgid "Verified"
+msgstr "Amethibitishwa"
+
+#: templates\pages\home.html
+msgid "Verified listings"
+msgstr "Matangazo yaliyothibitishwa"
+
+#: templates\pages\home.html
+msgid "View all"
+msgstr "Tazama zote"
+
+#: templates\inquiries\conversations.html
+msgid "View listing"
+msgstr "Tazama tangazo"
+
+#: templates\properties\detail.html
+msgid "View photos full screen"
+msgstr "Tazama picha skrini nzima"
+
+#: templates\properties\status.html
+msgid "View your listing"
+msgstr "Tazama tangazo lako"
+
+#: templates\properties\status.html
+msgid "Views"
+msgstr "Mara zilizotazamwa"
+
+#: templates\pages\about.html
+msgid "Vision"
+msgstr "Maono"
+
+#: templates\inquiries\conversations.html
+msgid "Waiting for the agent's reply. They may also answer you on WhatsApp."
+msgstr "Inasubiri jibu la wakala. Anaweza pia kukujibu kwa WhatsApp."
+
+#: templates\pages\about.html
+msgid ""
+"We bring property owners, professional agents and clients together on one "
+"platform, with verified listings, online viewing requests and transparent "
+"communication."
+msgstr ""
+"Tunawaleta pamoja wamiliki wa mali, mawakala wa kitaalamu na wateja kwenye "
+"jukwaa moja, lenye matangazo yaliyothibitishwa, maombi ya ziara mtandaoni na"
+" mawasiliano ya wazi."
+
+#: templates\pages\help.html
+msgid "We list houses, apartments, plots, land and commercial properties."
+msgstr "Tunatangaza nyumba, fleti, viwanja, ardhi na mali za biashara."
+
+#: templates\pages\home.html
+msgid "What are you looking for?"
+msgstr "Unatafuta nini?"
+
+#: templates\properties\submit_choose.html
+msgid "What kind of property are you submitting?"
+msgstr "Unatuma aina gani ya mali?"
+
+#: templates\pages\about.html
+msgid "Who we are"
+msgstr "Sisi ni nani"
+
+#: templates\pages\home.html
+msgid "Why Theo Property"
+msgstr "Kwa nini Theo Property"
+
+#: templates\properties\detail.html
+msgid "Write my own question"
+msgstr "Andika swali langu"
+
+#: templates\partials\my_messages.html
+msgid "Write your name"
+msgstr "Andika jina lako"
+
+#: templates\partials\js_text.html
+msgid "Write your name, then press Send."
+msgstr "Andika jina lako, kisha bonyeza Tuma."
+
+#: templates\properties\detail.html
+msgid "Year built:"
+msgstr "Mwaka wa ujenzi:"
+
+#: templates\properties\detail.html
+msgid "Yes"
+msgstr "Ndiyo"
+
+#: templates\offline.html
+msgid "You are offline"
+msgstr "Uko nje ya mtandao"
+
+#: templates\inquiries\conversations.html
+msgid "You are signed in as staff. Answer this client from the dashboard."
+msgstr "Umeingia kama mfanyakazi. Mjibu mteja huyu kupitia dashibodi."
+
+#: templates\partials\my_messages.html
+msgid "You are signed in as staff. Tap a client to answer in the dashboard."
+msgstr "Umeingia kama mfanyakazi. Gusa mteja ili kumjibu kwenye dashibodi."
+
+#: templates\pages\help.html
+msgid ""
+"You can also <strong>call</strong> the agent or chat on "
+"<strong>WhatsApp</strong> with the buttons on the property page."
+msgstr ""
+"Unaweza pia <strong>kumpigia</strong> wakala au kuzungumza kwa "
+"<strong>WhatsApp</strong> kwa vitufe vilivyo kwenye ukurasa wa mali."
+
+#: templates\403.html
+msgid "You don't have permission to view this page."
+msgstr "Huna ruhusa ya kuona ukurasa huu."
+
+#: templates\pages\help.html
+msgid ""
+"You get a <strong>reference number</strong>: keep it to <a "
+"href=\"%(status_url)s\">check your listing's status</a>."
+msgstr ""
+"Unapata <strong>namba ya kumbukumbu</strong>: ihifadhi ili <a "
+"href=\"%(status_url)s\">kuangalia hali ya tangazo lako</a>."
+
+#: templates\properties\submit.html
+msgid "Your contact details"
+msgstr "Taarifa zako za mawasiliano"
+
+#: templates\inquiries\conversations.html
+msgid "Your conversations"
+msgstr "Mazungumzo yako"
+
+#: templates\pages\help.html
+msgid ""
+"Your conversations open on the <strong>same phone or computer</strong> you "
+"used to send them. Use that device to read replies and continue."
+msgstr ""
+"Mazungumzo yako yanafunguka kwenye <strong>simu au kompyuta ileile</strong> "
+"uliyotumia kuyatuma. Tumia kifaa hicho kusoma majibu na kuendelea."
+
+#: templates\partials\my_messages.html
+msgid "Your conversations with our agents"
+msgstr "Mazungumzo yako na mawakala wetu"
+
+#: templates\partials\my_messages.html
+msgid "Your message"
+msgstr "Ujumbe wako"
+
+#: templates\partials\js_text.html
+msgid "Your message was not sent. Please check the form."
+msgstr "Ujumbe wako haukutumwa. Tafadhali angalia fomu."
+
+#: templates\pages\help.html
+msgid ""
+"Your messages are private: only you and the agent (and our administrators) "
+"can read them."
+msgstr ""
+"Jumbe zako ni za faragha: wewe na wakala (na wasimamizi wetu) pekee mnaweza "
+"kuzisoma."
+
+#: templates\partials\my_messages.html
+msgid "Your name"
+msgstr "Jina lako"
+
+#: templates\pages\help.html
+msgid ""
+"Your name and phone number are only seen by our team. Clients contact the "
+"agent."
+msgstr ""
+"Jina lako na namba ya simu zinaonekana na timu yetu pekee. Wateja "
+"huwasiliana na wakala."
+
+#: templates\properties\submit_done.html
+msgid ""
+"Your property has been submitted. An agent will call you shortly to verify "
+"the details."
+msgstr ""
+"Mali yako imetumwa. Wakala atakupigia hivi karibuni kuthibitisha taarifa."
+
+#: templates\properties\submit_done.html
+msgid "Your reference number"
+msgstr "Namba yako ya kumbukumbu"
+
+#: templates\inquiries\conversations.html
+msgid "Your reply"
+msgstr "Jibu lako"
+
+#: templates\pages\home.html
+msgid "e.g. Kicukiro, Kimihurura"
+msgstr "mf. Kicukiro, Kimihurura"
+
+#: templates\pages\get_app.html
+msgid "iPhone or computer?"
+msgstr "iPhone au kompyuta?"
+
+#: templates\dashboard\properties\_field.html
+msgid "optional"
+msgstr "si lazima"
+
+#: templates\partials\js_text.html
+msgid "{n} listing"
+msgstr "Tangazo {n}"
+
+#: templates\partials\js_text.html
+msgid "{n} listings"
+msgstr "Matangazo {n}"
+
+#: properties\models.py
+msgid "Air conditioning"
+msgstr "Kiyoyozi"
+
+#: properties\models.py
+msgid "Apartments"
+msgstr "Fleti"
+
+#: properties\models.py
+msgid "Backup generator"
+msgstr "Jenereta ya akiba"
+
+#: properties\models.py
+msgid "Balcony"
+msgstr "Roshani"
+
+#: properties\models.py
+msgid "CCTV"
+msgstr "CCTV"
+
+#: properties\models.py
+msgid "Electricity"
+msgstr "Umeme"
+
+#: properties\models.py
+msgid "Elevator"
+msgstr "Lifti"
+
+#: properties\models.py
+msgid "Ensure this value is greater than or equal to %(limit_value)s."
+msgstr "Hakikisha thamani hii ni kubwa kuliko au sawa na %(limit_value)s."
+
+#: properties\models.py
+msgid "Ensure this value is less than or equal to %(limit_value)s."
+msgstr "Hakikisha thamani hii ni ndogo kuliko au sawa na %(limit_value)s."
+
+#: properties\models.py
+msgid "Enter a number."
+msgstr "Weka namba."
+
+#: properties\models.py
+msgid "Enter a valid email address."
+msgstr "Weka anwani sahihi ya barua pepe."
+
+#: properties\models.py
+msgid "Enter a whole number."
+msgstr "Weka namba kamili."
+
+#: properties\models.py
+msgid "Fence & gate"
+msgstr "Uzio na lango"
+
+#: properties\models.py
+msgid "Garden"
+msgstr "Bustani"
+
+#: properties\models.py
+msgid "Generator"
+msgstr "Jenereta"
+
+#: properties\models.py
+msgid "Gym"
+msgstr "Ukumbi wa mazoezi"
+
+#: properties\models.py
+msgid "Internet"
+msgstr "Intaneti"
+
+#: properties\models.py
+msgid "Land & Plots"
+msgstr "Ardhi na viwanja"
+
+#: properties\models.py
+msgid "Luxury"
+msgstr "Za kifahari"
+
+#: properties\models.py
+msgid "No file was submitted. Check the encoding type on the form."
+msgstr "Hakuna faili iliyotumwa."
+
+#: properties\models.py
+msgid "Offices"
+msgstr "Ofisi"
+
+#: properties\models.py
+msgid "Residential"
+msgstr "Makazi"
+
+#: properties\models.py
+msgid "Road access"
+msgstr "Barabara ya kufika"
+
+#: properties\models.py
+msgid "Rooftop terrace"
+msgstr "Mtaro wa juu"
+
+#: properties\models.py
+msgid "Security"
+msgstr "Usalama"
+
+#: properties\models.py
+msgid "Security guard"
+msgstr "Mlinzi"
+
+#: properties\models.py
+msgid ""
+"Select a valid choice. That choice is not one of the available choices."
+msgstr "Chagua chaguo sahihi. Chaguo hilo si mojawapo ya yaliyopo."
+
+#: properties\models.py
+msgid "Servant quarter"
+msgstr "Nyumba ya mfanyakazi"
+
+#: properties\models.py
+msgid "Servant quarters"
+msgstr "Nyumba ya wafanyakazi"
+
+#: properties\models.py
+msgid "Solar power"
+msgstr "Umeme wa jua"
+
+#: properties\models.py
+msgid "Solar water heater"
+msgstr "Hita ya maji ya jua"
+
+#: properties\models.py
+msgid "Staff quarters"
+msgstr "Nyumba ya wafanyakazi"
+
+#: properties\models.py
+msgid "Swimming pool"
+msgstr "Bwawa la kuogelea"
+
+#: properties\models.py
+msgid "The submitted file is empty."
+msgstr "Faili iliyotumwa ni tupu."
+
+#: properties\models.py
+msgid "This field is required."
+msgstr "Sehemu hii inahitajika."
+
+#: properties\models.py
+msgid "Title deed"
+msgstr "Hati ya umiliki"
+
+#: properties\models.py
+msgid ""
+"Upload a valid image. The file you uploaded was either not an image or a "
+"corrupted image."
+msgstr "Pakia picha sahihi. Faili uliyopakia haikuwa picha au imeharibika."
+
+#: properties\models.py
+msgid "Water"
+msgstr "Maji"
+
+#: properties\models.py
+msgid "Water connection"
+msgstr "Muunganisho wa maji"
+
+#: properties\models.py
+msgid "Water tank"
+msgstr "Tangi la maji"
+
+#: properties\models.py
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: properties\models.py
+msgid "day"
+msgstr "siku"
+
+#: properties\models.py
+msgid "month"
+msgstr "mwezi"
+
+#: properties\models.py
+msgid "night"
+msgstr "usiku"
+
+#: properties\models.py
+msgid "week"
+msgstr "wiki"
+
+#: properties\models.py
+msgid "year"
+msgstr "mwaka"
+
+#: templates\base.html
+msgid "Answer to your report"
+msgstr "Jibu kwa ripoti yako"
+
+#: dashboard\insights.py
+msgid ""
+"Thank you. Your report was sent to our administrators. Their answer will "
+"appear at the bottom of the website on this device (and by email if you gave"
+" one)."
+msgstr ""
+"Asante. Ripoti yako imetumwa kwa wasimamizi wetu. Jibu lao litaonekana chini"
+" ya tovuti kwenye kifaa hiki (na kwa barua pepe ukiitoa)."
+
+#: templates\base.html
+msgid "What you reported"
+msgstr "Ulichoripoti"
+
+#: dashboard\insights.py
+msgid "Your email (optional: to receive our answer by email)"
+msgstr "Barua pepe yako (si lazima: ili upokee jibu letu kwa barua pepe)"
+
+#: templates\partials\navbar.html
+msgid "Get app"
+msgstr "Programu"
+
+#~ msgid "Phone or email (optional, if you want an answer)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Thank you. Your report was sent to our administrators, who will look into "
+#~ "it."
+#~ msgstr ""

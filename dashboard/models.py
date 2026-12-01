@@ -1,5 +1,6 @@
 from django.conf import settings
 from django.db import models
+from django.utils.translation import gettext_lazy as _
 
 
 class Document(models.Model):
@@ -60,13 +61,13 @@ class ProblemReport(models.Model):
     Admins see them all under Reports > Problem reports."""
 
     class Kind(models.TextChoices):
-        SCAM = "scam", "Fake listing / scam"
-        WRONG = "wrong", "Wrong information (price, location, photos)"
-        TAKEN = "taken", "Already sold or rented"
-        AGENT = "agent", "Problem with an agent"
-        OFFENSIVE = "offensive", "Offensive or inappropriate content"
-        WEBSITE = "website", "Website not working"
-        OTHER = "other", "Something else"
+        SCAM = "scam", _("Fake listing / scam")
+        WRONG = "wrong", _("Wrong information (price, location, photos)")
+        TAKEN = "taken", _("Already sold or rented")
+        AGENT = "agent", _("Problem with an agent")
+        OFFENSIVE = "offensive", _("Offensive or inappropriate content")
+        WEBSITE = "website", _("Website not working")
+        OTHER = "other", _("Something else")
 
     class Status(models.TextChoices):
         OPEN = "open", "Open"
@@ -89,6 +90,11 @@ class ProblemReport(models.Model):
     handled_by = models.ForeignKey(settings.AUTH_USER_MODEL, null=True, blank=True, on_delete=models.SET_NULL,
                                    related_name="+")
     handled_at = models.DateTimeField(null=True, blank=True)
+    # The admin's answer to the person who reported: shown on the device they reported from
+    # (hashed device key, see inquiries/device.py) and emailed when they gave an email address.
+    reply = models.TextField(max_length=2000, blank=True)
+    replied_at = models.DateTimeField(null=True, blank=True)
+    device_key = models.CharField(max_length=64, blank=True, db_index=True, editable=False)
     created_at = models.DateTimeField(auto_now_add=True)
 
     class Meta:
@@ -96,3 +102,7 @@ class ProblemReport(models.Model):
 
     def __str__(self):
         return f"{self.get_kind_display()} ({self.get_status_display()})"
+
+    def contact_email(self):  # (plain method: the "property" field hides the @property decorator here)
+        value = (self.contact or "").strip()
+        return value if "@" in value else (self.reporter.email if self.reporter and self.reporter.email else "")

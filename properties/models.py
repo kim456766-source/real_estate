@@ -11,6 +11,7 @@ from django.db import models
 from django.urls import reverse
 from django.utils import timezone
 from django.utils.text import slugify
+from django.utils.translation import gettext_lazy as _
 
 from core.models import TimeStampedModel
 from core.utils import validate_image_file
@@ -39,31 +40,31 @@ class Category(models.Model):
 
 class Property(TimeStampedModel):
     class PropertyType(models.TextChoices):
-        HOUSE = "house", "House"
-        APARTMENT = "apartment", "Apartment"
-        PLOT = "plot", "Plot"
-        LAND = "land", "Land"
-        COMMERCIAL = "commercial", "Commercial Building"
-        OFFICE = "office", "Office"
-        VILLA = "villa", "Villa"
+        HOUSE = "house", _("House")
+        APARTMENT = "apartment", _("Apartment")
+        PLOT = "plot", _("Plot")
+        LAND = "land", _("Land")
+        COMMERCIAL = "commercial", _("Commercial Building")
+        OFFICE = "office", _("Office")
+        VILLA = "villa", _("Villa")
 
     class Purpose(models.TextChoices):
-        SALE = "sale", "For Sale"
-        RENT = "rent", "For Rent"
+        SALE = "sale", _("For Sale")
+        RENT = "rent", _("For Rent")
 
     class Availability(models.TextChoices):
-        AVAILABLE = "available", "Available"
-        RESERVED = "reserved", "Reserved"
-        SOLD = "sold", "Sold"
-        RENTED = "rented", "Rented"
+        AVAILABLE = "available", _("Available")
+        RESERVED = "reserved", _("Reserved")
+        SOLD = "sold", _("Sold")
+        RENTED = "rented", _("Rented")
 
     TAKEN = ("sold", "rented")  # no longer on offer: hidden from listings, no new questions
 
     class Approval(models.TextChoices):
-        PENDING = "pending", "Pending Approval"
-        APPROVED = "approved", "Approved"
-        REJECTED = "rejected", "Rejected"
-        INACTIVE = "inactive", "Deactivated"
+        PENDING = "pending", _("Pending Approval")
+        APPROVED = "approved", _("Approved")
+        REJECTED = "rejected", _("Rejected")
+        INACTIVE = "inactive", _("Deactivated")
 
     class Currency(models.TextChoices):
         RWF = "RWF", "RWF"
@@ -271,3 +272,59 @@ class PropertyImage(models.Model):
             return
         name = os.path.splitext(os.path.basename(self.image.name))[0] + ".jpg"
         self.image = ContentFile(out.getvalue(), name=name)
+
+
+# Words stored in the database in English and translated when shown ({% translate value %}): category names,
+# rent periods and amenities. Listed here so `manage.py translations` picks them up.
+from django.utils.translation import gettext_noop  # noqa: E402
+TRANSLATED_WORDS = [
+    gettext_noop('Residential'),
+    gettext_noop('Apartments'),
+    gettext_noop('Land & Plots'),
+    gettext_noop('Commercial'),
+    gettext_noop('Luxury'),
+    gettext_noop('Offices'),
+    gettext_noop('month'),
+    gettext_noop('year'),
+    gettext_noop('night'),
+    gettext_noop('week'),
+    gettext_noop('day'),
+    gettext_noop('Security guard'),
+    gettext_noop('CCTV'),
+    gettext_noop('Fence & gate'),
+    gettext_noop('Garden'),
+    gettext_noop('Water tank'),
+    gettext_noop('Backup generator'),
+    gettext_noop('Solar power'),
+    gettext_noop('Wi-Fi'),
+    gettext_noop('Elevator'),
+    gettext_noop('Swimming pool'),
+    gettext_noop('Gym'),
+    gettext_noop('Balcony'),
+    gettext_noop('Servant quarters'),
+    gettext_noop('Title deed'),
+    gettext_noop('Road access'),
+    gettext_noop('Electricity'),
+    gettext_noop('Water connection'),
+    gettext_noop('Security'),
+    gettext_noop('Water'),
+    gettext_noop('Parking'),
+    gettext_noop('Furnished'),
+    gettext_noop('Staff quarters'),
+    gettext_noop('Rooftop terrace'),
+    gettext_noop('Solar water heater'),
+    gettext_noop('Servant quarter'),
+    gettext_noop('Internet'),
+    gettext_noop('Air conditioning'),
+    gettext_noop('Generator'),
+    gettext_noop('This field is required.'),
+    gettext_noop('Enter a valid email address.'),
+    gettext_noop('Enter a whole number.'),
+    gettext_noop('Enter a number.'),
+    gettext_noop('Select a valid choice. That choice is not one of the available choices.'),
+    gettext_noop('Upload a valid image. The file you uploaded was either not an image or a corrupted image.'),
+    gettext_noop('No file was submitted. Check the encoding type on the form.'),
+    gettext_noop('The submitted file is empty.'),
+    gettext_noop('Ensure this value is greater than or equal to %(limit_value)s.'),
+    gettext_noop('Ensure this value is less than or equal to %(limit_value)s.'),
+]

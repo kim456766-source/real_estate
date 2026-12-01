@@ -13,6 +13,7 @@ from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
 from django.utils import timezone
 from django.views.decorators.http import require_POST
+from django.utils.translation import gettext as _, gettext_lazy
 
 from accounts.forms import BootstrapFormMixin
 from accounts.models import User
@@ -21,9 +22,9 @@ from core.analytics import ACTIVE_MINUTES, active_since
 from core.models import SiteVisit
 from core.security import client_ip, hit_rate_limit, safe_next_url
 from core.utils import log_action
-from inquiries.device import describe
+from inquiries.device import current_key, describe, ensure_key, remember_device
 from inquiries.models import Inquiry
-from notifications.services import email_support, notify_admins
+from notifications.services import email_contact, email_support, notify_admins
 from properties.models import Property
 
 from .models import Document, ProblemReport
@@ -219,9 +220,17 @@ class ProblemReportForm(BootstrapFormMixin, forms.ModelForm):
     class Meta:
         model = ProblemReport
         fields = ["kind", "message", "name", "contact"]
-        labels = {"kind": "What is the problem?", "message": "Tell us more",
-                  "name": "Your name (optional)", "contact": "Phone or email (optional, if you want an answer)"}
-        widgets = {"message": forms.Textarea(attrs={"rows": 4})}
+        labels = {"kind": gettext_lazy("What is the problem?"), "message": gettext_lazy("Tell us more"),
+                  "name": gettext_lazy("Your name (optional)"),
+                  "contact": gettext_lazy("Your email (optional: to receive our answer by email)")}
+        widgets = {"message": forms.Textarea(attrs={"rows": 4}),
+                   "contact": forms.EmailInput(attrs={"placeholder": "name@example.com", "autocomplete": "email"})}
+
+    def clean_contact(self):
+        value = (self.cleaned_data.get("contact") or "").strip()
+        if value:
+            forms.EmailField().clean(value)  # "Enter a valid email address."
+        return value
 
 
 def report_problem(request):
@@ -239,7 +248,7 @@ def report_problem(request):
                                        if c[0] not in (ProblemReport.Kind.TAKEN, ProblemReport.Kind.WRONG)]
     if request.method == "POST":
         if hit_rate_limit(request, "problem_report", 5):
-            messages.error(request, "You have sent several reports already. Please try again later or contact us on WhatsApp.")
+            messages.error(request, _("You have sent several reports already. Please try again later or contact us on WhatsApp."))
         elif form.is_valid():
             report = form.save(commit=False)
             report.property = prop
@@ -247,6 +256,7 @@ def report_problem(request):
             report.page = (request.POST.get("page") or request.META.get("HTTP_REFERER", ""))[:200]
             report.device_info = describe(request)
             report.ip = client_ip(request)
+            report.device_key = ensure_key(request)  # the answer is shown on this phone / computer
             report.save()
             what = f"{report.get_kind_display()}" + (f" on {prop.reference} – {prop.title}" if prop else "")
             notify_admins("New problem report", f"{what}: \"{report.message[:200]}\"", "/dashboard/problem-reports/")
@@ -255,10 +265,11 @@ def report_problem(request):
                           details=[("Reported by", report.name or "Anonymous"), ("Contact", report.contact),
                                    ("Page", report.page)],
                           quote=report.message, quote_label="They wrote", category="Problem report")
-            messages.success(request, "Thank you. Your report was sent to our administrators, who will look into it.")
+            messages.success(request, _("Thank you. Your report was sent to our administrators. Their answer will "
+                                        "appear at the bottom of the website on this device (and by email if you gave one)."))
             if request.user.is_authenticated and request.user.uses_dashboard:
-                return redirect("dashboard:help")
-            return redirect(prop.get_absolute_url() if prop else reverse("pages:home"))
+                return remember_device(request, redirect("dashboard:help"))
+            return remember_device(request, redirect(prop.get_absolute_url() if prop else reverse("pages:home")))
     return render(request, "pages/report_problem.html", {"form": form, "property": prop})
 
 
@@ -281,6 +292,8 @@ def problem_reports(request):
 @require_POST
 def problem_report_action(request, pk, action):
     report = get_object_or_404(ProblemReport, pk=pk)
+    if action == "answer":
+        return _answer_report(request, report)
     new = {"resolve": ProblemReport.Status.RESOLVED, "dismiss": ProblemReport.Status.DISMISSED,
            "reopen": ProblemReport.Status.OPEN}.get(action)
     if not new:
@@ -293,6 +306,59 @@ def problem_report_action(request, pk, action):
     log_action(request, f"problem_report_{action}", report.property, report.get_kind_display())
     messages.success(request, f"Report marked as {report.get_status_display().lower()}.")
     return redirect(safe_next_url(request, reverse("dashboard:problem_reports")))
+
+
+def _answer_report(request, report):
+    """The admin answers the person who reported: the answer appears on their device (bottom of the
+    website, until they close it) and is emailed to them when they gave an email address."""
+    text = (request.POST.get("reply") or "").strip()[:2000]
+    back = safe_next_url(request, reverse("dashboard:problem_reports"))
+    if not text:
+        messages.error(request, "Write an answer first.")
+        return redirect(back)
+    report.reply = text
+    report.replied_at = timezone.now()
+    report.handled_by = request.user
+    report.handled_at = report.replied_at
+    if report.status == ProblemReport.Status.OPEN:
+        report.status = ProblemReport.Status.RESOLVED
+    report.save()
+    emailed = False
+    if report.contact_email():
+        email_contact(report.contact_email(), f"Answer to your report: {report.get_kind_display()}", text,
+                      name=report.name, category="Your report",
+                      intro=f"Our team answered the problem you reported on {settings.SITE_NAME}.",
+                      quote=report.message, quote_label="You reported",
+                      details=[("Listing", f"{report.property.title} ({report.property.reference})")] if report.property else None,
+                      reason=f"You received this because you reported a problem on {settings.SITE_NAME}.")
+        emailed = True
+    log_action(request, "problem_report_answered", report.property, report.get_kind_display())
+    where = ["on the device they reported from"] + (["by email"] if emailed else [])
+    messages.success(request, "Answer sent " + " and ".join(where) + ".")
+    return redirect(back)
+
+
+# ---------- answers shown to the person who reported (on their device) ----------
+REPORT_SEEN_KEY = "report_answers_seen"  # {report pk: replied_at already closed}
+
+
+def report_answers(request):
+    """Answers to problems reported from this device that the person hasn't closed yet."""
+    key = current_key(request)
+    if not key:
+        return []
+    seen = request.session.get(REPORT_SEEN_KEY, {})
+    answers = ProblemReport.objects.filter(device_key=key, replied_at__isnull=False).select_related("property")
+    return [r for r in answers.order_by("-replied_at")[:5] if seen.get(str(r.pk)) != r.replied_at.isoformat()]
+
+
+@require_POST
+def report_answer_seen(request, pk):
+    report = get_object_or_404(ProblemReport, pk=pk, replied_at__isnull=False)
+    if current_key(request) and report.device_key == current_key(request):
+        request.session[REPORT_SEEN_KEY] = {**request.session.get(REPORT_SEEN_KEY, {}),
+                                            str(pk): report.replied_at.isoformat()}
+    return redirect(safe_next_url(request, reverse("pages:home")))
 
 
 # ---------- Help ----------

@@ -6,6 +6,7 @@ from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
 from django.utils import timezone
 from django.views.decorators.http import require_POST
+from django.utils.translation import gettext as _, gettext_lazy
 
 from core.models import SiteSetting
 from core.security import client_ip, hit_rate_limit
@@ -53,8 +54,9 @@ def can_answer(user, inquiry):
     return user.is_admin_role or user.pk in (inquiry.assigned_agent_id, inquiry.property.agent_id)
 
 
-STAFF_USE_DASHBOARD = ("You are signed in as an agent or admin. Answer clients from Dashboard > Inquiries, where "
-                       "each client's conversation is listed (to ask as a client, sign out first).")
+STAFF_USE_DASHBOARD = gettext_lazy("You are signed in as an agent or admin. Answer clients from Dashboard > "
+                                    "Inquiries, where each client's conversation is listed (to ask as a client, "
+                                    "sign out first).")
 
 
 def agent_whatsapp_url(request, prop, message="", name=""):
@@ -138,11 +140,11 @@ def client_reply(request, pk):
         messages.error(request, STAFF_USE_DASHBOARD)
         return redirect(back)
     if hit_rate_limit(request, "inquiry_reply", 30):
-        messages.error(request, "You have sent too many messages in a short time. Please try again later.")
+        messages.error(request, _("You have sent too many messages in a short time. Please try again later."))
         return redirect(back)
     form = ClientReplyForm(request.POST)
     if not form.is_valid():
-        messages.error(request, "Please write a message before sending.")
+        messages.error(request, _("Please write a message before sending."))
         return redirect(back)
     body = form.cleaned_data["body"]
     InquiryMessage.objects.create(inquiry=inquiry, from_client=True,
@@ -152,8 +154,8 @@ def client_reply(request, pk):
     prop = inquiry.property
     msg = f"{inquiry.name} replied about {prop.reference} – {prop.title}: \"{body[:300]}\""
     agent = deliver_to_agent(request, inquiry, "New message from a client", msg, client_text=body, first=False)
-    messages.success(request, f"Your reply has been sent to {agent.get_full_name() or agent}." if agent
-                     else "Your reply has been sent to our team.")
+    messages.success(request, _("Your reply has been sent to %(name)s.") % {"name": agent.get_full_name() or agent}
+                     if agent else _("Your reply has been sent to our team."))
     return redirect(back)
 
 
@@ -164,14 +166,13 @@ def submit_inquiry(request, slug):
     prop = get_object_or_404(Property, slug=slug, approval_status=Property.Approval.APPROVED)
     ajax = request.headers.get("x-requested-with") == "XMLHttpRequest"
     if prop.is_taken:
-        text = (f"This property has already been {prop.get_availability_display().lower()}. "
-                "Have a look at similar properties below.")
+        text = _("This property is no longer available. Have a look at similar properties below.")
         if ajax:
             return JsonResponse({"ok": False, "error": text}, status=400)
         messages.info(request, text)
         return redirect(prop.get_absolute_url() + "#similar")
     if hit_rate_limit(request, "inquiry", PER_HOUR):
-        text = "You have sent too many messages in a short time. Please try again later or contact us on WhatsApp."
+        text = _("You have sent too many messages in a short time. Please try again later or contact us on WhatsApp.")
         if ajax:
             return JsonResponse({"ok": False, "error": text}, status=429)
         messages.error(request, text)
@@ -180,8 +181,8 @@ def submit_inquiry(request, slug):
     if not form.is_valid():
         errors = " ".join(e for errs in form.errors.values() for e in errs)
         if ajax:
-            return JsonResponse({"ok": False, "error": f"Your message was not sent. {errors}"}, status=400)
-        messages.error(request, f"Your message was not sent. {errors}")
+            return JsonResponse({"ok": False, "error": _("Your message was not sent.") + " " + errors}, status=400)
+        messages.error(request, _("Your message was not sent.") + " " + errors)
         return redirect(prop.get_absolute_url() + "#contact")
     inquiry = form.save(commit=False)
     inquiry.property = prop
@@ -196,9 +197,8 @@ def submit_inquiry(request, slug):
     msg = (f"{inquiry.name} ({inquiry.phone or inquiry.email}) asked about {prop.reference} - {prop.title} "
            f"({prop.location_display}): \"{inquiry.message[:120]}\"")
     agent = deliver_to_agent(request, inquiry, "New property inquiry", msg, client_text=inquiry.message)
-    who = (agent.get_full_name() or str(agent)) if agent else "our team"
-    notice = (f"Your message was sent to {who}. It is saved under \"Agent replies\" on this phone or computer, "
-              "where only you and the agent can see it.")
+    who = (agent.get_full_name() or str(agent)) if agent else _("our team")
+    notice = _("Your message was sent to %(name)s. You will find the reply under \"Agent replies\".") % {"name": who}
     wa = agent_whatsapp_url(request, prop, inquiry.message, inquiry.name)
     if ajax:  # the page opens WhatsApp itself (app on phones, WhatsApp Web on computers)
         return remember_device(request, JsonResponse({"ok": True, "whatsapp": wa, "notice": notice}))
@@ -218,11 +218,11 @@ def device_conversation(request, prop):
 def _chat_json(inquiry, as_agent=False):
     """The conversation for the chat box. `as_agent`: seen by the agent (their messages on the right)."""
     agent = inquiry.assigned_agent
-    client_label = inquiry.name if as_agent else "You"
+    client_label = inquiry.name if as_agent else _("You")
     msgs = [{"id": 0, "mine": not as_agent, "who": client_label, "text": inquiry.message,
              "time": timezone.localtime(inquiry.created_at).strftime("%d %b %H:%M")}]
     for m in inquiry.thread.select_related("author").order_by("created_at", "pk"):
-        staff_name = (m.author.get_full_name() or m.author.username) if m.author else "Agent"
+        staff_name = (m.author.get_full_name() or m.author.username) if m.author else _("Agent")
         msgs.append({"id": m.pk, "mine": m.from_client != as_agent,
                      "who": client_label if m.from_client else staff_name,
                      "text": m.body, "time": timezone.localtime(m.created_at).strftime("%d %b %H:%M")})
@@ -236,19 +236,19 @@ def chat_send(request, slug):
     no phone or email needed); later ones continue it. Answers with the whole conversation as JSON, so it shows straight away."""
     prop = get_object_or_404(Property, slug=slug, approval_status=Property.Approval.APPROVED)
     if prop.is_taken:
-        return JsonResponse({"ok": False, "error": "This property is no longer available."}, status=400)
+        return JsonResponse({"ok": False, "error": _("This property is no longer available.")}, status=400)
     if hit_rate_limit(request, "chat", CHAT_PER_HOUR):
-        return JsonResponse({"ok": False, "error": "You have sent too many messages. Please try again later."},
+        return JsonResponse({"ok": False, "error": _("You have sent too many messages. Please try again later.")},
                             status=429)
     # Staff never write here: on a shared phone this box shows the conversation THIS device started,
     # not the client's. They answer each client from the dashboard instead.
     if is_staff_user(request.user):
-        return JsonResponse({"ok": False, "error": STAFF_USE_DASHBOARD}, status=403)
+        return JsonResponse({"ok": False, "error": str(STAFF_USE_DASHBOARD)}, status=403)
     inquiry = device_conversation(request, prop)
     if inquiry:
         form = ClientReplyForm({"body": request.POST.get("message", "")})
         if not form.is_valid():
-            return JsonResponse({"ok": False, "error": "Please write a message."}, status=400)
+            return JsonResponse({"ok": False, "error": _("Please write a message.")}, status=400)
         body = form.cleaned_data["body"]
         InquiryMessage.objects.create(inquiry=inquiry, from_client=True, body=body,
                                       author=request.user if request.user.is_authenticated else None)

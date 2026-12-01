@@ -1,53 +1,53 @@
 {% comment %}"Agent replies": floating button that opens a chat box. On a property page you can ask about that
 property and read the agent's replies right here; elsewhere it lists this device's conversations.{% endcomment %}
-{% load humanize %}
+{% load humanize i18n %}
 {% if request.resolver_match.view_name != "inquiries:conversations" and not request.resolver_match.namespace == "dashboard" %}
 <a href="{% url 'inquiries:conversations' %}" class="messages-float" id="chatToggle" aria-controls="chatPanel" aria-expanded="false"
    {% if chat_data or chat_conversations %}data-unread-url="{% url 'inquiries:unread' %}"{% endif %}
-   aria-label="Agent replies: chat with the agent" title="Chat with the agent">
-  <i class="fa-regular fa-comments"></i><span class="messages-label">Agent replies</span>
+   aria-label="{% translate 'Agent replies: chat with the agent' %}" title="{% translate 'Chat with the agent' %}">
+  <i class="fa-regular fa-comments"></i><span class="messages-label">{% translate "Agent replies" %}</span>
   {% if agent_unread %}<span class="messages-badge">{{ agent_unread }}</span>{% endif %}
 </a>
 
-<section class="chat-panel" id="chatPanel" role="dialog" aria-label="Agent replies" hidden
+<section class="chat-panel" id="chatPanel" role="dialog" aria-label="{% translate 'Agent replies' %}" hidden
   {% if chat_property and staff_conversations is None %}data-send-url="{% url 'inquiries:chat_send' chat_property.slug %}" data-poll-url="{% url 'inquiries:chat_poll' 0 %}"{% endif %}>
   <header class="chat-panel-head">
     <div class="d-flex align-items-center gap-2" style="min-width:0">
       <span class="chat-panel-icon"><i class="fa-regular fa-comments"></i></span>
       <div style="min-width:0">
-        <div class="fw-bold">Agent replies</div>
-        <div class="small chat-panel-sub text-truncate">{% if chat_property %}{{ chat_property.title }} · {{ chat_property.reference }}{% else %}Your conversations with our agents{% endif %}</div>
+        <div class="fw-bold">{% translate "Agent replies" %}</div>
+        <div class="small chat-panel-sub text-truncate">{% if chat_property %}{{ chat_property.title }} · {{ chat_property.reference }}{% else %}{% translate "Your conversations with our agents" %}{% endif %}</div>
       </div>
     </div>
-    <button type="button" class="chat-panel-close" aria-label="Close" data-chat-close><i class="fa-solid fa-xmark"></i></button>
+    <button type="button" class="chat-panel-close" aria-label="{% translate 'Close' %}" data-chat-close><i class="fa-solid fa-xmark"></i></button>
   </header>
 
   {% if staff_conversations is not None %}
   {# Agents / admins: every client's conversation about this listing; answered in the dashboard #}
   <div class="chat-panel-body">
-    <p class="small text-muted mb-2"><i class="fa-solid fa-user-tie me-1"></i>You are signed in as staff. Tap a client to answer in the dashboard.</p>
+    <p class="small text-muted mb-2"><i class="fa-solid fa-user-tie me-1"></i>{% translate "You are signed in as staff. Tap a client to answer in the dashboard." %}</p>
     {% for c in staff_conversations %}
     <a href="{% url 'dashboard:inquiry_detail' c.pk %}#reply" class="chat-convo">
       <span class="chat-convo-text w-100">
         <span class="d-flex justify-content-between gap-2"><span class="fw-semibold text-truncate">{{ c.name }}</span>
-          {% if c.needs_answer %}<span class="badge bg-danger flex-shrink-0">Needs an answer</span>{% else %}<span class="badge bg-success flex-shrink-0">Answered</span>{% endif %}</span>
+          {% if c.needs_answer %}<span class="badge bg-danger flex-shrink-0">{% translate "Needs an answer" %}</span>{% else %}<span class="badge bg-success flex-shrink-0">{% translate "Answered" %}</span>{% endif %}</span>
         <span class="small text-muted d-block text-truncate">{{ c.last_text }}</span>
         <span class="small text-muted">{{ c.updated_at|naturaltime }}</span></span>
     </a>
     {% empty %}
-    <p class="text-center text-muted small py-3 mb-0">No client has asked about this listing yet.</p>
+    <p class="text-center text-muted small py-3 mb-0">{% translate "No client has asked about this listing yet." %}</p>
     {% endfor %}
-    <a href="{% url 'dashboard:inquiries' %}" class="btn btn-primary btn-sm w-100 mt-2">Open all conversations</a>
+    <a href="{% url 'dashboard:inquiries' %}" class="btn btn-primary btn-sm w-100 mt-2">{% translate "Open all conversations" %}</a>
   </div>
   {% elif chat_property %}
   <div class="chat-panel-body" id="chatBody">
-    <p class="chat-panel-intro" id="chatIntro" {% if chat_data %}hidden{% endif %}>Ask about this property and get a reply right here.</p>
+    <p class="chat-panel-intro" id="chatIntro" {% if chat_data %}hidden{% endif %}>{% translate "Ask about this property and get a reply right here." %}</p>
     <div class="chat-thread" id="chatThread" aria-live="polite"></div>
     <div id="chatStart" {% if chat_data %}hidden{% endif %}>
-      <label for="chatName" class="form-label small fw-semibold mb-1">Your name <span class="text-danger">*</span></label>
-      <input type="text" class="form-control mb-2" id="chatName" maxlength="120" placeholder="Write your name" autocomplete="name"
+      <label for="chatName" class="form-label small fw-semibold mb-1">{% translate "Your name" %} <span class="text-danger">*</span></label>
+      <input type="text" class="form-control mb-2" id="chatName" maxlength="120" placeholder="{% translate 'Write your name' %}" autocomplete="name"
              value="{% if user.is_authenticated %}{{ user.get_full_name }}{% endif %}">
-      <div class="chat-chips" role="group" aria-label="Quick questions">
+      <div class="chat-chips" role="group" aria-label="{% translate 'Quick questions' %}">
         {% for q in ask_choices %}<button type="button" class="chat-chip">{{ q }}</button>
         {% endfor %}      </div>
     </div>
@@ -55,11 +55,11 @@ property and read the agent's replies right here; elsewhere it lists this device
   <form class="chat-panel-foot" id="chatForm" novalidate>
     <div class="chat-error small text-danger mb-1" id="chatError" role="alert" hidden></div>
     <div class="d-flex gap-2 align-items-end">
-      <textarea name="message" id="chatMessage" rows="1" maxlength="2000" class="form-control" placeholder="Type your message…" aria-label="Your message"></textarea>
-      <button class="btn btn-primary chat-send" aria-label="Send"><i class="fa-solid fa-paper-plane"></i></button>
+      <textarea name="message" id="chatMessage" rows="1" maxlength="2000" class="form-control" placeholder="{% translate 'Type your message…' %}" aria-label="{% translate 'Your message' %}"></textarea>
+      <button class="btn btn-primary chat-send" aria-label="{% translate 'Send' %}"><i class="fa-solid fa-paper-plane"></i></button>
     </div>
     <div class="d-flex justify-content-between align-items-center mt-2 small">
-      <a href="{% url 'pages:help' %}#ask" class="text-muted"><i class="fa-regular fa-circle-question me-1"></i>Help</a>
+      <a href="{% url 'pages:help' %}#ask" class="text-muted"><i class="fa-regular fa-circle-question me-1"></i>{% translate "Help" %}</a>
       {% if whatsapp_url %}<a href="{{ whatsapp_url }}" target="_blank" rel="noopener" class="text-success fw-semibold"><i class="fa-brands fa-whatsapp me-1"></i>WhatsApp</a>{% endif %}
     </div>
   </form>
@@ -74,12 +74,12 @@ property and read the agent's replies right here; elsewhere it lists this device
     </a>
     {% endwith %}{% empty %}
     <div class="text-center py-3">
-      <p class="chat-panel-intro mb-2">Ask any agent a question and get a reply right here.</p>
-      <p class="small text-muted mb-3">Open a property, then tap <strong>Agent replies</strong> to write to its agent.</p>
-      <a href="{% url 'properties:list' %}" class="btn btn-primary btn-sm">Browse properties</a>
+      <p class="chat-panel-intro mb-2">{% translate "Ask any agent a question and get a reply right here." %}</p>
+      <p class="small text-muted mb-3">{% blocktranslate trimmed %}Open a property, then tap <strong>Agent replies</strong> to write to its agent.{% endblocktranslate %}</p>
+      <a href="{% url 'properties:list' %}" class="btn btn-primary btn-sm">{% translate "Browse properties" %}</a>
     </div>
     {% endfor %}
-    {% if chat_conversations %}<a href="{% url 'inquiries:conversations' %}" class="btn btn-light btn-sm w-100 mt-2">Open all conversations</a>{% endif %}
+    {% if chat_conversations %}<a href="{% url 'inquiries:conversations' %}" class="btn btn-light btn-sm w-100 mt-2">{% translate "Open all conversations" %}</a>{% endif %}
   </div>
   {% endif %}
 </section>

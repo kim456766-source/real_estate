@@ -1,0 +1,14 @@
+{% load i18n %}{% get_current_language as LANG %}{% get_available_languages as LANGS %}{% get_language_info_list for LANGS as languages %}
+{# Language menu: EN / FR / RW / SW. The choice is remembered (cookie) and applies to every page. #}
+<form action="{% url 'set_language' %}" method="post" class="dropdown lang-menu {{ menu_class }}">{% csrf_token %}
+  <input type="hidden" name="next" value="{{ request.get_full_path }}">
+  <button class="btn {{ button_class|default:'btn-light' }} dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false"
+          aria-label="{% translate 'Language' %}" title="{% translate 'Language' %}">
+    <i class="fa-solid fa-globe me-1"></i>{{ LANG|upper }}</button>
+  <ul class="dropdown-menu {{ dropdown_class|default:'dropdown-menu-end' }}">
+    {% for l in languages %}
+    <li><button type="submit" name="language" value="{{ l.code }}" class="dropdown-item{% if l.code == LANG %} active{% endif %}" lang="{{ l.code }}">
+      {{ l.name_local|capfirst }}</button></li>
+    {% endfor %}
+  </ul>
+</form>

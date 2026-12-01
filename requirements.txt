@@ -12,3 +12,4 @@ django-cloudinary-storage>=0.3.0  # property images on Cloudinary (used when CLO
 django-anymail[brevo]>=13.0       # emails through Brevo's HTTPS API (used when BREVO_API_KEY is set)
 # Optional, add when needed:
 # requests                    # MTN MoMo / Airtel Money API calls
+reportlab==5.1.3  # branded PDF reports

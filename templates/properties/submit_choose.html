@@ -1,5 +1,6 @@
 {% extends "base.html" %}
-{% block title %}Submit your property (owners) | {{ site.site_name }}{% endblock %}
+{% load i18n %}
+{% block title %}{% translate "Submit your property (owners)" %} | {{ site.site_name }}{% endblock %}
 {% block extra_head %}
 <style>
   .choice input { position: absolute; opacity: 0; }
@@ -11,14 +12,14 @@
 {% endblock %}
 {% block content %}
 <div class="page-header"><div class="container">
-  <div class="eyebrow">For property owners · Step 1 of 2</div>
-  <h1 class="mb-1">What kind of property are you submitting?</h1>
+  <div class="eyebrow">{% translate "For property owners · Step 1 of 2" %}</div>
+  <h1 class="mb-1">{% translate "What kind of property are you submitting?" %}</h1>
 
 </div></div>
 
 <div class="container py-5" style="max-width: 980px">
   <form method="get" action="{% url 'properties:submit' %}">
-    <h5 class="mb-3">1. Type of property</h5>
+    <h5 class="mb-3">{% translate "1. Type of property" %}</h5>
     <div class="row g-3 mb-5">
       {% for value, label, icon, hint in types %}
       <div class="col-6 col-md-4 col-lg">
@@ -34,7 +35,7 @@
       {% endfor %}
     </div>
 
-    <h5 class="mb-3">2. Is it for sale or for rent?</h5>
+    <h5 class="mb-3">{% translate "2. Is it for sale or for rent?" %}</h5>
     <div class="row g-3 mb-4">
       {% for value, label, icon in purposes %}
       <div class="col-6 col-md-3">
@@ -49,7 +50,7 @@
       {% endfor %}
     </div>
 
-    <button class="btn btn-primary btn-lg">Continue <i class="fa-solid fa-arrow-right ms-1"></i></button>
+    <button class="btn btn-primary btn-lg">{% translate "Continue" %} <i class="fa-solid fa-arrow-right ms-1"></i></button>
 
   </form>
 </div>

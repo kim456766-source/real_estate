@@ -1,5 +1,5 @@
-{% if page_obj.has_other_pages %}
-<nav class="mt-4" aria-label="Pagination">
+{% load i18n %}{% if page_obj.has_other_pages %}
+<nav class="mt-4" aria-label="{% translate 'Pagination' %}">
   <ul class="pagination justify-content-center flex-wrap">
     {% if page_obj.has_previous %}
       <li class="page-item"><a class="page-link" href="{% querystring page=page_obj.previous_page_number %}">&laquo;</a></li>

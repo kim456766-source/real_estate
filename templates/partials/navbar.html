@@ -36,7 +36,7 @@
 {% if ns != 'properties' or url_name != 'submit' and url_name != 'submit_done' and url_name != 'status' %}
 <div class="owner-bar">
   <div class="container d-flex flex-wrap align-items-center justify-content-center justify-content-md-between gap-2">
-    <span class="owner-bar-text"><i class="fa-solid fa-key me-2"></i><strong>Property owner?</strong> Sell or rent your house, apartment, plot, land or commercial property with us. No account needed.</span>
+    <span class="owner-bar-text"><i class="fa-solid fa-key me-2"></i><strong>Property owner?</strong><span class="d-none d-md-inline"> Sell or rent your house, apartment, plot, land or commercial property with us. No account needed.</span><span class="d-md-none"> Sell or rent with us.</span></span>
     <a href="{% url 'properties:submit' %}" class="btn btn-owner-cta"><i class="fa-solid fa-paper-plane me-1"></i>Submit your property</a>
   </div>
 </div>

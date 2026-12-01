@@ -10,7 +10,12 @@
         <p class="lead mb-4">Houses, apartments, land and commercial buildings across Rwanda, listed by verified owners and agents.</p>
         <div class="d-flex flex-wrap gap-2">
           <a href="{% url 'properties:list' %}" class="btn btn-accent btn-lg">Browse properties</a>
-          <a href="{% url 'properties:submit' %}" class="btn btn-outline-light btn-lg"><i class="fa-solid fa-key me-1"></i>Owners: submit your property</a>
+          <a href="{% url 'properties:submit' %}" class="btn btn-outline-light btn-lg d-none d-sm-inline-block"><i class="fa-solid fa-key me-1"></i>Owners: submit your property</a>
+        </div>
+        {# "Get the app": shown only when this phone / computer can install it (see main.js) #}
+        <div class="app-install mt-3" id="appInstall" hidden>
+          <button type="button" class="app-install-btn" id="appInstallBtn" title="Install Theo Property on your phone: free, opens like a normal app"><i class="fa-solid fa-mobile-screen-button me-2"></i>Get the app</button>
+          <button type="button" class="app-install-close" id="appInstallClose" aria-label="Not now"><i class="fa-solid fa-xmark"></i></button>
         </div>
       </div>
     </div>
@@ -20,13 +25,13 @@
 <div class="container">
   <form class="search-panel" method="get" action="{% url 'properties:list' %}">
     <div class="row g-3 align-items-end">
-      <div class="col-md-6 col-lg-3"><label>Location</label>
+      <div class="col-12 col-md-6 col-lg-3"><label>Location</label>
         <input type="text" name="location" class="form-control" placeholder="e.g. Kicukiro, Kimihurura"></div>
-      <div class="col-md-6 col-lg-2"><label>Type</label>{{ filter.form.property_type }}</div>
-      <div class="col-md-4 col-lg-2"><label>Buy / Rent</label>{{ filter.form.purpose }}</div>
-      <div class="col-md-4 col-lg-2"><label>Max price (RWF)</label>
+      <div class="col-6 col-md-6 col-lg-2"><label>Type</label>{{ filter.form.property_type }}</div>
+      <div class="col-6 col-md-4 col-lg-2"><label>Buy / Rent</label>{{ filter.form.purpose }}</div>
+      <div class="col-6 col-md-4 col-lg-2"><label>Max price (RWF)</label>
         <input type="number" name="max_price" class="form-control" placeholder="Any" min="0"></div>
-      <div class="col-md-4 col-lg-1"><label>Beds</label>
+      <div class="col-6 col-md-4 col-lg-1"><label>Beds</label>
         <select name="bedrooms" class="form-select"><option value="">Any</option>{% for n in "12345" %}<option value="{{ n }}">{{ n }}+</option>{% endfor %}</select></div>
       <div class="col-lg-2 d-grid"><button class="btn btn-primary btn-lg"><i class="fa-solid fa-magnifying-glass me-1"></i> Search</button></div>
     </div>

@@ -13,7 +13,7 @@ log = logging.getLogger("theo.analytics")
 ACTIVE_MINUTES = 5          # "online now" = seen in the last 5 minutes
 SESSION_GAP_MINUTES = 30    # coming back after 30 minutes away counts as opening the site again
 VISIT_RETENTION_DAYS = 180
-SKIP_PREFIXES = ("/static/", "/media/", "/healthz/", "/favicon", "/robots.txt", "/admin/jsi18n/",
+SKIP_PREFIXES = ("/static/", "/media/", "/healthz/", "/offline/", "/sw.js", "/manifest.webmanifest", "/favicon", "/robots.txt", "/admin/jsi18n/",
                  "/inquiries/chat/", "/properties/search/suggest/", "/api/")
 BOT_MARKERS = ("bot", "crawl", "spider", "slurp", "uptime", "monitor", "curl", "wget", "python-requests",
                "headless", "preview", "facebookexternalhit", "whatsapp/", "pingdom", "httpclient")

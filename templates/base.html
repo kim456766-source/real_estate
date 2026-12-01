@@ -13,6 +13,12 @@
   <link href="{% static 'css/style.css' %}?v={{ STATIC_VERSION }}" rel="stylesheet">
   <link rel="icon" type="image/png" href="{% static 'img/favicon.png' %}">
   <link rel="apple-touch-icon" href="{% static 'img/apple-touch-icon.png' %}">
+  <link rel="manifest" href="{% url 'web_manifest' %}">
+  <meta name="theme-color" content="#146c43">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="{{ site.site_name }}">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <style>
     /* Slightly larger text on the public site: easier to read on phones */
     html { font-size: 17px; }
@@ -25,10 +31,10 @@
     .page-shell > main { flex: 1 0 auto; }
     .page-shell > .tp-footer { margin-top: 3rem !important; }
     .page-shell .tp-navbar { border-top-left-radius: 24px; border-top-right-radius: 24px; }
-    @media (max-width: 575.98px) {
-      body.rounded-site { padding: 6px; }
-      .page-shell { border-radius: 18px; min-height: calc(100vh - 12px); }
-      .page-shell .tp-navbar { border-top-left-radius: 18px; border-top-right-radius: 18px; }
+    @media (max-width: 575.98px) {  /* phones: no frame, every pixel for the content */
+      body.rounded-site { padding: 0; background: #fff; }
+      .page-shell { border-radius: 0; min-height: 100vh; box-shadow: none; }
+      .page-shell .tp-navbar { border-radius: 0; }
     }
     /* Menu and footer links: blue + underlined on hover, while clicking, and for keyboard users */
     .tp-navbar .nav-link, .tp-footer a { text-underline-offset: 4px; text-decoration-thickness: 2px;
@@ -76,6 +82,18 @@
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 {% include "partials/my_messages.html" %}
+<div class="modal fade" id="iosInstall" tabindex="-1" aria-labelledby="iosInstallTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"><div class="modal-content p-3 text-center">
+    <img src="{% static 'img/app-icon-192.png' %}" alt="" width="72" height="72" class="mx-auto mb-2 rounded-4 border">
+    <h2 class="h5 fw-bold" id="iosInstallTitle">Install {{ site.site_name }} on your iPhone</h2>
+    <ol class="text-start small mb-3">
+      <li>Tap the <strong>Share</strong> button <i class="fa-solid fa-arrow-up-from-bracket"></i> at the bottom of Safari.</li>
+      <li>Scroll down and tap <strong>Add to Home Screen</strong> <i class="fa-regular fa-square-plus"></i>.</li>
+      <li>Tap <strong>Add</strong>. The app appears on your home screen.</li>
+    </ol>
+    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">OK</button>
+  </div></div>
+</div>
 {% if not user.is_authenticated and request.resolver_match.view_name != "accounts:login" %}
 {# Sign In pop-up: opens over the current page (which stays visible behind it) #}
 <div class="modal fade login-modal" id="signInModal" tabindex="-1" aria-labelledby="modal-title" aria-hidden="true">

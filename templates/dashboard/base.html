@@ -11,6 +11,8 @@
   <link href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" rel="stylesheet">
   <link href="{% static 'css/style.css' %}?v={{ STATIC_VERSION }}" rel="stylesheet">
   <link rel="icon" type="image/png" href="{% static 'img/favicon.png' %}">
+  <link rel="manifest" href="{% url 'web_manifest' %}">
+  <meta name="theme-color" content="#146c43">
   {% block extra_head %}{% endblock %}
 </head>
 <body class="dash-body" data-auto-refresh="{% block auto_refresh %}{% endblock %}">

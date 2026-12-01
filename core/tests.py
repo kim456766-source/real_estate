@@ -381,6 +381,22 @@ class TheoPropertyTests(TestCase):
         self.assertContains(self.client.get(reverse("dashboard:settings")), 'data-auto-refresh=""')
         self.assertContains(self.client.get(reverse("dashboard:property_create")), 'data-auto-refresh=""')
 
+    def test_installable_app(self):
+        m = self.client.get("/manifest.webmanifest")
+        self.assertEqual(m["Content-Type"], "application/manifest+json")
+        data = m.json()
+        self.assertEqual((data["display"], data["start_url"]), ("standalone", "/?source=app"))
+        self.assertEqual({i["sizes"] for i in data["icons"]}, {"192x192", "512x512"})
+        sw = self.client.get("/sw.js")
+        self.assertEqual(sw["Content-Type"], "application/javascript")
+        self.assertIn(b"/offline/", sw.content)
+        self.assertContains(self.client.get("/offline/"), "You are offline")
+        home = self.client.get(reverse("pages:home"))
+        self.assertContains(home, 'rel="manifest"')
+        self.assertContains(home, 'id="appInstall"')
+        self.assertContains(home, "Get the app")
+        self.assertNotContains(self.client.get(reverse("pages:about")), 'id="appInstall"')  # only on the home page
+
     def test_whatsapp_number_formats(self):
         from inquiries.device import whatsapp_number
         for raw in ("0788 123 456", "+250 788 123 456", "250788123456", "788123456", "00250788123456"):

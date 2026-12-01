@@ -671,3 +671,40 @@ document.querySelectorAll("form.js-wa-inquiry").forEach(function (form) {
     if (!document.hidden && Date.now() >= due) refresh();
   });
 })();
+
+// Installable app: register the service worker, and show "Get the app" on the home page when this
+// phone / computer can install it. Android & computers: one tap. iPhone: short "Add to Home Screen" steps.
+(function () {
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));
+  }
+  const box = document.getElementById("appInstall");
+  if (!box) return;
+  const installed = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+  let dismissed = false;
+  try { dismissed = Number(localStorage.getItem("tp_app_dismissed") || 0) > Date.now(); } catch (e) {}
+  if (installed || dismissed) return;
+  let promptEvent = null;
+  const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent) && !window.MSStream;
+  window.addEventListener("beforeinstallprompt", function (e) {  // Android Chrome, Edge, desktop Chrome
+    e.preventDefault();
+    promptEvent = e;
+    box.hidden = false;
+  });
+  if (isIOS) box.hidden = false;
+  document.getElementById("appInstallBtn").addEventListener("click", async function () {
+    if (promptEvent) {
+      promptEvent.prompt();
+      const choice = await promptEvent.userChoice;
+      if (choice.outcome === "accepted") box.hidden = true;
+      promptEvent = null;
+    } else if (isIOS && window.bootstrap) {
+      bootstrap.Modal.getOrCreateInstance(document.getElementById("iosInstall")).show();
+    }
+  });
+  document.getElementById("appInstallClose").addEventListener("click", function () {
+    box.hidden = true;
+    try { localStorage.setItem("tp_app_dismissed", String(Date.now() + 14 * 86400000)); } catch (e) {}  // ask again in 2 weeks
+  });
+  window.addEventListener("appinstalled", () => { box.hidden = true; });
+})();
